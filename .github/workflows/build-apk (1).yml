@@ -1,0 +1,73 @@
+name: Build APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Accept Android SDK licenses
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+
+      - name: Install build tools
+        run: sudo apt-get update && sudo apt-get install -y build-essential pkg-config git
+
+      - name: Create Gradle properties (dummy keys, throwaway signing key)
+        run: |
+          mkdir -p ~/.gradle
+          keytool -genkeypair -v -keystore "$HOME/ci.keystore" -storepass android -keypass android \
+            -alias ci -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=CI"
+          NDK="${ANDROID_NDK_LATEST_HOME:-$ANDROID_NDK_HOME}"
+          echo "NDK: $NDK"
+          PROP="$HOME/.gradle/gradle.properties"
+          {
+            echo "RELEASE_STORE_FILE=$HOME/ci.keystore"
+            echo "RELEASE_STORE_PASSWORD=android"
+            echo "RELEASE_KEY_ALIAS=ci"
+            echo "RELEASE_KEY_PASSWORD=android"
+            echo "librera_ndk_dir=$NDK"
+            for p in librera ebooka pdf_classic pdf_v2 epub_reader tts_reader; do
+              for k in appGdriveKey admobAppId admobBannerId admobFullId admobRewardId; do
+                echo "${p}_${k}="
+              done
+            done
+            echo "pro_appGdriveKey="
+          } > "$PROP"
+          cat "$PROP"
+
+      - name: Restore native build cache
+        id: native-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: Builder/mupdf-1.28.6
+          key: native-${{ hashFiles('Builder/jni/**', 'Builder/link_to_mupdf_1.28.6.sh') }}
+
+      - name: Build native libraries (MuPDF, DjVu, etc.)
+        run: |
+          chmod +x Builder/link_to_mupdf_1.28.6.sh
+          ./Builder/link_to_mupdf_1.28.6.sh
+          ls -la app/src/main/jniLibs app/src/noMupdf/jniLibs
+
+      - name: Save native build cache
+        if: steps.native-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: Builder/mupdf-1.28.6
+          key: native-${{ hashFiles('Builder/jni/**', 'Builder/link_to_mupdf_1.28.6.sh') }}
+
+      - name: Build APK
+        run: ./gradlew --no-daemon assembleFdroidDebug -Pmupdf=1.28.6
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: librera-apk
+          path: app/build/outputs/apk/**/*.apk
