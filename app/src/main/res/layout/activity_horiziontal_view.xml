@@ -503,6 +503,7 @@
         <FrameLayout
             android:id="@+id/bottomBar"
             android:layout_width="match_parent"
+            android:visibility="gone"
             android:layout_height="wrap_content"
             android:layout_alignParentBottom="true"
             android:background="#96aa39">
