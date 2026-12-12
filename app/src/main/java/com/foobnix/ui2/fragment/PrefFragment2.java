@@ -153,7 +153,7 @@ public class PrefFragment2 extends UIFragment {
     public static final Pair<Integer, Integer> PAIR =
             new Pair<>(R.string.preferences, R.drawable.glyphicons_5_settings);
 
-    View section1, section2, section3, section4, section5, section7, section9, panelRecent,
+    View section1, section2, section4, section5, section7, section9, panelRecent,
             statusBarHack;
     private TextView curBrightness, themeColor, profileLetter;
     private CheckBox isRememberDictionary;
@@ -204,7 +204,6 @@ public class PrefFragment2 extends UIFragment {
 
         TintUtil.setSectionFillColor(section1, TintUtil.color);
         TintUtil.setSectionFillColor(section2, TintUtil.color);
-        TintUtil.setSectionFillColor(section3, TintUtil.color);
         TintUtil.setSectionFillColor(section4, TintUtil.color);
         TintUtil.setSectionFillColor(section5, TintUtil.color);
         TintUtil.setSectionFillColor(section7, TintUtil.color);
@@ -404,8 +403,7 @@ public class PrefFragment2 extends UIFragment {
 
         section1 = inflate.findViewById(R.id.section1);
         section2 = inflate.findViewById(R.id.section2);
-        section3 = inflate.findViewById(R.id.section3);
-        section4 = inflate.findViewById(R.id.section4);
+                section4 = inflate.findViewById(R.id.section4);
         section5 = inflate.findViewById(R.id.section5);
         section7 = inflate.findViewById(R.id.section7);
 
@@ -1675,23 +1673,6 @@ public class PrefFragment2 extends UIFragment {
         TextView updateLibrary = inflate.findViewById(R.id.onUpdateLibrary);
         asButton(updateLibrary);
         updateLibrary.setOnClickListener(v -> onScan());
-
-        asButton(inflate.findViewById(R.id.importButton))
-                .setOnClickListener(v -> PrefDialogs.importDialog(getActivity()));
-
-        asButton(inflate.findViewById(R.id.exportButton))
-                .setOnClickListener(v -> PrefDialogs.exportDialog(getActivity()));
-
-        roundCorners(inflate.findViewById(R.id.exportToLibreraXIcon));
-        TextView exportToLibreraX = (TextView) asButton(inflate.findViewById(R.id.exportToLibreraX));
-        // A one-line button: the mark is kept to a glyph's size, not the 36dp of the app boxes
-        Drawable libreraXMark = exportToLibreraX.getCompoundDrawablesRelative()[0];
-        if (libreraXMark != null) {
-            libreraXMark.setBounds(0, 0, Dips.dpToPx(22), Dips.dpToPx(22));
-            exportToLibreraX.setCompoundDrawablesRelative(libreraXMark, null, null, null);
-        }
-        exportToLibreraX.setOnClickListener(v -> LibreraX.exportTo(getActivity()));
-
 
         // folders
 

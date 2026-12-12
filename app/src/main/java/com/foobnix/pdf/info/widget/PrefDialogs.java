@@ -347,57 +347,6 @@ public class PrefDialogs {
         return new String[]{name, full};
     }
 
-    public static void importDialog(final FragmentActivity activity) {
-        String sampleName = ExportSettingsManager.getSampleJsonConfigName(activity, EXPORT_BACKUP_ZIP);
-
-        ChooserDialogFragment.chooseFile(activity, sampleName).setOnSelectListener(new ResultResponse2<String, Dialog>() {
-
-            @Override
-            public boolean onResultRecive(String result1, Dialog result2) {
-
-                new AsyncProgressResultToastTask(activity) {
-
-                    @Override
-                    protected Boolean doInBackground(Object... objects) {
-                        try {
-                            if (result1.endsWith(".json") || result1.endsWith(".txt")) {
-                                ExportConverter.covertJSONtoNew(activity, new File(result1));
-                            } else if (result1.endsWith(EXPORT_BACKUP_ZIP)) {
-                                ExportConverter.unZipFolder(new File(result1), AppProfile.SYNC_FOLDER_ROOT);
-                            } else {
-                                return false;
-                            }
-                            return true;
-                        } catch (Exception e) {
-                            LOG.e(e);
-                            return false;
-
-                        }
-
-                    }
-
-                    @Override
-                    protected void onPostExecute(Boolean result) {
-                        super.onPostExecute(result);
-                        result2.dismiss();
-                        if (result) {
-                            AppProfile.clear();
-                            //AppProfile.init(activity);
-                            activity.finish();
-                            MainTabs2.startActivity(activity, TempHolder.get().currentTab);
-                        }
-
-                    }
-                }.execute();
-
-
-                return false;
-            }
-
-        });
-
-    }
-
     public static boolean isBookSeriviceIsRunning(Activity a) {
         if (BooksService.isRunning) {
             Toast.makeText(a, R.string.please_wait_books_are_being_processed_, Toast.LENGTH_SHORT).show();
@@ -572,36 +521,6 @@ public class PrefDialogs {
         root.addView(r);
 
         AlertDialogs.showViewDialog(a, root);
-
-    }
-
-    public static void exportDialog(final FragmentActivity activity) {
-        String sampleName = ExportSettingsManager.getSampleJsonConfigName(activity, EXPORT_BACKUP_ZIP);
-        ChooserDialogFragment.createFile(activity, sampleName).setOnSelectListener(new ResultResponse2<String, Dialog>() {
-
-            @Override
-            public boolean onResultRecive(String result1, Dialog result2) {
-                File toFile = new File(result1);
-                AppState.get().save(activity);
-
-                new AsyncProgressResultToastTask(activity) {
-                    @Override
-                    protected Boolean doInBackground(Object... objects) {
-                        try {
-                            ExportConverter.zipFolder(AppProfile.SYNC_FOLDER_ROOT, toFile);
-                            return true;
-                        } catch (ZipException e) {
-                            return false;
-                        } finally {
-                            activity.runOnUiThread(() -> result2.dismiss());
-                        }
-                    }
-                }.execute();
-
-
-                return false;
-            }
-        });
 
     }
 
