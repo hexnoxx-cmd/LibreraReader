@@ -2190,7 +2190,7 @@ public class DocumentWrapperUI {
 
         updateLock();
 
-        bottomBar.setVisibility(View.VISIBLE);
+        bottomBar.setVisibility(View.GONE); // patch: bottom bar always hidden
         SeekLine.show(seekLine, true);
         //adFrame.setVisibility(View.VISIBLE);
         // adFrame.setClickable(true);
