@@ -65,7 +65,7 @@ jobs:
           key: native-${{ hashFiles('Builder/jni/**', 'Builder/link_to_mupdf_1.28.6.sh') }}
 
       - name: Build APK
-        run: ./gradlew --no-daemon assembleFdroidDebug -Pmupdf=1.28.6
+        run: sed -i '/googleServices/d' app/build.gradle && ./gradlew --no-daemon assembleFdroidDebug -Pmupdf=1.28.6
 
       - uses: actions/upload-artifact@v4
         with:
