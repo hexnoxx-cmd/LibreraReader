@@ -1,0 +1,22 @@
+name: Apply patch
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Apply, commit and push
+        run: |
+          git apply --index remove-sync.patch
+          git rm -q remove-sync.patch
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Remove sync and the About section from Preferences"
+          git push
