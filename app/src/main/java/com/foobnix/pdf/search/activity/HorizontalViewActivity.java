@@ -2578,7 +2578,7 @@ public class HorizontalViewActivity extends AdsFragmentActivity implements OpenB
 
         if (!animated || AppState.get().appTheme == AppState.THEME_INK) {
             actionBar.setVisibility(AppState.get().isEditMode ? View.VISIBLE : View.GONE);
-            bottomBar.setVisibility(AppState.get().isEditMode ? View.VISIBLE : View.GONE);
+            bottomBar.setVisibility(View.GONE); // patch: bottom bar always hidden
             if (seekLine != null) {
                 com.foobnix.pdf.info.view.SeekLine.show(seekLine, AppState.get().isEditMode);
             }
@@ -2622,7 +2622,7 @@ public class HorizontalViewActivity extends AdsFragmentActivity implements OpenB
                 public void onAnimationEnd(final Animation animation) {
                     try {
                         actionBar.setVisibility(View.VISIBLE);
-                        bottomBar.setVisibility(View.VISIBLE);
+                        bottomBar.setVisibility(View.GONE); // patch: bottom bar always hidden
                         if (seekLine != null) {
                             com.foobnix.pdf.info.view.SeekLine.show(seekLine, true);
                         }
