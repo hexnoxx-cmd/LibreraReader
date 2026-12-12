@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Mevcut oturumu kapatınca kendiliğinden dışa aktar (yedekle)</string>
    <string name="product">Ürün</string>
    <string name="version">Sürüm</string>
-   <string name="licence_gnu_gpl_v3_0">Lisans: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Kütüphaneler için lisanslar</string>
-   <string name="autor_ivan_ivanenko">Tasarım: İvan İvanenko</string>
-   <string name="support">Destek</string>
    <string name="web">Ana sayfa</string>
    <string name="changelog">Değişiklik günlüğü</string>
-   <string name="beta_version">Beta sürümü</string>
    <string name="archive">Arşiv</string>
    <string name="rate_pdf_reader1">Lütfen bu uygulama hakkında Google Play\'de yorum bırakın. Bu bizim için çok önemli</string>
    <string name="___PREFERENCES___SECTION___">Seçenekler Bölümü</string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Varsayılan değerleri geri yüklemek istiyor musunuz?</string>
    <string name="send_file_to">Dosyayı şuraya gönder</string>
    <string name="apply_a_new_screen_orientation_">Yeni ekran yönü uygulansın mı?</string>
-   <string name="send_mail">E-posta gönder</string>
    <string name="do_you_want_to_clear_everything_">Her şeyi silmek istiyor musunuz?</string>
    <string name="new_beta_version_available">Yeni beta sürümü mevcut</string>
    <string name="___NOTIFICATION___SECTION___">Bildirim Bölümü</string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Dosya adı</string>
    <string name="by_size">Boyut</string>
    <string name="by_date">Tarih</string>
-   <string name="by_sync_date">Eşitleme tarihi</string>
    <string name="by_title">Başık</string>
    <string name="by_author">Yazar</string>
    <string name="by_series">Dizi</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Bağlantı Rengi</string>
    <string name="show_battery_percentage">Pil yüzdesini göster</string>
    <string name="show_current_time">Saati göster</string>
-   <string name="telegram_channel">Telegram kanalı</string>
    <string name="zoom_in_out_using_the_volume_keys">Ses düğmeleriyle yakınlaş/uzaklaş</string>
    <string name="tag">Etiket</string>
    <string name="no_tag">Etiket yok</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Simetrik olarak kenar sınırları</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Meta kitabından yazarı ve PDF kitabının başlığını görüntüleme</string>
    <string name="meta_tags">Meta etiketleri</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Bu uygulamadaki reklamları da kaldıran reklamsız bir uygulama</string>
    <string name="annotation">Not</string>
    <string name="book">Kitap</string>
    <string name="information">Bilgi</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Bu dosyayı kalıcı olarak silmek mi istiyorsunuz? Kurtarılamaz.</string>
    <string name="logout">Çıkış Yap</string>
    <string name="cloud_not_connected">Bulut bağlı değil</string>
-   <string name="cloud_sync_folder">Bulut senkronizasyon klasörü</string>
    <string name="clouds">Bulutlar</string>
    <string name="librera_cloud">Librera bulut</string>
    <string name="hide_search_bar">Arama çubuğunu gizle</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Profil ekle</string>
    <string name="main">Ana</string>
    <string name="do_you_want_to_switch_profile_">Başka bir profile geçilsin mi?</string>
-   <string name="sync_error">Senkronizasyon hatası</string>
-   <string name="sign_in">Oturum aç</string>
-   <string name="sign_out">Oturumu Kapat</string>
-   <string name="wifi_sync_only">Yalnızca wifi senkronizasyonu</string>
-   <string name="sync_google_drive">Senkronizasyon (Google drive)</string>
-   <string name="webdav_password_hint">Nextcloud: tarayıcıda oturum açmak için parolayı boş bırakın.</string>
    <string name="single_tap_to_select_text">Metni seçmek için tek dokunuşla</string>
-   <string name="sync_book">Bir kitabı senkronize et</string>
-   <string name="remove_from_cloud">Buluttan kaldır</string>
-   <string name="remove_from_cloud_confirm">Kitap bu cihazda kalır. Buluttan ve eşitlenmiş diğer cihazlarınızdan silinir.</string>
    <string name="sync">Senkronize etmek</string>
    <string name="synchronized_folder">Senkronize klasör</string>
-   <string name="today">Bugün</string>
    <string name="downloads">İndirmeler</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Klasör boş değil. Yine de silinsin mi?</string>
    <string name="synchronized_books">Senkronize kitaplar</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Dokunma bölgelerini ekranda göster</string>
    <string name="show_the_last_page_with_the_red_line">Son sayfayı şeritlerle işaretle</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Sayfalarda daha fazla kontrast çizgileri göster</string>
-   <string name="clear_log">Günlüğü temizle</string>
    <string name="floating_bookmark">Kayan yer imi</string>
    <string name="animate_sync_progress">Senkronizasyon ilerleme animasyonu göster</string>
-   <string name="pull_to_start_sync">Senkronizasyonu başlatmak için çekin</string>
    <string name="show_book_title">Durum çubuğunda kitap başlığını göster</string>
    <string name="delete_reading_progress">Okuma işlemini sil</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">.nomedia dosyalarıyla klasörleri yoksay</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Ulaşılabilirlik</string>
    <string name="web_search_google">Web araması (Google, ...)</string>
    <string name="synced_books">Senkronize edilmiş kitaplar</string>
-   <string name="sync_status_synced">Eşitlendi</string>
-   <string name="sync_status_syncing">Eşitleniyor…</string>
-   <string name="sync_status_never">Henüz eşitlenmedi</string>
    <string name="user_styles">Kullanıcı</string>
    <string name="engine">Motor</string>
    <string name="restart_manually">Bu değişiklik, uygulamanın manuel olarak yeniden başlatılmasını gerektirir</string>

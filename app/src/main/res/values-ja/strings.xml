@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">アプリ設定の自動エクスポート（バックアップ）。読書の進捗状況やブックマーク。</string>
    <string name="product">製品</string>
    <string name="version">バージョン</string>
-   <string name="licence_gnu_gpl_v3_0">Licence: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">ライブラリのライセンス</string>
-   <string name="autor_ivan_ivanenko">Autor: Ivan Ivanenko</string>
-   <string name="support">サポート</string>
    <string name="web">ウェブ</string>
    <string name="changelog">変更履歴</string>
-   <string name="beta_version">ベータ版</string>
    <string name="archive">アーカイブ</string>
    <string name="rate_pdf_reader1">Google Play でこのアプリのレビューをお願いします。私たちにとってとても大切です</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">デフォルト値を復元しますか？</string>
    <string name="send_file_to">ファイルを送信する</string>
    <string name="apply_a_new_screen_orientation_">新しい画面の向きを適用しますか？</string>
-   <string name="send_mail">メールを送信</string>
    <string name="do_you_want_to_clear_everything_">すべてをクリアしますか？</string>
    <string name="new_beta_version_available">利用可能な新しいベータ版</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">ファイル名</string>
    <string name="by_size">サイズ</string>
    <string name="by_date">日付</string>
-   <string name="by_sync_date">同期日時</string>
    <string name="by_title">タイトル</string>
    <string name="by_author">著者</string>
    <string name="by_series">シリーズ</string>
@@ -463,7 +456,6 @@
    <string name="link_color">リンクの色</string>
    <string name="show_battery_percentage">電池の割合を表示する</string>
    <string name="show_current_time">現在の時間を表示する</string>
-   <string name="telegram_channel">テレグラムチャンネル</string>
    <string name="zoom_in_out_using_the_volume_keys">音量ボタンで拡大/縮小する</string>
    <string name="tag">タグ</string>
    <string name="no_tag">タグなし</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">余白を左右対称に切り取る</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">メタタグから著者名とタイトル名を抽出する（PDF）</string>
    <string name="meta_tags">メタタグ</string>
-   <string name="librera_pro"><b>Librera PRO</b>：広告なしのアプリ。このアプリの広告も消えます</string>
    <string name="annotation">注釈</string>
    <string name="book">本</string>
    <string name="information">情報</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">このファイルを完全に削除しますか？復元できません。</string>
    <string name="logout">ログアウト</string>
    <string name="cloud_not_connected">クラウド未接続</string>
-   <string name="cloud_sync_folder">クラウド同期フォルダ</string>
    <string name="clouds">クラウド</string>
    <string name="librera_cloud">Libreraのクラウド</string>
    <string name="hide_search_bar">検索バーを非表示にする</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">プロファイルを追加</string>
    <string name="main">メイン</string>
    <string name="do_you_want_to_switch_profile_">別のプロファイルに切り替えますか？</string>
-   <string name="sync_error">同期エラー</string>
-   <string name="sign_in">サインイン</string>
-   <string name="sign_out">サインアウト</string>
-   <string name="wifi_sync_only">WiFi同期のみ</string>
-   <string name="sync_google_drive">同期（Googleドライブ）</string>
-   <string name="webdav_password_hint">Nextcloud: パスワードを空欄にするとブラウザでサインインします。</string>
    <string name="single_tap_to_select_text">シングルタップでテキストを選択</string>
-   <string name="sync_book">本を同期する</string>
-   <string name="remove_from_cloud">クラウドから削除</string>
-   <string name="remove_from_cloud_confirm">本はこのデバイスに残ります。クラウドと、同期している他のデバイスから削除されます。</string>
    <string name="sync">同期する</string>
    <string name="synchronized_folder">同期フォルダ</string>
-   <string name="today">今日</string>
    <string name="downloads">ダウンロード</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">フォルダは空ではありません。それでも削除しますか？</string>
    <string name="synchronized_books">同期書籍</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">画面にタップゾーンを表示する</string>
    <string name="show_the_last_page_with_the_red_line">最後のページを縞で示す</string>
    <string name="show_dividing_lines_on_pages_more_contrast">ページ境界線を表示する</string>
-   <string name="clear_log">クリアログ</string>
    <string name="floating_bookmark">フローティングブックマーク</string>
    <string name="animate_sync_progress">同期の進捗アニメーションを表示</string>
-   <string name="pull_to_start_sync">引っ張って同期を開始</string>
    <string name="show_book_title">ステータスバーに本のタイトルを表示する</string>
    <string name="delete_reading_progress">読書の進捗状況を削除する</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">.nomediaファイルのあるフォルダを無視する</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">アクセシビリティ</string>
    <string name="web_search_google">Web 検索 (Google など)</string>
    <string name="synced_books">同期書籍</string>
-   <string name="sync_status_synced">同期済み</string>
-   <string name="sync_status_syncing">同期中…</string>
-   <string name="sync_status_never">未同期</string>
    <string name="user_styles">ユーザーのスタイル</string>
    <string name="engine">エンジン</string>
    <string name="restart_manually">この変更には、アプリの手動再起動が必要です</string>

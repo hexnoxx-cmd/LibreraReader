@@ -40,7 +40,6 @@ import androidx.localbroadcastmanager.content.LocalBroadcastManager;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.RecyclerView.OnScrollListener;
-import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
 import androidx.work.OneTimeWorkRequest;
 import androidx.work.WorkManager;
 
@@ -993,13 +992,6 @@ public class SearchFragment2 extends UIFragment<FileMeta> {
 
         if (CMD_KEYCODE.equals(txt)) {
             new KeyCodeDialog(getActivity(), null);
-            searchEditText.setText("");
-        }
-        if (CMD_MARGIN.equals(txt)) {
-            SwipeRefreshLayout layout = getActivity().findViewById(R.id.swipeRefreshLayout);
-            final FrameLayout.LayoutParams layoutParams = (FrameLayout.LayoutParams) layout.getLayoutParams();
-            layoutParams.rightMargin = Dips.screenWidth() / 4;
-            layout.setLayoutParams(layoutParams);
             searchEditText.setText("");
         }
 

@@ -84,10 +84,6 @@ import com.foobnix.android.utils.ResultResponse2;
 import com.foobnix.android.utils.TxtUtils;
 import com.foobnix.android.utils.Views;
 import com.foobnix.dao2.FileMeta;
-import com.foobnix.drive.GFile;
-import com.foobnix.drive.webdav.WebDavAccount;
-import com.foobnix.drive.webdav.WebDavDialog;
-import com.foobnix.drive.GoogleAuth;
 import com.foobnix.ext.CacheZipUtils;
 import com.foobnix.model.AppProfile;
 import com.foobnix.model.AppSP;
@@ -128,8 +124,6 @@ import com.foobnix.pdf.info.wrapper.DocumentController;
 import com.foobnix.pdf.info.wrapper.PasswordState;
 import com.foobnix.pdf.info.wrapper.UITab;
 import com.foobnix.pdf.info.wrapper.MagicHelper;
-import com.foobnix.pdf.search.activity.msg.GDriveSycnEvent;
-import com.foobnix.pdf.search.activity.msg.MessageSync;
 import com.foobnix.sys.ImageExtractor;
 import com.foobnix.sys.TempHolder;
 import com.foobnix.ui2.AdsFragmentActivity;
@@ -159,15 +153,8 @@ public class PrefFragment2 extends UIFragment {
     public static final Pair<Integer, Integer> PAIR =
             new Pair<>(R.string.preferences, R.drawable.glyphicons_5_settings);
 
-    private static final String WWW_SITE = "https://librera.app/librera-reader/";
-    private static final String WWW_CHANGELOG = WWW_SITE + "changelog/";
-    private static final String WWW_BETA_SITE = "http://beta.librera.mobi";
-    private static final String WWW_WIKI_SITE = "https://librera.mobi/faq";
-    View section1, section2, section3, section4, section5, section6, section7, section8, section9, panelRecent,
+    View section1, section2, section3, section4, section5, section7, section9, panelRecent,
             statusBarHack;
-    TextView singIn, syncInfo, syncInfo2, syncHeader, syncNow, syncLibrary;
-    ProgressBar syncProgress;
-    CheckBox isEnableSync, isSyncPullToRefresh;
     private TextView curBrightness, themeColor, profileLetter;
     private CheckBox isRememberDictionary;
     private TextView nextKeys;
@@ -220,9 +207,7 @@ public class PrefFragment2 extends UIFragment {
         TintUtil.setSectionFillColor(section3, TintUtil.color);
         TintUtil.setSectionFillColor(section4, TintUtil.color);
         TintUtil.setSectionFillColor(section5, TintUtil.color);
-        TintUtil.setSectionFillColor(section6, TintUtil.color);
         TintUtil.setSectionFillColor(section7, TintUtil.color);
-        TintUtil.setSectionFillColor(section8, TintUtil.color);
         TintUtil.setSectionFillColor(section9, TintUtil.color);
         TintUtil.setBackgroundFillColor(panelRecent, TintUtil.color);
         if (statusBarHack != null) {
@@ -241,7 +226,6 @@ public class PrefFragment2 extends UIFragment {
         }
         TxtUtils.updateAllLinks(inflate,true);
         paintLinkButtons(inflate);
-        paintLibreraXBlock(inflate);
         paintLibraryFolders();
         // its links are spans, which the pass over the screen's views does not reach
         final TextView notice = inflate.findViewById(R.id.updateToNewApp);
@@ -268,173 +252,12 @@ public class PrefFragment2 extends UIFragment {
         showSearchPaths();
     }
 
-    @Subscribe public void updateSyncInfo(GDriveSycnEvent event) {
-        String gdriveInfo = GFile.getDisplayInfo(getActivity());
 
-        if (TxtUtils.isEmpty(gdriveInfo)) {
-            AppSP.get().isEnableSync = false;
-            syncInfo.setVisibility(View.GONE);
-            singIn.setText(R.string.sign_in);
-            asButton(singIn);
-            singIn.setOnClickListener(new OnClickListener() {
-                @Override public void onClick(View v) {
-                    WebDavDialog.chooseAndSignIn(getActivity());
-                    updateSyncInfo(null);
-                }
-            });
-        } else {
-            syncInfo.setVisibility(View.VISIBLE);
-            syncInfo.setText(GFile.getAccountInfo(getActivity()));
-            singIn.setText(R.string.sign_out);
-            asButton(singIn);
 
-            singIn.setOnClickListener(new OnClickListener() {
-                @Override public void onClick(View v) {
-                    AppSP.get().isEnableSync = false;
-                    AppSP.get().syncRootID = "";
-                    AppSP.get().syncTime = 0;
-                    WebDavDialog.signOut(getActivity());
-                    updateSyncInfo(null);
-                }
-            });
-        }
-
-        isEnableSync.setChecked(AppSP.get().isEnableSync);
-        syncHeader.setText(WebDavAccount.isActive(getActivity())
-                           ? getString(R.string.sync) + " (" + WebDavDialog.NEXTCLOUD_WEBDAV + ")"
-                           : getString(R.string.sync_google_drive));
-        onSync(null);
-        updateSyncNow();
-
-    }
-
-    // The sync-now button: syncs when an account is signed in, signs in when none is.
-    private void updateSyncNow() {
-        if (syncLibrary != null) {
-            // Always there, beside Update: signed out it signs in, sync off it turns it on
-            syncLibrary.setVisibility(View.VISIBLE);
-        }
-        if (syncNow == null || getActivity() == null) {
-            return;
-        }
-        // Shown signed out too: there it signs in, which is the first step of a sync
-        syncNow.setVisibility(View.VISIBLE);
-    }
-
-    @Subscribe(threadMode = ThreadMode.MAIN) public void onSync(MessageSync msg) {
-        if (AppSP.get().syncTime > 0) {
-
-            final Date date = new Date(AppSP.get().syncTime);
-            String format = "";
-            if (DateUtils.isToday(AppSP.get().syncTime)) {
-                format = getString(R.string.today) + " " + DateFormat.getTimeInstance()
-                                                                     .format(date);
-            } else {
-                format = DateFormat.getDateTimeInstance()
-                                   .format(date);
-            }
-
-            String status = AppSP.get().syncTimeStatus == MessageSync.STATE_SUCCESS ? getString(R.string.success) :
-                    getString(R.string.fail);
-            if (AppSP.get().syncTimeStatus == MessageSync.STATE_VISIBLE) {
-                status = "...";
-            }
-
-            syncInfo2.setText(format + " - " + status);
-            syncInfo2.setVisibility(View.VISIBLE);
-        } else {
-            syncInfo2.setText("");
-            syncInfo2.setVisibility(View.GONE);
-
-        }
-
-        // A running sync is drawn here as a small wheel beside the last-sync line. The message
-        // says so as it is sent; before any message has come, the saved status does.
-        if (syncProgress != null) {
-            boolean running = msg != null ? msg.state == MessageSync.STATE_VISIBLE
-                                          : com.foobnix.work.SynctornizatoinWorker.isRunning;
-            syncProgress.setVisibility(running ? View.VISIBLE : View.GONE);
-        }
-    }
 
     @Override public View onCreateView(final LayoutInflater inflater, final ViewGroup container,
                                        final Bundle savedInstanceState) {
         inflate = inflater.inflate(R.layout.fragment_preferences, container, false);
-        markAppBoxes(inflate);
-
-        singIn = inflate.findViewById(R.id.signIn);
-        syncInfo = inflate.findViewById(R.id.syncInfo);
-        syncInfo2 = inflate.findViewById(R.id.syncInfo2);
-        syncProgress = inflate.findViewById(R.id.syncProgress);
-        syncProgress.setIndeterminateTintList(ColorStateList.valueOf(TintUtil.getColorInDayNighth()));
-        // The last-sync line opens the sync log, where a running sync shows its progress.
-        inflate.findViewById(R.id.syncStatus)
-               .setOnClickListener(v -> Dialogs.showSyncLOGDialog(getActivity()));
-        syncHeader = inflate.findViewById(R.id.syncHeader);
-        TintUtil.asLinkButton(syncInfo2);
-        syncNow = inflate.findViewById(R.id.syncNow);
-        TintUtil.asLinkButton(syncNow);
-        // A sync by hand. With sync switched off the service does nothing, so the button
-        // switches it on through its own box, whose listener starts the first run.
-        syncNow.setOnClickListener(v -> {
-            if (TxtUtils.isEmpty(GFile.getDisplayInfo(getActivity()))) {
-                // Signed out: the sign-in, which turns the sync on and runs it
-                WebDavDialog.chooseAndSignIn(getActivity());
-                return;
-            }
-            if (!AppSP.get().isEnableSync) {
-                isEnableSync.setChecked(true);
-            } else {
-                GFile.runSyncService(getActivity(), true);
-            }
-        });
-        updateSyncNow();
-        onSync(null);
-        syncHeader.setOnClickListener((in) -> Dialogs.showSyncLOGDialog(getActivity()));
-
-        isEnableSync = inflate.findViewById(R.id.isEnableSync);
-        isEnableSync.setChecked(AppSP.get().isEnableSync);
-        isEnableSync.setOnCheckedChangeListener((buttonView, isChecked) -> {
-            AppSP.get().isEnableSync = isChecked;
-            updateSyncNow();
-            if (isChecked && getActivity() != null) {
-                if (!GFile.isSignedIn(getActivity())) {
-                    WebDavDialog.chooseAndSignIn(getActivity());
-                } else {
-                    GFile.runSyncService(getActivity());
-                }
-            }
-        });
-
-
-        isSyncPullToRefresh = inflate.findViewById(R.id.isSyncPullToRefresh);
-        isSyncPullToRefresh.setChecked(BookCSS.get().isSyncPullToRefresh);
-        isSyncPullToRefresh.setOnCheckedChangeListener((buttonView, isChecked) -> {
-            BookCSS.get().isSyncPullToRefresh = isChecked;
-            if (getActivity() instanceof MainTabs2) {
-                ((MainTabs2) getActivity()).updatePullToRefresh();
-            }
-        });
-
-        inflate.findViewById(R.id.isEnableSyncSettings)
-               .setOnClickListener(v -> {
-                   final CheckBox isSyncWifiOnly = new CheckBox(getActivity());
-                   isSyncWifiOnly.setText(R.string.wifi_sync_only);
-                   isSyncWifiOnly.setChecked(BookCSS.get().isSyncWifiOnly);
-                   isSyncWifiOnly.setOnCheckedChangeListener(
-                           (buttonView, isChecked) -> BookCSS.get().isSyncWifiOnly = isChecked);
-
-                   AlertDialogs.showViewDialog(getActivity(), null, isSyncWifiOnly);
-               });
-
-        updateSyncInfo(null);
-
-        section8 = inflate.findViewById(R.id.section8);
-
-        // Shown in builds without Google Play services too: they sync over WebDAV
-        inflate.findViewById(R.id.sectionSync).setVisibility(View.VISIBLE);
-        //inflate.findViewById(R.id.sectionSync).setVisibility(View.GONE);//TODO GDIVE need to fix
-
         section9 = inflate.findViewById(R.id.section9);
         panelRecent = inflate.findViewById(R.id.panelRecent);
 
@@ -473,9 +296,6 @@ public class PrefFragment2 extends UIFragment {
             @Override public void run() {
                 dragLinearLayout.removeAllViews();
                 for (UITab tab : UITab.getOrdered()) {
-//                    if (tab == UITab.GoogleDrive2Fragment) {//SKIP for all
-//                        continue;
-//                    }
 
                     View library = LayoutInflater.from(getActivity())
                                                  .inflate(R.layout.item_tab_line, null, false);
@@ -537,10 +357,6 @@ public class PrefFragment2 extends UIFragment {
                             LOG.d("tabsApply", AppState.get().tabsOrder9);
                         }
 
-                        if (UITab.isShowCloudsPreferences()) {
-                            Clouds.get()
-                                  .init(getActivity());
-                        }
                         onTheme();
                     }
                 });
@@ -591,7 +407,6 @@ public class PrefFragment2 extends UIFragment {
         section3 = inflate.findViewById(R.id.section3);
         section4 = inflate.findViewById(R.id.section4);
         section5 = inflate.findViewById(R.id.section5);
-        section6 = inflate.findViewById(R.id.section6);
         section7 = inflate.findViewById(R.id.section7);
 
         onTintChanged();
@@ -693,38 +508,6 @@ public class PrefFragment2 extends UIFragment {
             scrollView.setBackgroundColor(Color.BLACK);
         }
 
-        // ((TextView) findViewById(R.id.appName)).setText(AppsConfig.APP_NAME);
-
-        try {
-            PackageInfo packageInfo = getActivity().getPackageManager()
-                                                   .getPackageInfo(getActivity().getPackageName(), 0);
-            String version =
-                    packageInfo.versionName + " (" + AppsConfig.MUPDF_FZ_VERSION + "-" + LibreraBuildConfig.FLAVOR + ")";
-            if (Dips.isEInk()) {
-                version += " INK";
-            }
-            version += " W:" + FoliateContext.webViewVersion().split("\\.")[0];
-            final String versionTitle = version;
-            if (AppsConfig.IS_LOG) {
-                version += "\n MODEL: " + Build.MODEL;
-                version += "\n BRAND: " + Build.BRAND;
-                version += "\n PRODUCT: " + Build.PRODUCT;
-                version += "\n MANUFACTURER: " + Build.MANUFACTURER;
-                version += "\n DEVICE: " + Build.DEVICE;
-                version += "\n REFRESH: " + Dips.getRefreshRate();
-                version += "\n W x H: " + Dips.screenWidthDP() + " x " + Dips.screenHeightDP();
-                version += "\n Night: " + Apps.isNight(getActivity());
-            }
-
-            // ((TextView) inflate.findViewById(R.id.pVersion)).setText(String.format("%s:
-            // %s (%s)", getString(R.string.version), version, AppsConfig.MUPDF_VERSION));
-            ((TextView) inflate.findViewById(R.id.pVersion)).setText(
-                    String.format("%s: %s", getString(R.string.version), version));
-            ((TextView) inflate.findViewById(R.id.section6)).setText(
-                    String.format("%s: %s %s %s", Apps.getApplicationName(getActivity()), versionTitle,
-                            "SDK: " + Build.VERSION.SDK_INT, Build.MANUFACTURER));
-        } catch (final NameNotFoundException e) {
-        }
 
         View onCloseApp = inflate.findViewById(R.id.onCloseApp);
         onCloseApp.setOnClickListener(new OnClickListener() {
@@ -1202,18 +985,7 @@ public class PrefFragment2 extends UIFragment {
                                                     }
                                                 });
 
-        final TextView onMail = inflate.findViewById(R.id.onMailSupport);
-        asButton(onMail, getString(R.string.my_email));
 
-        onMail.setOnClickListener(new
-
-                                          OnClickListener() {
-                                              @Override
-
-                                              public void onClick(final View v) {
-                                                  onEmail();
-                                              }
-                                          });
 
         ((ConfLineView) inflate.findViewById(R.id.configLongClick)).init(//
                 () -> AppState.get().defaultLongClick,//
@@ -1865,23 +1637,6 @@ public class PrefFragment2 extends UIFragment {
             }
         });
 
-        final TextView whatIsNew = inflate.findViewById(R.id.whatIsNew);
-        whatIsNew.setText(
-
-                getActivity().
-
-                                     getString(R.string.what_is_new_in) + " " + Apps.getApplicationName(
-
-                        getActivity()) + " " + Apps.getVersionName(
-
-                        getActivity()));
-        asButton(whatIsNew);
-        whatIsNew.setOnClickListener(new View.OnClickListener() {
-
-            @Override public void onClick(View v) {
-                Urls.openWhatIsNew(getActivity());
-            }
-        });
 
         ///
 
@@ -1920,10 +1675,6 @@ public class PrefFragment2 extends UIFragment {
         TextView updateLibrary = inflate.findViewById(R.id.onUpdateLibrary);
         asButton(updateLibrary);
         updateLibrary.setOnClickListener(v -> onScan());
-        syncLibrary = inflate.findViewById(R.id.onSyncLibrary);
-        PrefDialogs.asSyncButton(syncLibrary, accent);
-        syncLibrary.setOnClickListener(v -> syncNow.performClick());
-        updateSyncNow();
 
         asButton(inflate.findViewById(R.id.importButton))
                 .setOnClickListener(v -> PrefDialogs.importDialog(getActivity()));
@@ -2035,33 +1786,6 @@ public class PrefFragment2 extends UIFragment {
                                                       }
                                                   });
 
-        final TextView syncPath = inflate.findViewById(R.id.syncPath);
-        asButton(syncPath, TxtUtils.smallPathFormat(BookCSS.get().syncDropboxPath));
-        syncPath.setOnClickListener(new
-
-                                            OnClickListener() {
-
-                                                @Override public void onClick(View v) {
-                                                    ChooserDialogFragment.chooseFolder(getActivity(),
-                                                                                 BookCSS.get().syncDropboxPath)
-                                                                         .setOnSelectListener(
-                                                                                 new ResultResponse2<String, Dialog>() {
-                                                                                     @Override
-                                                                                     public boolean onResultRecive(
-                                                                                             String nPath,
-                                                                                             Dialog dialog) {
-                                                                                         BookCSS.get().syncDropboxPath =
-                                                                                                 nPath;
-                                                                                                 asButton(
-                                                                                                 downloadFolder,
-                                                                                                 TxtUtils.smallPathFormat(
-                                                                                                         BookCSS.get().syncDropboxPath));
-                                                                                         dialog.dismiss();
-                                                                                         return false;
-                                                                                     }
-                                                                                 });
-                                                }
-                                            });
 
         final TextView ttsFolder = inflate.findViewById(R.id.ttsFolder);
         asButton(ttsFolder, TxtUtils.smallPathFormat(BookCSS.get().ttsSpeakPath));
@@ -2594,108 +2318,6 @@ public class PrefFragment2 extends UIFragment {
             }
         });
 
-        // Which icon this is depends on the flavour installed, so it is asked of the package
-        // manager rather than named here. Set before paintLinkButtons runs, which is what folds
-        // the mark into the button beside it.
-        ImageView rateItIcon = inflate.findViewById(R.id.rateItIcon);
-        try {
-            rateItIcon.setImageDrawable(squareAppIcon());
-        } catch (Exception e) {
-            LOG.e(e);
-        }
-
-        // The LibreraX mark is drawn square; the two app icons above it are not, so it is
-        // given the same round rather than standing as the one hard-cornered tile of three.
-        roundCorners(inflate.findViewById(R.id.libreraXIcon));
-
-        TextView rateIt = inflate.findViewById(R.id.onRateIt);
-        // The words ask for a review on Google Play, which is not where an F-Droid build came
-        // from, so that build is not asked for one.
-        ((View) rateIt.getParent()).setVisibility(TxtUtils.visibleIf(!AppsConfig.IS_FDROID));
-        asButton(rateIt);
-        // Set after asButton, which flattens a button's text to strip any underline it was
-        // carrying and would take the bold with it. Whichever flavour this is names itself.
-        rateIt.setText(TxtUtils.fromHtml("<b>" + Apps.getApplicationName(getActivity()) + "</b>: "
-                + getString(R.string.rate_pdf_reader1)));
-        rateIt.setOnClickListener(new OnClickListener() {
-
-            @Override public void onClick(final View v) {
-                Urls.rateIT(getActivity());
-            }
-        });
-
-        asButton(inflate.findViewById(R.id.openWeb)).
-
-                                                             setOnClickListener(new OnClickListener() {
-
-            @Override public void onClick(final View v) {
-                Urls.open(getActivity(), WWW_SITE);
-            }
-        });
-
-        // every release's changes, on the web site, in the browser
-        asButton(inflate.findViewById(R.id.openChangelog)).setOnClickListener(v -> Urls.open(getActivity(), WWW_CHANGELOG));
-
-        asButton(inflate.findViewById(R.id.openBeta)).
-
-                                                              setOnClickListener(new OnClickListener() {
-
-            @Override public void onClick(final View v) {
-                Urls.open(getActivity(), WWW_BETA_SITE);
-            }
-        });
-
-        asButton(inflate.findViewById(R.id.openWiki)).
-
-                                                              setOnClickListener(new OnClickListener() {
-
-            @Override public void onClick(final View v) {
-                Urls.open(getActivity(), WWW_WIKI_SITE);
-            }
-        });
-
-        asButton(inflate.findViewById(R.id.onTelegram)).
-
-                                                                setOnClickListener(new OnClickListener() {
-
-            @Override public void onClick(final View v) {
-                Urls.open(getActivity(), "https://t.me/LibreraReader");
-            }
-        });
-
-        TextView proText = inflate.findViewById(R.id.downloadPRO);
-        // Nothing to sell to a reader who is already on PRO, and the F-Droid builds are not
-        // published on the store the offer leads to.
-        boolean isPro = AppsConfig.PRO_LIBRERA_READER.equals(Apps.getPackageName(getActivity()));
-        ((View) proText.getParent()).setVisibility(TxtUtils.visibleIf(!isPro && !AppsConfig.IS_FDROID));
-        asButton(proText);
-        proText.setText(getText(R.string.librera_pro));
-        ((View) proText.getParent()).
-
-                                            setOnClickListener(new OnClickListener() {
-
-            @Override public void onClick(final View v) {
-                Urls.openPdfPro(getActivity());
-            }
-        });
-
-        inflate.findViewById(R.id.libreraXAppStore)
-               .setOnClickListener(v -> Urls.open(getActivity(), LibreraX.DOWNLOAD_URL_APP_STORE));
-        inflate.findViewById(R.id.libreraXGooglePlay)
-               .setOnClickListener(v -> Urls.open(getActivity(), LibreraX.DOWNLOAD_URL_PLAY));
-
-        // A reader who came by F-Droid may have no Play store to take the badge up on, so that
-        // build is also shown where the APK itself can be fetched.
-        TextView libreraXGithub = inflate.findViewById(R.id.libreraXGithub);
-        libreraXGithub.setVisibility(TxtUtils.visibleIf(AppsConfig.IS_FDROID));
-        if (AppsConfig.IS_FDROID) {
-            asButton(libreraXGithub);
-            // After asButton, which flattens the text and would take the bold with it.
-            libreraXGithub.setText(getText(R.string.librerax_github));
-            libreraXGithub.setOnClickListener(
-                    v -> Urls.open(getActivity(), LibreraX.DOWNLOAD_URL_GITHUB));
-        }
-
         inflate.findViewById(R.id.cleanRecent)
                .
 
@@ -2751,40 +2373,6 @@ public class PrefFragment2 extends UIFragment {
                    }
                });
 
-        // licences link
-        asButton(inflate.findViewById(R.id.libraryLicenses)).
-
-                                                                     setOnClickListener(new OnClickListener() {
-
-            @Override public void onClick(View v) {
-                AlertDialog.Builder alert = new AlertDialog.Builder(getActivity());
-                alert.setTitle(R.string.licenses_for_libraries);
-
-                WebView wv = new WebView(getActivity());
-                wv.loadUrl("file:///android_asset/licenses.html");
-                wv.setWebViewClient(new WebViewClient() {
-                    @Override public boolean shouldOverrideUrlLoading(WebView view, String url) {
-                        view.loadUrl(url);
-                        return true;
-                    }
-                });
-
-                alert.setView(wv);
-                alert.setNegativeButton(R.string.close, new DialogInterface.OnClickListener() {
-                    @Override public void onClick(DialogInterface dialog, int id) {
-                        dialog.dismiss();
-                    }
-                });
-                AlertDialog create = alert.create();
-                create.setOnDismissListener(new OnDismissListener() {
-
-                    @Override public void onDismiss(DialogInterface dialog) {
-                        Keyboards.hideNavigation(getActivity());
-                    }
-                });
-                create.show();
-            }
-        });
 
         asButton(inflate.findViewById(R.id.docSearch))
                 .
@@ -2950,7 +2538,6 @@ public class PrefFragment2 extends UIFragment {
 
         TxtUtils.updateAllLinks(inflate, true);
         paintLinkButtons(inflate);
-        paintLibreraXBlock(inflate);
         TintUtil.setBackgroundFillColor(panelRecent, TintUtil.color);
         return inflate;
 
@@ -3003,13 +2590,6 @@ public class PrefFragment2 extends UIFragment {
         return button;
     }
 
-    /**
-     * The buttons about the app itself, under its section: boxes of several lines, most with an
-     * app's mark in them, kept to the round the cards are rather than drawn as pills.
-     */
-    private static final int[] APP_BOXES = {R.id.onRateIt, R.id.downloadPRO, R.id.libreraXGithub,
-            R.id.whatIsNew, R.id.libraryLicenses, R.id.onMailSupport, R.id.openWeb, R.id.openBeta,
-            R.id.openWiki, R.id.onTelegram};
 
     /** The flavours that are the app to stay on; every other one is asked to move. */
     private static final List<String> CURRENT_FLAVORS = Arrays.asList("librera", "pro", "fdroid");
@@ -3049,14 +2629,6 @@ public class PrefFragment2 extends UIFragment {
         }, start, start + name.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
     }
 
-    private static void markAppBoxes(View root) {
-        for (int id : APP_BOXES) {
-            View view = root.findViewById(id);
-            if (view != null) {
-                view.setTag(R.id.cardShape, Boolean.TRUE);
-            }
-        }
-    }
 
     /** Cuts a button's ring and its mark from the colour its own word is drawn in. */
     private void paintLinkButton(TextView button) {
@@ -3072,47 +2644,6 @@ public class PrefFragment2 extends UIFragment {
         }
     }
 
-    /**
-     * The app's own icon, drawn square. What the package manager hands back is an adaptive
-     * icon, which cuts itself to whatever shape the launcher uses - a circle here - the moment
-     * it is drawn. Its two layers are drawn instead, over the bleed a square mask cuts, so the
-     * art comes out whole.
-     */
-    private Drawable squareAppIcon() {
-        Resources res = getResources();
-        String name = res.getResourceEntryName(getActivity().getApplicationInfo().icon);
-        // Two flavours keep an adaptive icon under the same name as their raster, and an
-        // adaptive icon wins the lookup from API 26 on. The rasters are kept a second time
-        // under drawable, where nothing shadows them, so the square art is asked for there
-        // first and the mipmap only answers for the flavours that have no adaptive version.
-        for (String kind : new String[]{"drawable", "mipmap"}) {
-            int id = res.getIdentifier(name, kind, getActivity().getPackageName());
-            if (id != 0) {
-                Drawable raster = ContextCompat.getDrawable(getActivity(), id);
-                if (raster instanceof BitmapDrawable) {
-                    return raster;
-                }
-            }
-        }
-        Drawable icon = Apps.getApplicationImage(getActivity());
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O || !(icon instanceof AdaptiveIconDrawable)) {
-            return icon;
-        }
-        AdaptiveIconDrawable adaptive = (AdaptiveIconDrawable) icon;
-        int size = Dips.dpToPx(72);
-        // The adaptive canvas is 108dp wide and only its middle 72dp is ever shown, so each
-        // layer is drawn half again as wide as the square and centred in it.
-        int bleed = size / 4;
-        Bitmap bitmap = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888);
-        Canvas canvas = new Canvas(bitmap);
-        for (Drawable layer : new Drawable[]{adaptive.getBackground(), adaptive.getForeground()}) {
-            if (layer != null) {
-                layer.setBounds(-bleed, -bleed, size + bleed, size + bleed);
-                layer.draw(canvas);
-            }
-        }
-        return new BitmapDrawable(getResources(), bitmap);
-    }
 
     /** Rounds a mark's corners the way an app icon is rounded, by a fifth of its own width. */
     private void roundCorners(ImageView mark) {
@@ -3128,29 +2659,6 @@ public class PrefFragment2 extends UIFragment {
         mark.setImageDrawable(rounded);
     }
 
-    /**
-     * The LibreraX block is not a link, but it stands in a column with two that are and has to
-     * read as one of them: it is given the same ring, in the colour the pass has just settled
-     * on, and the same insets TintUtil.asLinkButton gives a button.
-     */
-    private void paintLibreraXBlock(View inflate) {
-        View block = inflate.findViewById(R.id.libreraXBlock);
-        TextView link = inflate.findViewById(R.id.whatIsNew);
-        if (block == null || link == null) {
-            return;
-        }
-        block.setBackgroundResource(R.drawable.bg_button_outline_card);
-        // The same insets a button with a mark inside it takes, so the marks of the three
-        // boxes start at one edge.
-        block.setPadding(Dips.DP_10, Dips.DP_8, Dips.DP_10, Dips.DP_8);
-        if (block.getLayoutParams() instanceof ViewGroup.MarginLayoutParams) {
-            ViewGroup.MarginLayoutParams lp = (ViewGroup.MarginLayoutParams) block.getLayoutParams();
-            lp.leftMargin = lp.rightMargin = Dips.DP_8;
-            lp.topMargin = lp.bottomMargin = Dips.DP_4;
-            block.setLayoutParams(lp);
-        }
-        TintUtil.setRingColor(block, link.getCurrentTextColor());
-    }
 
     /**
      * Draws a picture into a square of the given size, as it is. The icon is taken from a
@@ -3394,26 +2902,6 @@ public class PrefFragment2 extends UIFragment {
         super.onCreate(savedInstanceState);
     }
 
-    public void onEmail() {
-        final Intent emailIntent = new Intent(android.content.Intent.ACTION_SEND);
-
-        String string = getResources().getString(R.string.my_email)
-                                      .replace("<u>", "")
-                                      .replace("</u>", "");
-        final String[] aEmailList = {string};
-        emailIntent.putExtra(android.content.Intent.EXTRA_EMAIL, aEmailList);
-        emailIntent.putExtra(android.content.Intent.EXTRA_SUBJECT,
-                Apps.getApplicationName(getContext()) + " " + Apps.getVersionName(getContext()));
-        emailIntent.setType("plain/text");
-        emailIntent.putExtra(android.content.Intent.EXTRA_TEXT, "Hi Support, ");
-
-        try {
-            startActivity(Intent.createChooser(emailIntent, getActivity().getString(R.string.send_mail)));
-        } catch (android.content.ActivityNotFoundException ex) {
-            Toast.makeText(getContext(), R.string.there_are_no_email_applications_installed_, Toast.LENGTH_SHORT)
-                 .show();
-        }
-    }
 
     public String getFullDeviceInfo() {
         return "(" + Build.BRAND + ", " + Build.MODEL + ", " + android.os.Build.VERSION.RELEASE + ", " + Dips.screenWidthDP() + "dp" + ")";

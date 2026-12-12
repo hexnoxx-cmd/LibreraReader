@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">退出时自动备份当前状态</string>
    <string name="product">软件说明</string>
    <string name="version">当前版本</string>
-   <string name="licence_gnu_gpl_v3_0">许可:GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">第三方库许可</string>
-   <string name="autor_ivan_ivanenko">作者:Ivan Ivanenko</string>
-   <string name="support">支持邮箱</string>
    <string name="web">官网</string>
    <string name="changelog">更新日志</string>
-   <string name="beta_version">测试版</string>
    <string name="archive">压缩包</string>
    <string name="rate_pdf_reader1">请在 Google Play 上为本应用留下评价。这对我们非常重要</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">恢复默认值?</string>
    <string name="send_file_to">发送文件到</string>
    <string name="apply_a_new_screen_orientation_">确认旋转屏幕？</string>
-   <string name="send_mail">发送邮件</string>
    <string name="do_you_want_to_clear_everything_">确认全部清空？</string>
    <string name="new_beta_version_available">有新的测试版可用</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">文件名</string>
    <string name="by_size">文件大小</string>
    <string name="by_date">时间</string>
-   <string name="by_sync_date">同步日期</string>
    <string name="by_title">标题</string>
    <string name="by_author">作者</string>
    <string name="by_series">丛书</string>
@@ -463,7 +456,6 @@
    <string name="link_color">链接颜色</string>
    <string name="show_battery_percentage">显示电量</string>
    <string name="show_current_time">显示时间</string>
-   <string name="telegram_channel">Telegram频道</string>
    <string name="zoom_in_out_using_the_volume_keys">用音量键缩放</string>
    <string name="tag">标签名称</string>
    <string name="no_tag">无标签</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">对称裁剪</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">显示PDF元数据中的作者和书名</string>
    <string name="meta_tags">元标签</string>
-   <string name="librera_pro"><b>Librera PRO</b>：无广告应用，同时移除本应用中的广告</string>
    <string name="annotation">注释</string>
    <string name="book">书名</string>
    <string name="information">信息</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">永久删除此文件？无法恢复。</string>
    <string name="logout">退出</string>
    <string name="cloud_not_connected">未连接网盘</string>
-   <string name="cloud_sync_folder">云同步文件夹</string>
    <string name="clouds">网盘</string>
    <string name="librera_cloud">Librera云</string>
    <string name="hide_search_bar">隐藏搜索栏</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">添加配置文件</string>
    <string name="main">主要</string>
    <string name="do_you_want_to_switch_profile_">您要切换配置文件吗？</string>
-   <string name="sync_error">同步错误</string>
-   <string name="sign_in">登入</string>
-   <string name="sign_out">登出</string>
-   <string name="wifi_sync_only">仅WiFi时同步</string>
-   <string name="sync_google_drive">同步 (Google Drive)</string>
-   <string name="webdav_password_hint">Nextcloud：密码留空即可在浏览器中登录。</string>
    <string name="single_tap_to_select_text">单击选择文本</string>
-   <string name="sync_book">同步书籍</string>
-   <string name="remove_from_cloud">从云端移除</string>
-   <string name="remove_from_cloud_confirm">本书保留在此设备上。它将从云端以及您其他已同步的设备中删除。</string>
    <string name="sync">同步</string>
    <string name="synchronized_folder">同步文件夹</string>
-   <string name="today">今天</string>
    <string name="downloads">下载</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">文件夹不是空的。仍要删除？</string>
    <string name="synchronized_books">同步书籍</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">在屏上显示点击区(虚线)</string>
    <string name="show_the_last_page_with_the_red_line">用条纹标记最后一页</string>
    <string name="show_dividing_lines_on_pages_more_contrast">高亮分页符</string>
-   <string name="clear_log">清除日志</string>
    <string name="floating_bookmark">浮动书签</string>
    <string name="animate_sync_progress">显示同步进度动画</string>
-   <string name="pull_to_start_sync">手动同步(下拉刷新)</string>
    <string name="show_book_title">顶部显示书名</string>
    <string name="delete_reading_progress">重置进度</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">忽略包含.nomedia文件的文件夹</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">无障碍</string>
    <string name="web_search_google">网络搜索(谷歌等)</string>
    <string name="synced_books">同步的书籍</string>
-   <string name="sync_status_synced">已同步</string>
-   <string name="sync_status_syncing">正在同步…</string>
-   <string name="sync_status_never">尚未同步</string>
    <string name="user_styles">用户样式</string>
    <string name="engine">引擎</string>
    <string name="restart_manually">重启应用后生效</string>

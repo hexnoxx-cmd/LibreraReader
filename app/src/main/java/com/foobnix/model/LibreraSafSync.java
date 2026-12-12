@@ -49,8 +49,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
  * an uninstall wipes. The user can hand over the Librera folder through the system's picker as
  * well, and this keeps the two in step: every file of every {@code profile.*} folder is copied to
  * whichever side has the older one. The profile code itself goes on reading and writing plain
- * files, as it does everywhere else; the Google Drive sync works the same way, see
- * {@link com.foobnix.drive.GFile}.
+ * files, as it does everywhere else.
  *
  * A document uri's file cannot be given a modification time, so each copy is remembered: a file
  * that has changed since its last copy on one side only is copied over the other, and one changed

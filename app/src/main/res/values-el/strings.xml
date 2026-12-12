@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Αυτόματη εξαγωγή (εφεδρική) τρέχουσα συνεδρία κατά την έξοδο</string>
    <string name="product">Προϊόν</string>
    <string name="version">Εκδοχή</string>
-   <string name="licence_gnu_gpl_v3_0">Άδεια: gnu gpl v3.0</string>
-   <string name="licenses_for_libraries">Άδειες βιβλιοθηκών</string>
-   <string name="autor_ivan_ivanenko">Προγραμματιστής: ivan ivanenko</string>
-   <string name="support">Υποστήριξη</string>
    <string name="web">Αρχική σελίδα</string>
    <string name="changelog">Αρχείο αλλαγών</string>
-   <string name="beta_version">Δοκιμαστική έκδοση</string>
    <string name="archive">Αρχείο</string>
    <string name="rate_pdf_reader1">Αφήστε μια κριτική για αυτήν την εφαρμογή στο Google Play. Είναι πολύ σημαντικό για εμάς</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Επαναφορά αρχικών ρυθμίσεων?</string>
    <string name="send_file_to">Αποστολή αρχείου σε</string>
    <string name="apply_a_new_screen_orientation_">Εφαρμογή νέου προσανατολισμού οθόνης;</string>
-   <string name="send_mail">Να στείλετε e-mail</string>
    <string name="do_you_want_to_clear_everything_">Καθαρίστε τα πάντα;</string>
    <string name="new_beta_version_available">Νέα έκδοση beta είναι διαθέσιμη</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Όνομα αρχείου</string>
    <string name="by_size">Μέγεθος αρχείου</string>
    <string name="by_date">Ημερομηνία</string>
-   <string name="by_sync_date">Ημερομηνία συγχρονισμού</string>
    <string name="by_title">Τίτλος</string>
    <string name="by_author">Συντάκτης</string>
    <string name="by_series">Σειρά</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Χρώμα συνδέσμου</string>
    <string name="show_battery_percentage">Εμφάνιση ποσοστού μπαταρίας</string>
    <string name="show_current_time">Εμφάνιση ρολογιού</string>
-   <string name="telegram_channel">Κανάλι τηλεγραφήματος</string>
    <string name="zoom_in_out_using_the_volume_keys">Μεγέθυνση / σμίκρυνση με πλήκτρα έντασης</string>
    <string name="tag">Ετικέτα</string>
    <string name="no_tag">Χωρίς ετικέτες</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Είδωλο καλλιέργειας</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Εξαγωγή ονομάτων συγγραφέων και τίτλων βιβλίων από μετα-δεδομένα (pdf)</string>
    <string name="meta_tags">Μετα-ετικέτες</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Μια εφαρμογή χωρίς διαφημίσεις που αφαιρεί και τις διαφημίσεις αυτής της εφαρμογής</string>
    <string name="annotation">Σχόλιο</string>
    <string name="book">Βιβλίο</string>
    <string name="information">Πληροφορίες αρχείου</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Να διαγραφεί οριστικά αυτό το αρχείο; Δεν είναι δυνατή η ανάκτησή του.</string>
    <string name="logout">Αποσύνδεση</string>
    <string name="cloud_not_connected">Το cloud δεν είναι συνδεδεμένο</string>
-   <string name="cloud_sync_folder">Φάκελος συγχρονισμού cloud</string>
    <string name="clouds">Σύννεφα</string>
    <string name="librera_cloud">Σύννεφο librera</string>
    <string name="hide_search_bar">Απόκρυψη γραμμής αναζήτησης</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Προσθήκη προφίλ</string>
    <string name="main">Κύριος</string>
    <string name="do_you_want_to_switch_profile_">Μετάβαση σε αυτό το προφίλ;</string>
-   <string name="sync_error">Σφάλμα συγχρονισμού</string>
-   <string name="sign_in">Συνδεθείτε</string>
-   <string name="sign_out">Αποσύνδεση</string>
-   <string name="wifi_sync_only">Συγχρονισμός μόνο μέσω Wi-Fi</string>
-   <string name="sync_google_drive">Συγχρονισμός (Google drive)</string>
-   <string name="webdav_password_hint">Nextcloud: αφήστε τον κωδικό κενό για να συνδεθείτε μέσω του προγράμματος περιήγησης.</string>
    <string name="single_tap_to_select_text">Επιλογή με ένα πάτημα</string>
-   <string name="sync_book">Συγχρονισμός</string>
-   <string name="remove_from_cloud">Αφαίρεση από το cloud</string>
-   <string name="remove_from_cloud_confirm">Το βιβλίο παραμένει σε αυτή τη συσκευή. Θα διαγραφεί από το cloud και από τις άλλες συγχρονισμένες συσκευές σας.</string>
    <string name="sync">Συγχρονισμός</string>
    <string name="synchronized_folder">Συγχρονισμένος φάκελος</string>
-   <string name="today">Σήμερα</string>
    <string name="downloads">Λήψεις</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Ο φάκελος δεν είναι κενός. διαγραφή ούτως ή άλλως;</string>
    <string name="synchronized_books">Συγχρονισμένα βιβλία</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Υποδείξτε ζώνες βρύσης (διακεκομμένη γραμμή)</string>
    <string name="show_the_last_page_with_the_red_line">Σήμανση της τελευταίας σελίδας με λωρίδες</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Επισημάνετε διαχωριστικά σελίδων</string>
-   <string name="clear_log">Καθαρό ημερολόγιο</string>
    <string name="floating_bookmark">Επιπλέων</string>
    <string name="animate_sync_progress">Πρόοδος συγχρονισμού animate</string>
-   <string name="pull_to_start_sync">Χειροκίνητος συγχρονισμός (à la pull-to-refresh)</string>
    <string name="show_book_title">Να εμφανίζεται πάντα ο τίτλος του βιβλίου στην κορυφή</string>
    <string name="delete_reading_progress">Επαναφορά προόδου</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Αγνοήστε τους φακέλους με αρχεία .nomedia</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Προσιτότητα</string>
    <string name="web_search_google">Αναζήτηση ιστού (Google, ...)</string>
    <string name="synced_books">Συγχρονισμένα βιβλία</string>
-   <string name="sync_status_synced">Συγχρονίστηκε</string>
-   <string name="sync_status_syncing">Συγχρονισμός…</string>
-   <string name="sync_status_never">Δεν έχει συγχρονιστεί ακόμη</string>
    <string name="user_styles">Ορισμένο από τον χρήστη</string>
    <string name="engine">Κινητήρας</string>
    <string name="restart_manually">Αυτή η αλλαγή απαιτεί μη αυτόματη επανεκκίνηση της εφαρμογής</string>

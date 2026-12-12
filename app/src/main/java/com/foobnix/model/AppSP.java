@@ -37,8 +37,6 @@ public class AppSP {
     public int readingMode = AppState.READING_MODE_BOOK;
     // the view handed to LibreraX when readingMode is not one, see LibreraX.view
     public int libreraXView = AppState.READING_MODE_BOOK;
-    public long syncTime;
-    public int syncTimeStatus;
     public String hypenLang = null;
     public boolean isCut = false;
     public boolean isDouble = false;
@@ -46,8 +44,6 @@ public class AppSP {
     public boolean isDoubleCoverAlone = false;
     public boolean isCrop = false;
     public boolean isCropSymetry = false;
-    public boolean isEnableSync;
-    public String syncRootID;
 
     public String currentProfile = "";
     public String rootPath1 = getRootDir();

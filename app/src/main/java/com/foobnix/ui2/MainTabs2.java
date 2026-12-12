@@ -38,7 +38,6 @@ import androidx.core.view.GravityCompat;
 import androidx.drawerlayout.widget.DrawerLayout;
 import androidx.drawerlayout.widget.DrawerLayout.DrawerListener;
 import androidx.localbroadcastmanager.content.LocalBroadcastManager;
-import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
 import androidx.viewpager.widget.ViewPager;
 import androidx.viewpager.widget.ViewPager.OnPageChangeListener;
 
@@ -51,8 +50,6 @@ import com.foobnix.android.utils.LOG;
 import com.foobnix.android.utils.Safe;
 import com.foobnix.android.utils.StringDB;
 import com.foobnix.android.utils.TxtUtils;
-import com.foobnix.drive.GFile;
-import com.foobnix.drive.GoogleAuth;
 import com.foobnix.librerax.LibreraX;
 import com.foobnix.ext.CacheZipUtils.CacheDir;
 import com.foobnix.model.AppBook;
@@ -85,8 +82,6 @@ import com.foobnix.pdf.info.view.MyProgressBar;
 import com.foobnix.pdf.info.wrapper.DocumentController;
 import com.foobnix.pdf.info.wrapper.UITab;
 import com.foobnix.pdf.search.activity.HorizontalViewActivity;
-import com.foobnix.pdf.search.activity.msg.GDriveSycnEvent;
-import com.foobnix.pdf.search.activity.msg.MessageSync;
 import com.foobnix.pdf.search.activity.msg.MessegeBrightness;
 import com.foobnix.pdf.search.activity.msg.MsgCloseMainTabs;
 import com.foobnix.pdf.search.activity.msg.SearchMetaMsg;
@@ -96,7 +91,6 @@ import com.foobnix.ui2.adapter.TabsAdapter2;
 import com.foobnix.ui2.fragment.BookmarksFragment2;
 import com.foobnix.ui2.fragment.BrowseFragment2;
 import com.foobnix.ui2.fragment.OpdsFragment2;
-import com.foobnix.ui2.fragment.GoogleDriveFragment2;
 import com.foobnix.ui2.fragment.PrefFragment2;
 import com.foobnix.ui2.fragment.RecentFragment2;
 import com.foobnix.ui2.fragment.SearchFragment2;
@@ -145,7 +139,6 @@ public class MainTabs2 extends AdsFragmentActivity {
     private boolean coversReleased;
     TextView toastBrightnessText, onSubscribe;
     Handler handler;
-    SwipeRefreshLayout swipeRefreshLayout;
     boolean isMyKey = false;
     OnPageChangeListener onPageChangeListener = new OnPageChangeListener() {
         UIFragment uiFragment = null;
@@ -168,9 +161,6 @@ public class MainTabs2 extends AdsFragmentActivity {
 
         @Override
         public void onPageScrollStateChanged(int state) {
-            if (isPullToRefreshEnable()) {
-                swipeRefreshLayout.setEnabled(state == ViewPager.SCROLL_STATE_IDLE);
-            }
             LOG.d("onPageSelected onPageScrollStateChanged", state);
             if (state == ViewPager.SCROLL_STATE_IDLE) {
                 check();
@@ -178,9 +168,6 @@ public class MainTabs2 extends AdsFragmentActivity {
         }
 
         public void check() {
-            if (isPullToRefreshEnable()) {
-                swipeRefreshLayout.setEnabled(!(uiFragment instanceof PrefFragment2));
-            }
         }
     };
     Runnable closeActivityRunnable = new Runnable() {
@@ -201,12 +188,6 @@ public class MainTabs2 extends AdsFragmentActivity {
     private SlidingTabLayout indicator;
     private DrawerLayout drawerLayout;
 
-    public static boolean isPullToRefreshEnable(Context a, View swipeRefreshLayout) {
-        if (a == null || swipeRefreshLayout == null) {
-            return false;
-        }
-        return AppSP.get().isEnableSync && GFile.isSignedIn(a) && BookCSS.get().isSyncPullToRefresh;
-    }
 
     public static void startActivity(Activity c, int tab) {
         final Intent intent = new Intent(c, MainTabs2.class);
@@ -282,13 +263,6 @@ public class MainTabs2 extends AdsFragmentActivity {
         }
 
 
-        // A sign-in answers for itself, whatever the answer is: the Google consent screen can
-        // come back cancelled, which the check below would otherwise swallow on the older
-        // devices.
-        if (GFile.onSignInActivityResult(this, requestCode, resultCode, data)) {
-            swipeRefreshLayout.setEnabled(isPullToRefreshEnable());
-            return;
-        }
         if (LibreraSafSync.onActivityResult(this, requestCode, resultCode, data)) {
             return;
         }
@@ -563,23 +537,8 @@ public class MainTabs2 extends AdsFragmentActivity {
         return null;
     }
 
-    public boolean isPullToRefreshEnable() {
-        return isPullToRefreshEnable(MainTabs2.this, swipeRefreshLayout);
-    }
 
 
-    public void updatePullToRefresh() {
-        if (swipeRefreshLayout == null) {
-            return;
-        }
-        boolean onPrefs = false;
-        try {
-            onPrefs = pager != null && tabFragments.get(pager.getCurrentItem()) instanceof PrefFragment2;
-        } catch (Exception e) {
-            LOG.e(e);
-        }
-        swipeRefreshLayout.setEnabled(isPullToRefreshEnable() && !onPrefs);
-    }
 
     @Override
     protected void onPostCreate(Bundle savedInstanceState) {
@@ -590,7 +549,6 @@ public class MainTabs2 extends AdsFragmentActivity {
             BrightnessHelper.applySystemBrigtness(this);
             hideOverlay();
     //    }
-        GFile.runSyncService(this);
     }
 
     /**
@@ -723,17 +681,6 @@ public class MainTabs2 extends AdsFragmentActivity {
         imageMenuParent = findViewById(R.id.imageParent1);
         imageMenuParent.setBackgroundColor(SlidingTabLayout.floatingTint(TintUtil.color));
 
-        swipeRefreshLayout = findViewById(R.id.swipeRefreshLayout);
-        swipeRefreshLayout.setColorSchemeColors(TintUtil.color);
-
-        swipeRefreshLayout.setOnRefreshListener(new SwipeRefreshLayout.OnRefreshListener() {
-            @Override
-            public void onRefresh() {
-                swipeRefreshLayout.setRefreshing(false);
-                GFile.runSyncService(MainTabs2.this, true);
-            }
-        });
-
         overlay = findViewById(R.id.overlay);
 
         // The library lies under the book being read, and its covers - dozens of them on a
@@ -745,10 +692,6 @@ public class MainTabs2 extends AdsFragmentActivity {
         toastBrightnessText.setVisibility(View.GONE);
         TintUtil.setDrawableTint(toastBrightnessText.getCompoundDrawables()[0], Color.WHITE);
 
-        // Signed in to sync: its tab shown, once
-        if (GFile.isSignedIn(this) && UITab.showSyncTabOnce()) {
-            AppProfile.save(this);
-        }
         tabFragments = new ArrayList<UIFragment>();
 
         try {
@@ -830,17 +773,11 @@ public class MainTabs2 extends AdsFragmentActivity {
             @Override
             public void onDrawerSlide(View arg0, float arg1) {
                 LOG.d("drawerLayout-onDrawerSlide");
-                if (AppSP.get().isEnableSync) {
-                    swipeRefreshLayout.setEnabled(false);
-                }
             }
 
             @Override
             public void onDrawerOpened(View arg0) {
                 LOG.d("drawerLayout-onDrawerOpened");
-                if (AppSP.get().isEnableSync) {
-                    swipeRefreshLayout.setEnabled(false);
-                }
             }
 
             @Override
@@ -849,10 +786,6 @@ public class MainTabs2 extends AdsFragmentActivity {
                 try {
                     tabFragments.get(pager.getCurrentItem()).onSelectFragment();
 
-                    if (isPullToRefreshEnable(MainTabs2.this, swipeRefreshLayout)) {
-                        swipeRefreshLayout.setEnabled(true);
-                        swipeRefreshLayout.setColorSchemeColors(TintUtil.color);
-                    }
                 } catch (Exception e) {
                     LOG.e(e);
                 }
@@ -864,7 +797,6 @@ public class MainTabs2 extends AdsFragmentActivity {
         } else {
             indicator = findViewById(R.id.slidingTabs2);
         }
-        indicator.addSwipeRefreshLayout(swipeRefreshLayout);
         indicator.setVisibility(View.VISIBLE);
         indicator.init();
 
@@ -1080,50 +1012,9 @@ public class MainTabs2 extends AdsFragmentActivity {
         });
     }
 
-    // Most syncs find nothing to do and are over in a moment: only one that takes a while is
-    // shown, as the Sync tab's icon turning - no line across the whole bar
-    private final Runnable showSyncProgress = () -> {
-        final int tab = syncTabIndex();
-        if (tab >= 0 && indicator != null) {
-            indicator.spinTabIcon(tab, R.drawable.glyphicons_82_refresh);
-        }
-    };
 
-    /** Where the Sync tab stands in the bar, -1 when it is not shown. */
-    private int syncTabIndex() {
-        if (tabFragments == null) {
-            return -1;
-        }
-        for (int i = 0; i < tabFragments.size(); i++) {
-            if (tabFragments.get(i) instanceof GoogleDriveFragment2) {
-                return i;
-            }
-        }
-        return -1;
-    }
 
-    // The message also lets go of the pull-to-refresh wheel that may have started the sync.
-    @Subscribe(threadMode = ThreadMode.MAIN)
-    public void onShowSycn(MessageSync msg) {
-        try {
-            swipeRefreshLayout.setRefreshing(false);
-            showSyncState(msg.state == MessageSync.STATE_VISIBLE);
-        } catch (Exception e) {
-            LOG.e(e);
-        }
-    }
 
-    private void showSyncState(boolean running) {
-        if (indicator == null) {
-            return;
-        }
-        indicator.removeCallbacks(showSyncProgress);
-        if (running) {
-            indicator.postDelayed(showSyncProgress, 400);
-        } else {
-            indicator.stopTabIcon();
-        }
-    }
 
     @Subscribe
     public void onMessegeBrightness(MessegeBrightness msg) {
@@ -1188,10 +1079,7 @@ public class MainTabs2 extends AdsFragmentActivity {
     @Override
     protected void onResume() {
         super.onResume();
-        // A sync that started or ended while the library was away
-        showSyncState(com.foobnix.work.SynctornizatoinWorker.isRunning);
 
-        //AppsConfig.isCloudsEnable = UITab.isShowCloudsPreferences();
         AppsConfig.isCloudsEnable = false;
 
         LOG.d(TAG, "onResume");
@@ -1215,9 +1103,6 @@ public class MainTabs2 extends AdsFragmentActivity {
         LocalBroadcastManager.getInstance(this)
                              .registerReceiver(selfTestFinished, new IntentFilter(com.foobnix.work.SelfTestWorker.ACTION_FINISHED));
         com.foobnix.work.SelfTestWorker.showSummaryIfReady(this);
-        if (swipeRefreshLayout != null) {
-            swipeRefreshLayout.setEnabled(isPullToRefreshEnable());
-        }
         askForLostLibraryStorage(this);
 
         try {
@@ -1298,8 +1183,6 @@ public class MainTabs2 extends AdsFragmentActivity {
     @Override
     public void onDestroy() {
 
-        GFile.timeout = 0;
-        GFile.runSyncService(this);
 
         if (handler != null) {
             handler.removeCallbacksAndMessages(null);

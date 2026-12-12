@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Шығу кезінде ағымдағы сеансты автоматты түрде экспорттау (резервтік көшіру)</string>
    <string name="product">Өнім</string>
    <string name="version">Нұсқа</string>
-   <string name="licence_gnu_gpl_v3_0">Лицензия: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Кітапханалар \ \'Лицензиялары</string>
-   <string name="autor_ivan_ivanenko">Әзірлеуші: Иван Иваненко</string>
-   <string name="support">Қолдау</string>
    <string name="web">Басты бет</string>
    <string name="changelog">Өзгерістер журналы</string>
-   <string name="beta_version">Бета нұсқасы</string>
    <string name="archive">Мұрағат</string>
    <string name="rate_pdf_reader1">Осы қолданба туралы пікірді Google Play-де қалдырыңыз. Бұл біз үшін өте маңызды</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Әдепкі бойынша қалпына келтіру керек пе?</string>
    <string name="send_file_to">Файлды жіберу</string>
    <string name="apply_a_new_screen_orientation_">Жаңа экран бағдарын қолдану керек пе?</string>
-   <string name="send_mail">Электрондық поштаны жіберу</string>
    <string name="do_you_want_to_clear_everything_">Барлығын тазалау керек пе?</string>
    <string name="new_beta_version_available">Жаңа Beta нұсқасы қол жетімді</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Файл атауы</string>
    <string name="by_size">Файл өлшемі</string>
    <string name="by_date">Күні</string>
-   <string name="by_sync_date">Синхрондау күні</string>
    <string name="by_title">Атауы</string>
    <string name="by_author">Автор</string>
    <string name="by_series">Серия</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Сілтеме түсі</string>
    <string name="show_battery_percentage">Батарея пайызын көрсетіңіз</string>
    <string name="show_current_time">Сағатты көрсету</string>
-   <string name="telegram_channel">Телеграмма арнасы</string>
    <string name="zoom_in_out_using_the_volume_keys">Дыбыс деңгейі пернелерімен масштабтау / кішірейту</string>
    <string name="tag">Тег</string>
    <string name="no_tag">Тегтер жоқ</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Айналдырылған дақыл</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Авторлардың атауын және метадеректерден кітаптың атауын шығарып алу (PDF)</string>
    <string name="meta_tags">Мета тегтері</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Осы қолданбадағы жарнаманы да алып тастайтын жарнамасыз қолданба</string>
    <string name="annotation">Аннотация</string>
    <string name="book">Кітап</string>
    <string name="information">Файл туралы ақпарат</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Бұл файлды біржола жою керек пе? Оны қалпына келтіру мүмкін емес.</string>
    <string name="logout">Шығу</string>
    <string name="cloud_not_connected">Бұлт қосылмаған</string>
-   <string name="cloud_sync_folder">Бұлтты синхрондау қалтасы</string>
    <string name="clouds">Бұлттар</string>
    <string name="librera_cloud">Liberty Cloud</string>
    <string name="hide_search_bar">Іздеу жолағын жасыру</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Профиль қосу</string>
    <string name="main">Бастысы</string>
    <string name="do_you_want_to_switch_profile_">Басқа профильге ауысу керек пе?</string>
-   <string name="sync_error">Синхрондау қатесі</string>
-   <string name="sign_in">Кіру</string>
-   <string name="sign_out">Шығу</string>
-   <string name="wifi_sync_only">Тек Wi-Fi синхрондалуы</string>
-   <string name="sync_google_drive">Синхрондау (Google drive)</string>
-   <string name="webdav_password_hint">Nextcloud: браузер арқылы кіру үшін құпиясөзді бос қалдырыңыз.</string>
    <string name="single_tap_to_select_text">Мәтінді таңдау үшін бір рет түртіңіз</string>
-   <string name="sync_book">Кітапты синхрондау</string>
-   <string name="remove_from_cloud">Бұлттан жою</string>
-   <string name="remove_from_cloud_confirm">Кітап осы құрылғыда қалады. Ол бұлттан және басқа синхрондалған құрылғыларыңыздан жойылады.</string>
    <string name="sync">Синхрондау</string>
    <string name="synchronized_folder">Синхрондалған қалта</string>
-   <string name="today">Бүгін</string>
    <string name="downloads">Жүктеулер</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Қалта бос емес. бәрібір жою керек пе?</string>
    <string name="synchronized_books">Синхрондалған кітаптар</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Экрандағы сенсорлық аймақтарды көрсету</string>
    <string name="show_the_last_page_with_the_red_line">Соңғы бетті жолақтармен белгілеу</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Беттердегі бөлгіш сызықтарды контрастын көрсету</string>
-   <string name="clear_log">Таза журналы</string>
    <string name="floating_bookmark">Өзгермелі бетбелгі</string>
    <string name="animate_sync_progress">Синхрондау барысының анимациясын көрсету</string>
-   <string name="pull_to_start_sync">Синхрондауды бастау үшін тартыңыз</string>
    <string name="show_book_title">Күй жолағында кітап атауын көрсету</string>
    <string name="delete_reading_progress">Оқу үлгерімін жою</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">.nomedia файлдары бар қалталарды елемеңіз</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Қолжетімділік</string>
    <string name="web_search_google">Веб-іздеу (Google, ...)</string>
    <string name="synced_books">Синхрондалған кітаптар</string>
-   <string name="sync_status_synced">Синхрондалды</string>
-   <string name="sync_status_syncing">Синхрондалуда…</string>
-   <string name="sync_status_never">Әлі синхрондалмаған</string>
    <string name="user_styles">Пайдаланушы анықтаған</string>
    <string name="engine">Қозғалтқыш</string>
    <string name="restart_manually">Бұл өзгеріс қолданбаны қолмен қайта іске қосуды талап етеді</string>

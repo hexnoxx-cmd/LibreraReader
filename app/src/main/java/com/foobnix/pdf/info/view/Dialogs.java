@@ -53,7 +53,6 @@ import com.foobnix.android.utils.UI;
 import com.foobnix.android.utils.Vibro;
 import com.foobnix.android.utils.Views;
 import com.foobnix.dao2.FileMeta;
-import com.foobnix.drive.GFile;
 import com.foobnix.hypen.HypenUtils;
 import com.foobnix.model.AppSP;
 import com.foobnix.model.AppState;
@@ -519,65 +518,6 @@ public class Dialogs {
 
     }
 
-    public static void showSyncLOGDialog(Activity a) {
-        TextView result = new TextView(a);
-
-        final AtomicBoolean flag = new AtomicBoolean(true);
-
-        new Thread(() -> {
-            while (flag.get()) {
-                a.runOnUiThread(() -> result.setText(GFile.debugOut.toString()));
-                try {
-                    Thread.sleep(1000);
-                } catch (InterruptedException e) {
-
-                }
-            }
-        }, "@T showSyncLOGDialog").start();
-
-
-        result.setText(GFile.debugOut.toString());
-
-        result.setTextSize(12);
-        result.setText(GFile.debugOut.toString());
-
-        // The log scrolls on its own, so the button under it stays in view however long the log
-        // runs. Clearing sits at the foot of the sheet, drawn as the panel's buttons are: a ring
-        // in the link colour.
-        ScrollView scroll = new ScrollView(a);
-        scroll.addView(result);
-
-        TextView clear = new TextView(a);
-        clear.setText(R.string.clear_log);
-        TypedArray link = a.obtainStyledAttributes(new int[]{android.R.attr.textColorLink});
-        ColorStateList linkColor = link.getColorStateList(0);
-        link.recycle();
-        if (linkColor != null) {
-            clear.setTextColor(linkColor);
-        }
-        clear.setOnClickListener(v -> {
-            GFile.clearDebug();
-            result.setText(GFile.debugOut.toString());
-        });
-
-        LinearLayout root = new LinearLayout(a);
-        root.setOrientation(LinearLayout.VERTICAL);
-        root.setPadding(Dips.DP_5, Dips.DP_5, Dips.DP_5, Dips.DP_5);
-        root.addView(scroll, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
-                                                           (int) (Dips.screenHeight() * 0.6)));
-        root.addView(clear);
-        TintUtil.asLinkButton(clear);
-
-        AlertDialog dialog = new AlertDialog.Builder(a)
-                .setView(root)
-                .setNegativeButton(R.string.close, null)
-                .create();
-        dialog.setOnDismissListener(d -> {
-            flag.set(false);
-            Keyboards.hideNavigation(a);
-        });
-        dialog.show();
-    }
 
     public static void testWebView(final Activity a, final String path) {
 

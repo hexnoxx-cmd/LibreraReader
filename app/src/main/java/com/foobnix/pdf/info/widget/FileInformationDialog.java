@@ -31,7 +31,6 @@ import com.foobnix.android.utils.ResultResponse;
 import com.foobnix.android.utils.TxtUtils;
 import com.foobnix.android.utils.Views;
 import com.foobnix.dao2.FileMeta;
-import com.foobnix.drive.GFile;
 import com.foobnix.ext.PageEstimate;
 import com.foobnix.model.AppBookmark;
 import com.foobnix.pdf.info.AppsConfig;
@@ -806,9 +805,7 @@ public class FileInformationDialog {
 
                                @Override protected Boolean doInBackground(Object... objects) {
                                    try {
-                                       GFile.deleteRemoteFile(file);
                                        a.runOnUiThread(onDeleteAction);
-                                       //GFile.runSyncService(a);
                                    } catch (Exception e) {
                                        LOG.e(e);
                                        return false;

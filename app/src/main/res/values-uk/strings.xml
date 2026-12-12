@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Автоматичний експорт налаштувань додатка, прогресу читання книжок та закладок.</string>
    <string name="product">Назва</string>
    <string name="version">Версія</string>
-   <string name="licence_gnu_gpl_v3_0">Ліцензія: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Ліцензії для бібліотек</string>
-   <string name="autor_ivan_ivanenko">Автор: Іван Іваненко</string>
-   <string name="support">Підтримка</string>
    <string name="web">Web</string>
    <string name="changelog">Список змін</string>
-   <string name="beta_version">Бета-версія</string>
    <string name="archive">Архів версій</string>
    <string name="rate_pdf_reader1">Будь ласка, напишіть відгук про цей застосунок у Google Play. Це дуже важливо для нас</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Ви хочете відновити значення за замовчуванням?</string>
    <string name="send_file_to">Надіслати файл</string>
    <string name="apply_a_new_screen_orientation_">Застосувати нову орієнтацію екрана?</string>
-   <string name="send_mail">Написати листа</string>
    <string name="do_you_want_to_clear_everything_">Ви дійсно хочете все очистити?</string>
    <string name="new_beta_version_available">Доступна нова бета-версія</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Назва файлу</string>
    <string name="by_size">Розмір</string>
    <string name="by_date">Дата створення файлу</string>
-   <string name="by_sync_date">Дата синхронізації</string>
    <string name="by_title">Назва книги</string>
    <string name="by_author">Автор книги</string>
    <string name="by_series">Серія</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Посилання на колір</string>
    <string name="show_battery_percentage">Показати відсоток акумулятора</string>
    <string name="show_current_time">Показати поточний час</string>
-   <string name="telegram_channel">Телеграма каналу</string>
    <string name="zoom_in_out_using_the_volume_keys">Зміна масштабу клавішами регулювання гучності</string>
    <string name="tag">Теґ</string>
    <string name="no_tag">Немає теґу</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Обрізання меж симетрично</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Показувати авторів та назви книг PDF з метатеґів</string>
    <string name="meta_tags">Метатеґи</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Застосунок без реклами, який прибирає рекламу й у цьому застосунку</string>
    <string name="annotation">Анотація</string>
    <string name="book">Книга</string>
    <string name="information">Інформація</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Видалити цей файл назавжди? його не можна відновити.</string>
    <string name="logout">Вийти</string>
    <string name="cloud_not_connected">Хмара не під\'єднана</string>
-   <string name="cloud_sync_folder">Тека синхронізації Cloud</string>
    <string name="clouds">Хмари</string>
    <string name="librera_cloud">Хмара бібліотек</string>
    <string name="hide_search_bar">Сховати панель пошуку</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Додати профіль</string>
    <string name="main">Головний</string>
    <string name="do_you_want_to_switch_profile_">Перейти до іншого профілю?</string>
-   <string name="sync_error">Помилка синхронізації</string>
-   <string name="sign_in">Увійти</string>
-   <string name="sign_out">Вийти з акаунта</string>
-   <string name="wifi_sync_only">Синхронізація лише через Wi-Fi</string>
-   <string name="sync_google_drive">Синхронізація (Диск google)</string>
-   <string name="webdav_password_hint">Nextcloud: залиште пароль порожнім, щоб увійти через браузер.</string>
    <string name="single_tap_to_select_text">Натисніть один раз, щоб вибрати текст</string>
-   <string name="sync_book">Синхронізувати книгу</string>
-   <string name="remove_from_cloud">Видалити з хмари</string>
-   <string name="remove_from_cloud_confirm">Книга залишиться на цьому пристрої. Її буде видалено з хмари та з інших ваших синхронізованих пристроїв.</string>
    <string name="sync">Синхронізація</string>
    <string name="synchronized_folder">Синхронізована тека</string>
-   <string name="today">Сьогодні</string>
    <string name="downloads">Завантаження</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Тека не порожня. Все одно видалити?</string>
    <string name="synchronized_books">Синхронізовані книги</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Показувати зони торкання на екрані</string>
    <string name="show_the_last_page_with_the_red_line">Позначати останню сторінку смугами</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Показувати контрастніші розділові лінії на сторінках</string>
-   <string name="clear_log">Очистити журнал</string>
    <string name="floating_bookmark">Плаваючою закладкою</string>
    <string name="animate_sync_progress">Показати анімацію виконання синхронізації</string>
-   <string name="pull_to_start_sync">Потягніть, щоб почати синхронізацію</string>
    <string name="show_book_title">Показати назву книги в рядку стану</string>
    <string name="delete_reading_progress">Видалити хід читання</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Ігнорувати теки з файлами .nomedia</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Доступність</string>
    <string name="web_search_google">Веб-пошук (Google, ...)</string>
    <string name="synced_books">Синхронізовані книги</string>
-   <string name="sync_status_synced">Синхронізовано</string>
-   <string name="sync_status_syncing">Синхронізація…</string>
-   <string name="sync_status_never">Ще не синхронізовано</string>
    <string name="user_styles">Користувацькі</string>
    <string name="engine">Двигун</string>
    <string name="restart_manually">Ця зміна вимагає ручного перезапуску програми</string>

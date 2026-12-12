@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">एप्लिकेशन सेटिंग्स के स्वचालित निर्यात (बैकअप), किताबें पढ़ने और बुकमार्क्स की प्रगति</string>
    <string name="product">उत्पाद</string>
    <string name="version">संस्करण</string>
-   <string name="licence_gnu_gpl_v3_0">लाइसेंस: जीएनयू जीपीएल v3.0</string>
-   <string name="licenses_for_libraries">पुस्तकालयों के लिए लाइसेंस</string>
-   <string name="autor_ivan_ivanenko">लेखक: इवान Ivanenko</string>
-   <string name="support">समर्थन</string>
    <string name="web">वेब</string>
    <string name="changelog">परिवर्तन सूची</string>
-   <string name="beta_version">बीटा संस्करण</string>
    <string name="archive">संग्रह</string>
    <string name="rate_pdf_reader1">कृपया Google Play पर इस ऐप के बारे में प्रतिक्रिया दें। यह हमारे लिए बहुत महत्वपूर्ण है</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">क्या आप डिफ़ॉल्ट मान को पुनर्स्थापित करना चाहते हैं?</string>
    <string name="send_file_to">करने के लिए फ़ाइल भेजें</string>
    <string name="apply_a_new_screen_orientation_">एक नए स्क्रीन अभिविन्यास लागू करें?</string>
-   <string name="send_mail">मेल भेजे</string>
    <string name="do_you_want_to_clear_everything_">क्या आप सब कुछ साफ़ करना चाहते हैं?</string>
    <string name="new_beta_version_available">नया बीटा संस्करण उपलब्ध है</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">फ़ाइल का नाम</string>
    <string name="by_size">आकार</string>
    <string name="by_date">तारीख</string>
-   <string name="by_sync_date">सिंक तिथि</string>
    <string name="by_title">पुस्तक का शीर्षक</string>
    <string name="by_author">पुस्तक के लेखक</string>
    <string name="by_series">शृंखला</string>
@@ -463,7 +456,6 @@
    <string name="link_color">लिंक रंग</string>
    <string name="show_battery_percentage">बैटरी का प्रतिशत दिखाएं</string>
    <string name="show_current_time">वर्तमान समय दिखाएं</string>
-   <string name="telegram_channel">टेलीग्राम चैनल</string>
    <string name="zoom_in_out_using_the_volume_keys">वॉल्यूम कुंजियों का उपयोग करके ज़ूम इन / आउट करें</string>
    <string name="tag">टैग</string>
    <string name="no_tag">कोई टैग नहीं</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">सीमाओं को सममित रूप से क्रॉप करें</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">मेटा टैग से पीडीएफ पुस्तक के लेखक और शीर्षक को प्रदर्शित करना</string>
    <string name="meta_tags">मेटा टैग</string>
-   <string name="librera_pro"><b>Librera PRO</b>: विज्ञापन-मुक्त ऐप, जो इस ऐप से भी विज्ञापन हटा देता है</string>
    <string name="annotation">टिप्पणी</string>
    <string name="book">किताब</string>
    <string name="information">जानकारी</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">क्या इस फ़ाइल को स्थायी रूप से हटा देना चाहिए? इसे वापस प्राप्त नहीं किया जा सकता।</string>
    <string name="logout">लोग आउट</string>
    <string name="cloud_not_connected">क्लाउड कनेक्ट नहीं है</string>
-   <string name="cloud_sync_folder">क्लाउड सिंक फ़ोल्डर</string>
    <string name="clouds">बादल</string>
    <string name="librera_cloud">Librera बादल</string>
    <string name="hide_search_bar">खोज बार छुपाएं</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">प्रोफ़ाइल जोड़ें</string>
    <string name="main">मुख्य</string>
    <string name="do_you_want_to_switch_profile_">किसी अन्य प्रोफ़ाइल पर स्विच करें?</string>
-   <string name="sync_error">सिंक त्रुटि</string>
-   <string name="sign_in">दाखिल करना</string>
-   <string name="sign_out">साइन आउट</string>
-   <string name="wifi_sync_only">वाईफाई सिंक केवल</string>
-   <string name="sync_google_drive">सिंक (Google ड्राइव)</string>
-   <string name="webdav_password_hint">Nextcloud: ब्राउज़र से साइन इन करने के लिए पासवर्ड खाली छोड़ें।</string>
    <string name="single_tap_to_select_text">पाठ का चयन करने के लिए एकल-टैप करें</string>
-   <string name="sync_book">एक किताब सिंक करें</string>
-   <string name="remove_from_cloud">क्लाउड से हटाएँ</string>
-   <string name="remove_from_cloud_confirm">पुस्तक इस डिवाइस पर बनी रहेगी। इसे क्लाउड और आपके अन्य सिंक किए गए डिवाइसों से हटा दिया जाएगा।</string>
    <string name="sync">सिंक</string>
    <string name="synchronized_folder">सिंक्रनाइज़ फ़ोल्डर</string>
-   <string name="today">आज</string>
    <string name="downloads">डाउनलोड</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">फोल्डर खाली नहीं है। फिर भी हटाओ?</string>
    <string name="synchronized_books">सिंक्रनाइज़ की गई पुस्तकें</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">स्क्रीन पर टैप-ज़ोन दिखाएं</string>
    <string name="show_the_last_page_with_the_red_line">अंतिम पृष्ठ को धारियों से चिह्नित करें</string>
    <string name="show_dividing_lines_on_pages_more_contrast">अधिक विपरीत पृष्ठों पर विभाजन रेखाएं दिखाएं</string>
-   <string name="clear_log">अभिलेख साफ करो</string>
    <string name="floating_bookmark">अस्थायी बुकमार्क</string>
    <string name="animate_sync_progress">दिखाएँ सिंक प्रगति एनीमेशन</string>
-   <string name="pull_to_start_sync">सिंक्रनाइज़ करना प्रारंभ करने के लिए खींचें</string>
    <string name="show_book_title">स्टेटस बार में पुस्तक का शीर्षक दिखाएं</string>
    <string name="delete_reading_progress">पढ़ने की प्रगति को हटा दें</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">.nomedia फ़ाइलों के साथ फ़ोल्डरों को अनदेखा करें</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">पहुँच</string>
    <string name="web_search_google">वेब खोज (गूगल,...)</string>
    <string name="synced_books">समन्वयित पुस्तकें</string>
-   <string name="sync_status_synced">सिंक हो गया</string>
-   <string name="sync_status_syncing">सिंक हो रहा है…</string>
-   <string name="sync_status_never">अभी तक सिंक नहीं हुआ</string>
    <string name="user_styles">उपयोगकर्ता शैलियों</string>
    <string name="engine">यन्त्र</string>
    <string name="restart_manually">इस परिवर्तन के लिए एप्लिकेशन के मैन्युअल पुनरारंभ की आवश्यकता है</string>

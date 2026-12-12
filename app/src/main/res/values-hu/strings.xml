@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Az aktuális munkamenet automatikus exportálása (biztonsági mentés) kilépéskor</string>
    <string name="product">Termék</string>
    <string name="version">Verzió</string>
-   <string name="licence_gnu_gpl_v3_0">Licenc: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Könyvtári engedélyek</string>
-   <string name="autor_ivan_ivanenko">Készítő: Ivan Ivanenko</string>
-   <string name="support">Támogatás</string>
    <string name="web">Weboldal</string>
    <string name="changelog">Változásnapló</string>
-   <string name="beta_version">Béta verzió</string>
    <string name="archive">Archívum</string>
    <string name="rate_pdf_reader1">Kérjük, írjon véleményt erről az alkalmazásról a Google Play-en. Ez nagyon fontos nekünk</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Visszaállítja az alapértelmezettet?</string>
    <string name="send_file_to">Fájl küldése…</string>
    <string name="apply_a_new_screen_orientation_">Alkalmazza az új képernyőtájolást?</string>
-   <string name="send_mail">Levél küldése</string>
    <string name="do_you_want_to_clear_everything_">Mindent törölni szeretne?</string>
    <string name="new_beta_version_available">Az új béta verzió érhető el</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Fájlnév</string>
    <string name="by_size">Fájlméret</string>
    <string name="by_date">Dátum</string>
-   <string name="by_sync_date">Szinkronizálás dátuma</string>
    <string name="by_title">Cím</string>
    <string name="by_author">Szerző</string>
    <string name="by_series">Sorozatok</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Link színe</string>
    <string name="show_battery_percentage">Akku töltöttségi szint százalékos megjelenítése</string>
    <string name="show_current_time">Óra megjelenítése</string>
-   <string name="telegram_channel">Telegram csatorna</string>
    <string name="zoom_in_out_using_the_volume_keys">Nagyítás/kicsinyítés a hangerőgombokkal</string>
    <string name="tag">Címke</string>
    <string name="no_tag">Nincs címke</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Tükrözött körülvágás</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">A könyv szerzőjének és címének kiolvasása a metaadatokból (PDF)</string>
    <string name="meta_tags">Meta-címkék</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Egy hirdetésmentes alkalmazás, amely ebből az alkalmazásból is eltávolítja a hirdetéseket</string>
    <string name="annotation">Széljegyzet</string>
    <string name="book">Könyv</string>
    <string name="information">Fájlinformációk</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Törölnéd ezt a fájlt véglegesen? Nem lehet visszaállítani.</string>
    <string name="logout">Kijelentkezés</string>
    <string name="cloud_not_connected">A felhőtár nincs csatlakoztatva</string>
-   <string name="cloud_sync_folder">Felhő mappa szinkronizálása</string>
    <string name="clouds">Felhőtárak</string>
    <string name="librera_cloud">Librera felhő</string>
    <string name="hide_search_bar">Keresősáv elrejtése</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Profil hozzáadása</string>
    <string name="main">Fő-</string>
    <string name="do_you_want_to_switch_profile_">Váltson másik profilra?</string>
-   <string name="sync_error">Szinkronizálási hiba</string>
-   <string name="sign_in">Bejelentkezés</string>
-   <string name="sign_out">Kijelentkezés</string>
-   <string name="wifi_sync_only">Csak wifi szinkronizálás</string>
-   <string name="sync_google_drive">Szinkronizálás (Google meghajtó)</string>
-   <string name="webdav_password_hint">Nextcloud: hagyja üresen a jelszót a böngészőben történő bejelentkezéshez.</string>
    <string name="single_tap_to_select_text">Egyetlen gombbal válassza ki a szöveget</string>
-   <string name="sync_book">Szinkronizál egy könyvet</string>
-   <string name="remove_from_cloud">Eltávolítás a felhőből</string>
-   <string name="remove_from_cloud_confirm">A könyv ezen az eszközön marad. Törlődik a felhőből és a többi szinkronizált eszközödről.</string>
    <string name="sync">Szinkronizál</string>
    <string name="synchronized_folder">Szinkronizált mappát</string>
-   <string name="today">Ma</string>
    <string name="downloads">A letöltések</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">A mappa nem üres. egyébként törölni?</string>
    <string name="synchronized_books">Szinkronizált könyvek</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">A képernyőn érintse meg a csapokat</string>
    <string name="show_the_last_page_with_the_red_line">Utolsó oldal megjelölése csíkokkal</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Mutasson szétválasztó vonalakat az oldalakon, kontrasztot</string>
-   <string name="clear_log">Napló törlése</string>
    <string name="floating_bookmark">Úszó könyvjelző</string>
    <string name="animate_sync_progress">Szinkronizációs folyamat animációjának megjelenítése</string>
-   <string name="pull_to_start_sync">Húzza a szinkronizálás megkezdéséhez</string>
    <string name="show_book_title">A könyv címe az állapotsoron</string>
    <string name="delete_reading_progress">Törölje az olvasási folyamatot</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Figyelmen kívül hagyja a .nomedia fájlokat tartalmazó mappákat</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Megközelíthetőség</string>
    <string name="web_search_google">Webes kereső (Google,...)</string>
    <string name="synced_books">Szinkronizált könyvek</string>
-   <string name="sync_status_synced">Szinkronizálva</string>
-   <string name="sync_status_syncing">Szinkronizálás…</string>
-   <string name="sync_status_never">Még nincs szinkronizálva</string>
    <string name="user_styles">Felhasználó által meghatározott</string>
    <string name="engine">Motor</string>
    <string name="restart_manually">Ehhez a módosításhoz az alkalmazás manuális újraindítása szükséges</string>

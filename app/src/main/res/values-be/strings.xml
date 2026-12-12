@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Аўтаматычна экспартаваць бягучы сеанс пры выхадзе (рэзервовае капіраванне)</string>
    <string name="product">Прадукт</string>
    <string name="version">Версія</string>
-   <string name="licence_gnu_gpl_v3_0">Ліцэнзія: gnu gpl v3.0</string>
-   <string name="licenses_for_libraries">Ліцэнзіі бібліятэк</string>
-   <string name="autor_ivan_ivanenko">Распрацоўшчык: іван іваненка</string>
-   <string name="support">Падтрымка</string>
    <string name="web">Хатняя старонка</string>
    <string name="changelog">Журнал змен</string>
-   <string name="beta_version">Бэта-версія</string>
    <string name="archive">Архіў</string>
    <string name="rate_pdf_reader1">Калі ласка, пакіньце водгук пра гэты дадатак у Google Play. Гэта вельмі важна для нас</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Аднавіць стандартныя налады?</string>
    <string name="send_file_to">Адправіць файл</string>
    <string name="apply_a_new_screen_orientation_">Прымяніць новую арыентацыю экрана?</string>
-   <string name="send_mail">Адправіць электронную пошту</string>
    <string name="do_you_want_to_clear_everything_">Ясна ўсё?</string>
    <string name="new_beta_version_available">Даступная новая бэта-версія</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Імя файла</string>
    <string name="by_size">Памер файла</string>
    <string name="by_date">Дата</string>
-   <string name="by_sync_date">Дата сінхранізацыі</string>
    <string name="by_title">Назва</string>
    <string name="by_author">Аўтар</string>
    <string name="by_series">Серыял</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Колер спасылкі</string>
    <string name="show_battery_percentage">Паказаць працэнт батарэі</string>
    <string name="show_current_time">Паказаць гадзіннік</string>
-   <string name="telegram_channel">Тэлеграм канал</string>
    <string name="zoom_in_out_using_the_volume_keys">Павелічэнне/памяншэнне з дапамогай кнопак гучнасці</string>
    <string name="tag">Тэг</string>
    <string name="no_tag">Няма тэгаў</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Люстраны кадр</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Атрымаць імёны аўтараў і назвы кніг з мета-дадзеных (pdf)</string>
    <string name="meta_tags">Мета-тэгі</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Дадатак без рэкламы, які прыбірае рэкламу і ў гэтым дадатку</string>
    <string name="annotation">Анатацыя</string>
    <string name="book">Кніга</string>
    <string name="information">Інфармацыя аб файле</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Выдаліць гэты файл назаўсёды? Яго нельга аднавіць.</string>
    <string name="logout">Выйсці з сістэмы</string>
    <string name="cloud_not_connected">Воблака не падключана</string>
-   <string name="cloud_sync_folder">Тэчка воблачнай сінхранізацыі</string>
    <string name="clouds">Аблокі</string>
    <string name="librera_cloud">Воблака librera</string>
    <string name="hide_search_bar">Схаваць радок пошуку</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Дадаць профіль</string>
    <string name="main">Галоўны</string>
    <string name="do_you_want_to_switch_profile_">Пераключыцца на гэты профіль?</string>
-   <string name="sync_error">Памылка сінхранізацыі</string>
-   <string name="sign_in">Увайсці</string>
-   <string name="sign_out">Выйсці</string>
-   <string name="wifi_sync_only">Сінхранізацыя толькі праз Wi-Fi</string>
-   <string name="sync_google_drive">Сінхранізацыя (гугл дыск)</string>
-   <string name="webdav_password_hint">Nextcloud: пакіньце пароль пустым, каб увайсці праз браўзер.</string>
    <string name="single_tap_to_select_text">Выбар адным націскам</string>
-   <string name="sync_book">Сінхранізацыя</string>
-   <string name="remove_from_cloud">Выдаліць з воблака</string>
-   <string name="remove_from_cloud_confirm">Кніга застанецца на гэтай прыладзе. Яна будзе выдалена з воблака і з іншых вашых сінхранізаваных прылад.</string>
    <string name="sync">Сінхранізацыя</string>
    <string name="synchronized_folder">Сінхранізаваная папка</string>
-   <string name="today">Сёння</string>
    <string name="downloads">Загрузкі</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Папка не пустая. усё роўна выдаліць?</string>
    <string name="synchronized_books">Сінхранізаваныя кнігі</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Пазначыць зоны крана (пункцірная лінія)</string>
    <string name="show_the_last_page_with_the_red_line">Пазначаць апошнюю старонку палосамі</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Вылучыць падзельнікі старонак</string>
-   <string name="clear_log">Ачысціць часопіс</string>
    <string name="floating_bookmark">Які плавае</string>
    <string name="animate_sync_progress">Аніміраваць прагрэс сінхранізацыі</string>
-   <string name="pull_to_start_sync">Ручная сінхранізацыя (па тыпу \"пацягні для абнаўлення\")</string>
    <string name="show_book_title">Заўсёды паказваць назву кнігі зверху</string>
    <string name="delete_reading_progress">Скінуць прагрэс</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Ігнараваць тэчкі з файламі .nomedia</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Даступнасць</string>
    <string name="web_search_google">Вэб-пошук (google, ...)</string>
    <string name="synced_books">Сінхранізаваныя кнігі</string>
-   <string name="sync_status_synced">Сінхранізавана</string>
-   <string name="sync_status_syncing">Сінхранізацыя…</string>
-   <string name="sync_status_never">Яшчэ не сінхранізавана</string>
    <string name="user_styles">Карыстальніцкія стылі</string>
    <string name="engine">Рухавік</string>
    <string name="restart_manually">Гэта змяненне патрабуе ручнога перазапуску прыкладання</string>

@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Autoexportare ob exitum</string>
    <string name="product">Productum</string>
    <string name="version">Formulationis</string>
-   <string name="licence_gnu_gpl_v3_0">Licentia: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Licentiae bibliothecarum</string>
-   <string name="autor_ivan_ivanenko">Creator: Ivan Ivanenco\nInterpres: Constantine Vorobyov\nAnimadversiones: extreemator@gmail.com</string>
-   <string name="support">Auxilium artificialis</string>
    <string name="web">Situs</string>
    <string name="changelog">Index mutationum</string>
-   <string name="beta_version">Versicula beta</string>
    <string name="archive">Praeterita</string>
    <string name="rate_pdf_reader1">Quaesumus sententiam de hac applicatione in Google Play relinque. Hoc nobis maximi momenti est</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Volite recuperavisse collocationes?</string>
    <string name="send_file_to">Mitte fasciculum ad</string>
    <string name="apply_a_new_screen_orientation_">Novam orientationem scrinii adhibere?</string>
-   <string name="send_mail">Mittere epistulam</string>
    <string name="do_you_want_to_clear_everything_">Vacuefacere?</string>
    <string name="new_beta_version_available">Calda versicula beta emissa</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Nomen plicae</string>
    <string name="by_size">Mensura</string>
    <string name="by_date">Datum</string>
-   <string name="by_sync_date">Dies synchronizationis</string>
    <string name="by_title">Titulus</string>
    <string name="by_author">Effector</string>
    <string name="by_series">Series</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Color Link</string>
    <string name="show_battery_percentage">Ostendere per centum accumulatri</string>
    <string name="show_current_time">Ostendere horlogium</string>
-   <string name="telegram_channel">Telegram</string>
    <string name="zoom_in_out_using_the_volume_keys">Bullabus sonorum usare per ampliare/deminuere paginas</string>
    <string name="tag">Tag →</string>
    <string name="no_tag">Non tag</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Seges oras aequabiliter intortum</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Author imaginatio demonstrans appetibile, et in titulum libri de PDF tags meta</string>
    <string name="meta_tags">Metanotae</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Applicatio sine nuntiis, quae nuntios etiam ex hac applicatione tollit</string>
    <string name="annotation">Description</string>
    <string name="book">Liber</string>
    <string name="information">Information</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Hoc documentum perpetuo delere? Recuperari non potest.</string>
    <string name="logout">PP</string>
    <string name="cloud_not_connected">Seiuncta nubem</string>
-   <string name="cloud_sync_folder">Nubes sync folder</string>
    <string name="clouds">Nubes</string>
    <string name="librera_cloud">Nubes Librera</string>
    <string name="hide_search_bar">Investigationis occultare vectes</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Adde profile</string>
    <string name="main">Pelagus</string>
    <string name="do_you_want_to_switch_profile_">Switch ad alia profile?</string>
-   <string name="sync_error">Error sync</string>
-   <string name="sign_in">Inscribe</string>
-   <string name="sign_out">Exscribe</string>
-   <string name="wifi_sync_only">WiFi non sync</string>
-   <string name="sync_google_drive">Sync (coegi Google)</string>
-   <string name="webdav_password_hint">Nextcloud: tesseram vacuam relinque ut per navigatrum inicias.</string>
    <string name="single_tap_to_select_text">Unum eligere text-ICTUS</string>
-   <string name="sync_book">Sync liber</string>
-   <string name="remove_from_cloud">Remove e nube</string>
-   <string name="remove_from_cloud_confirm">Liber in hoc instrumento manet. E nube et ex aliis instrumentis tuis synchronizatis delebitur.</string>
    <string name="sync">Synchronizatio</string>
    <string name="synchronized_folder">Synchronized folder</string>
-   <string name="today">Hodie</string>
    <string name="downloads">Et downloads</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Folder est inanis. delete removes?</string>
    <string name="synchronized_books">Librorum synchronized</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">ICTUS sapien ostendit in screen,</string>
    <string name="show_the_last_page_with_the_red_line">Notare paginam ultimam lineis</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Dividentes vero ostendit lineae in plures paginas</string>
-   <string name="clear_log">Patet iniuriarum</string>
    <string name="floating_bookmark">Top fluens,</string>
    <string name="animate_sync_progress">Progressus animationem ostendere sync</string>
-   <string name="pull_to_start_sync">Syncing trahere incipere</string>
    <string name="show_book_title">In libro titulus ostendit status talea</string>
    <string name="delete_reading_progress">Legendi progressus delere</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Ignore folders in .nomedia files</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Accessibilitas</string>
    <string name="web_search_google">Interretialem inquisitionem (Google, ...)</string>
    <string name="synced_books">Synced libri</string>
-   <string name="sync_status_synced">Synchronizatum</string>
-   <string name="sync_status_syncing">Synchronizatur…</string>
-   <string name="sync_status_never">Nondum synchronizatum</string>
    <string name="user_styles">Styli usufructuarii</string>
    <string name="engine">Machina</string>
    <string name="restart_manually">Haec mutatio requirit a manual sileo applicationis</string>

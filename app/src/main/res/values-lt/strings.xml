@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Automatinis eksporto (atsarginės) programos parametrų, knygų skaitymo ir žymių eiga.</string>
    <string name="product">Programa</string>
    <string name="version">Versija</string>
-   <string name="licence_gnu_gpl_v3_0">Licensija: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Kitos licensijos</string>
-   <string name="autor_ivan_ivanenko">Autorius: Ivan Ivanenko</string>
-   <string name="support">Pagalba</string>
    <string name="web">Internetinis adresas</string>
    <string name="changelog">Pakeitimų žurnalas</string>
-   <string name="beta_version">Bandomoji versija</string>
    <string name="archive">Archyvas</string>
    <string name="rate_pdf_reader1">Palikite atsiliepimą apie šią programą Google Play. Tai mums labai svarbu</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Ar norite atstatyti numatytas vertes?</string>
    <string name="send_file_to">Siųsti failą</string>
    <string name="apply_a_new_screen_orientation_">Taikyti naują ekrano poziciją?</string>
-   <string name="send_mail">Siųsti elektroninį laišką</string>
    <string name="do_you_want_to_clear_everything_">Ar norite išvalyti viską?</string>
    <string name="new_beta_version_available">Yra nauja beta versijos versija</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Failo pavadinimas</string>
    <string name="by_size">Dydis</string>
    <string name="by_date">Data</string>
-   <string name="by_sync_date">Sinchronizavimo data</string>
    <string name="by_title">Knygos pavadinimas</string>
    <string name="by_author">Knygos autorius</string>
    <string name="by_series">Serija</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Nuorodos spalva</string>
    <string name="show_battery_percentage">Rodyti akumuliatoriaus procentą</string>
    <string name="show_current_time">Rodyti dabartinį laiką</string>
-   <string name="telegram_channel">Telegram kanalas</string>
    <string name="zoom_in_out_using_the_volume_keys">Padidinkite / išjunkite garsumo mygtukus</string>
    <string name="tag">Žyma</string>
    <string name="no_tag">Nr žyma</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Sumažinti sienas simetriškai</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Rodoma autoriaus ir PDF knygos pavadinimo iš meta žymeles</string>
    <string name="meta_tags">Meta žymeles</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Programa be reklamų, kuri pašalina reklamas ir iš šios programos</string>
    <string name="annotation">Anotacija</string>
    <string name="book">Knyga</string>
    <string name="information">Informacija</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Ar ištrinti šį failą visam laikui? Jo atkurti negalima.</string>
    <string name="logout">Atsijungti</string>
    <string name="cloud_not_connected">Debesys nėra prijungtas</string>
-   <string name="cloud_sync_folder">Debesis sinchronizuoti aplanką</string>
    <string name="clouds">Debesys</string>
    <string name="librera_cloud">Librerio debesis</string>
    <string name="hide_search_bar">Slėpti paieškos juostą</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Pridėti profilį</string>
    <string name="main">Pagrindinis</string>
    <string name="do_you_want_to_switch_profile_">Pereiti prie kito profilio?</string>
-   <string name="sync_error">Sinchronizavimo klaida</string>
-   <string name="sign_in">Prisijungti</string>
-   <string name="sign_out">Atsijungti</string>
-   <string name="wifi_sync_only">„wifi“ sinchronizavimas</string>
-   <string name="sync_google_drive">Sinchronizuoti („Google“ diskas)</string>
-   <string name="webdav_password_hint">Nextcloud: palikite slaptažodį tuščią, kad prisijungtumėte naršyklėje.</string>
    <string name="single_tap_to_select_text">Vienu bakstelėjimu pasirinkite tekstą</string>
-   <string name="sync_book">Sinchronizuoti knygą</string>
-   <string name="remove_from_cloud">Pašalinti iš debesies</string>
-   <string name="remove_from_cloud_confirm">Knyga lieka šiame įrenginyje. Ji bus ištrinta iš debesies ir iš kitų jūsų sinchronizuotų įrenginių.</string>
    <string name="sync">Sinchronizuoti</string>
    <string name="synchronized_folder">Sinchronizuotas aplankas</string>
-   <string name="today">Šiandien</string>
    <string name="downloads">Parsisiųsti</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Aplankas nėra tuščias. bet kokiu atveju ištrinti?</string>
    <string name="synchronized_books">Sinchronizuotos knygos</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Rodyti ekrano zonose</string>
    <string name="show_the_last_page_with_the_red_line">Pažymėti paskutinį puslapį juostomis</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Rodyti skirtingas linijas puslapiuose, daugiau kontrasto</string>
-   <string name="clear_log">Aiškus žurnalas</string>
    <string name="floating_bookmark">Plaukiojanti žyma</string>
    <string name="animate_sync_progress">Rodyti sinchronizavimo eigos animacija</string>
-   <string name="pull_to_start_sync">Traukti, kad pradėtumėte sinchronizavimą</string>
    <string name="show_book_title">Rodyti knygos pavadinimą būsenos juostoje</string>
    <string name="delete_reading_progress">Ištrinti skaitymo eigą</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Ignoruoti aplankus su .nomedia failais</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Prieinamumas</string>
    <string name="web_search_google">Žiniatinklio paieška (Google,...)</string>
    <string name="synced_books">Sinchronizuotos knygos</string>
-   <string name="sync_status_synced">Sinchronizuota</string>
-   <string name="sync_status_syncing">Sinchronizuojama…</string>
-   <string name="sync_status_never">Dar nesinchronizuota</string>
    <string name="user_styles">Vartotojo</string>
    <string name="engine">Variklis</string>
    <string name="restart_manually">Dėl šio pakeitimo reikia rankiniu būdu iš naujo paleisti programą</string>

@@ -57,13 +57,8 @@
    <string name="automatic_export_backup">Exportar sesión automaticamente ao saír (copia)</string>
    <string name="product">Produto</string>
    <string name="version">Versión</string>
-   <string name="licence_gnu_gpl_v3_0">Licenza: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Licenzas das bibliotecas</string>
-   <string name="autor_ivan_ivanenko">Desenvolvedor: Ivan Ivanenko</string>
-   <string name="support">Soporte</string>
    <string name="web">Páxina web</string>
    <string name="changelog">Rexistro de cambios</string>
-   <string name="beta_version">Versión beta</string>
    <string name="archive">Arquivo</string>
    <string name="rate_pdf_reader1">Deixa a túa opinión sobre esta aplicación en Google Play. É moi importante para nós</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -235,7 +230,6 @@
    <string name="restore_defaults_full">Restaurar axustes predeterminados?</string>
    <string name="send_file_to">Enviar ficheiro a</string>
    <string name="apply_a_new_screen_orientation_">Aplicar nova orientación da pantalla?</string>
-   <string name="send_mail">Enviar correo</string>
    <string name="do_you_want_to_clear_everything_">Limpar todo?</string>
    <string name="new_beta_version_available">Hai dispoñible unha nova versión beta</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -289,7 +283,6 @@
    <string name="by_file_name">Nome do ficheiro</string>
    <string name="by_size">Tamaño do ficheiro</string>
    <string name="by_date">Data</string>
-   <string name="by_sync_date">Data de sincronización</string>
    <string name="by_title">Título</string>
    <string name="by_author">Autor</string>
    <string name="by_series">Serie</string>
@@ -465,7 +458,6 @@
    <string name="link_color">Cor das ligazóns</string>
    <string name="show_battery_percentage">Amosar porcentaxe de batería</string>
    <string name="show_current_time">Amosar reloxo</string>
-   <string name="telegram_channel">Canle de Telegram</string>
    <string name="zoom_in_out_using_the_volume_keys">Achegar/Afastar cos botóns de volume</string>
    <string name="tag">Etiqueta</string>
    <string name="no_tag">Sen etiquetas</string>
@@ -491,7 +483,6 @@
    <string name="crop_borders_symmetrically">Recorte simétrico</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Extraer autores e títulos dos metadatos (PDF)</string>
    <string name="meta_tags">Metadatos</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Unha aplicación sen anuncios que tamén quita os anuncios desta aplicación</string>
    <string name="annotation">Anotación</string>
    <string name="book">Libro</string>
    <string name="information">Información do ficheiro</string>
@@ -502,7 +493,6 @@
    <string name="do_you_want_to_delete_this_file_1">Eliminar este ficheiro permanentemente? Non se pode recuperar.</string>
    <string name="logout">Pechar sesión</string>
    <string name="cloud_not_connected">A nube non está conectada</string>
-   <string name="cloud_sync_folder">Cartafol de sincronización na nube</string>
    <string name="clouds">Nubes</string>
    <string name="librera_cloud">Librera Cloud</string>
    <string name="hide_search_bar">Ocultar barra de busca</string>
@@ -580,19 +570,9 @@
    <string name="add_profile">Engadir perfil</string>
    <string name="main">Principal</string>
    <string name="do_you_want_to_switch_profile_">Trocar a este perfil?</string>
-   <string name="sync_error">Erro de sincronización</string>
-   <string name="sign_in">Iniciar sesión</string>
-   <string name="sign_out">Pechar sesión</string>
-   <string name="wifi_sync_only">Sincronizar só por Wi-Fi</string>
-   <string name="sync_google_drive">Sincronizar (Google Drive)</string>
-   <string name="webdav_password_hint">Nextcloud: deixa o contrasinal baleiro para iniciar sesión no navegador.</string>
    <string name="single_tap_to_select_text">Selección cun toque</string>
-   <string name="sync_book">Sincronizar</string>
-   <string name="remove_from_cloud">Quitar da nube</string>
-   <string name="remove_from_cloud_confirm">O libro queda neste dispositivo. Eliminarase da nube e dos teus outros dispositivos sincronizados.</string>
    <string name="sync">Sincronizar</string>
    <string name="synchronized_folder">Cartafol sincronizado</string>
-   <string name="today">Hoxe</string>
    <string name="downloads">Descargas</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">O cartafol non está baleiro. Eliminalo igualmente?</string>
    <string name="synchronized_books">Libros sincronizados</string>
@@ -618,10 +598,8 @@
    <string name="show_tap_zones_on_screen">Indicar zonas de toque (liña de puntos)</string>
    <string name="show_the_last_page_with_the_red_line">Marcar a última páxina con franxas</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Resaltar separadores de páxina</string>
-   <string name="clear_log">Limpar rexistro</string>
    <string name="floating_bookmark">Flotante</string>
    <string name="animate_sync_progress">Animar progreso de sincronización</string>
-   <string name="pull_to_start_sync">Sincronización manual (tipo arrastrar para actualizar)</string>
    <string name="show_book_title">Amosar sempre o título na parte superior</string>
    <string name="delete_reading_progress">Restablecer progreso</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Ignorar cartafoles con ficheiro .nomedia</string>
@@ -703,9 +681,6 @@
    <string name="accessibility">Accesibilidade</string>
    <string name="web_search_google">Procura web (Google, ...)</string>
    <string name="synced_books">Libros sincronizados</string>
-   <string name="sync_status_synced">Sincronizado</string>
-   <string name="sync_status_syncing">Sincronizando…</string>
-   <string name="sync_status_never">Aínda sen sincronizar</string>
    <string name="user_styles">Estilos do usuario</string>
    <string name="engine">Motor</string>
    <string name="restart_manually">Este troco require reiniciar manualmente a aplicación</string>

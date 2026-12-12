@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Automatischer Export (Backup) von Anwendungseinstellungen, Fortschritt beim Lesen von Büchern und Lesezeichen.</string>
    <string name="product">Produkt</string>
    <string name="version">Version</string>
-   <string name="licence_gnu_gpl_v3_0">Lizenz: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Lizenzen für Bibliotheken</string>
-   <string name="autor_ivan_ivanenko">Entwickler: Ivan Ivanenko</string>
-   <string name="support">Unterstützen</string>
    <string name="web">Internet</string>
    <string name="changelog">Änderungsprotokoll</string>
-   <string name="beta_version">Betaversion</string>
    <string name="archive">Archivieren</string>
    <string name="rate_pdf_reader1">Bitte hinterlassen Sie eine Bewertung dieser App bei Google Play. Das ist sehr wichtig für uns</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Standardwerte wiederherstellen?</string>
    <string name="send_file_to">Datei senden an</string>
    <string name="apply_a_new_screen_orientation_">Neue Bildschirmausrichtung verwenden?</string>
-   <string name="send_mail">E-Mail senden</string>
    <string name="do_you_want_to_clear_everything_">Alles löschen?</string>
    <string name="new_beta_version_available">Neue Beta-Version verfügbar</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Dateiname</string>
    <string name="by_size">Größe</string>
    <string name="by_date">Datum</string>
-   <string name="by_sync_date">Synchronisierungsdatum</string>
    <string name="by_title">Titel</string>
    <string name="by_author">Autor</string>
    <string name="by_series">Reihe</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Linkfarbe</string>
    <string name="show_battery_percentage">Batterie-Prozentsatz anzeigen</string>
    <string name="show_current_time">Uhrzeit anzeigen</string>
-   <string name="telegram_channel">Telegram-Kanal</string>
    <string name="zoom_in_out_using_the_volume_keys">Vergrößern / Verkleinern mit den Lautstärketasten</string>
    <string name="tag">Tag</string>
    <string name="no_tag">Keine Tags</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Ränder symmetrisch beschneiden</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Autors und Titel aus den Dokument-Metadaten extrahieren (PDF)</string>
    <string name="meta_tags">Meta-Tags</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Eine werbefreie App, die auch die Werbung in dieser App entfernt</string>
    <string name="annotation">Anmerkung</string>
    <string name="book">Buch</string>
    <string name="information">Dateiinformation</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Diese Datei endgültig löschen? Sie kann nicht wiederhergestellt werden.</string>
    <string name="logout">Ausloggen</string>
    <string name="cloud_not_connected">Cloud nicht verbunden</string>
-   <string name="cloud_sync_folder">Cloud-Synchronisierungsordner</string>
    <string name="clouds">Clouds</string>
    <string name="librera_cloud">Librera-Cloud</string>
    <string name="hide_search_bar">Suchleiste ausblenden</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Profil hinzufügen</string>
    <string name="main">Hauptprofil</string>
    <string name="do_you_want_to_switch_profile_">Zu einem anderen Profil wechseln?</string>
-   <string name="sync_error">Synchronisierungsfehler</string>
-   <string name="sign_in">Einloggen</string>
-   <string name="sign_out">Ausloggen</string>
-   <string name="wifi_sync_only">Nur WiFi-Synchronisierung</string>
-   <string name="sync_google_drive">Synchronisieren mit Google Drive</string>
-   <string name="webdav_password_hint">Nextcloud: Lassen Sie das Passwort leer, um sich im Browser anzumelden.</string>
    <string name="single_tap_to_select_text">Einmal tippen, um Text auszuwählen</string>
-   <string name="sync_book">Dokument synchronisieren</string>
-   <string name="remove_from_cloud">Aus der Cloud entfernen</string>
-   <string name="remove_from_cloud_confirm">Das Buch bleibt auf diesem Gerät. Es wird aus der Cloud und von Ihren anderen synchronisierten Geräten gelöscht.</string>
    <string name="sync">Sync</string>
    <string name="synchronized_folder">Synchronisierter Ordner</string>
-   <string name="today">Heute</string>
    <string name="downloads">Downloads</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Ordner ist nicht leer. Trotzdem löschen?</string>
    <string name="synchronized_books">Synchronisierte Bücher</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Tippen-Zonen auf dem Bildschirm anzeigen</string>
    <string name="show_the_last_page_with_the_red_line">Letzte Seite mit Streifen markieren</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Trennlinien auf Seiten kontrastreicher anzeigen</string>
-   <string name="clear_log">Log löschen</string>
    <string name="floating_bookmark">Schwebendes Lesezeichen</string>
    <string name="animate_sync_progress">Sync-Fortschritt animieren</string>
-   <string name="pull_to_start_sync">Ziehen um die Synchronisierung zu starten</string>
    <string name="show_book_title">Titel in der Statusleiste anzeigen</string>
    <string name="delete_reading_progress">Lesefortschritt löschen</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Ordner mit .nomedia-Dateien ignorieren</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Barrierefreiheit</string>
    <string name="web_search_google">Websuche (Google, ...)</string>
    <string name="synced_books">Synchronisierte Bücher</string>
-   <string name="sync_status_synced">Synchronisiert</string>
-   <string name="sync_status_syncing">Wird synchronisiert…</string>
-   <string name="sync_status_never">Noch nicht synchronisiert</string>
    <string name="user_styles">Benutzer-Stile</string>
    <string name="engine">Modul</string>
    <string name="restart_manually">Diese Änderung erfordert einen manuellen Neustart der Anwendung</string>

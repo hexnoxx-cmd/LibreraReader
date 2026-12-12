@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Tự động xuất (sao lưu) cài đặt ứng dụng, tiến độ đọc sách và dấu trang.</string>
    <string name="product">Sản phẩm</string>
    <string name="version">Phiên bản</string>
-   <string name="licence_gnu_gpl_v3_0">Giấy phép: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Giấy phép cho thư viện</string>
-   <string name="autor_ivan_ivanenko">Autor: Ivan Ivanenko</string>
-   <string name="support">Ủng hộ</string>
    <string name="web">Web</string>
    <string name="changelog">Nhật ký thay đổi</string>
-   <string name="beta_version">Bản thử nghiệm</string>
    <string name="archive">Lưu trữ</string>
    <string name="rate_pdf_reader1">Hãy để lại đánh giá về ứng dụng này trên Google Play. Điều đó rất quan trọng với chúng tôi</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Bạn có muốn khôi phục các giá trị mặc định?</string>
    <string name="send_file_to">Gửi tập tin</string>
    <string name="apply_a_new_screen_orientation_">Áp dụng một hướng màn hình mới?</string>
-   <string name="send_mail">Gửi thư</string>
    <string name="do_you_want_to_clear_everything_">Bạn có muốn làm rõ mọi thứ không?</string>
    <string name="new_beta_version_available">Phiên bản beta mới có sẵn</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">File name</string>
    <string name="by_size">Kích thước</string>
    <string name="by_date">Ngày</string>
-   <string name="by_sync_date">Ngày đồng bộ</string>
    <string name="by_title">Tên sách</string>
    <string name="by_author">Tác giả cuốn sách</string>
    <string name="by_series">Loạt</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Màu sắc liên kết</string>
    <string name="show_battery_percentage">Hiển thị tỷ lệ pin</string>
    <string name="show_current_time">Hiển thị thời gian hiện tại</string>
-   <string name="telegram_channel">Kênh điện tín</string>
    <string name="zoom_in_out_using_the_volume_keys">Phóng to / thu nhỏ bằng phím âm lượng</string>
    <string name="tag">Nhãn</string>
    <string name="no_tag">Không có thẻ</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Cắt biên giới đối xứng</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Hiển thị tác giả và tựa đề của cuốn sách PDF từ các thẻ meta</string>
    <string name="meta_tags">Thẻ meta</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Ứng dụng không quảng cáo, cũng gỡ quảng cáo khỏi ứng dụng này</string>
    <string name="annotation">Chú thích</string>
    <string name="book">Sách</string>
    <string name="information">Thông tin</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Xóa vĩnh viễn tập tin này? Không thể khôi phục được.</string>
    <string name="logout">Đăng xuất</string>
    <string name="cloud_not_connected">Đám mây không được kết nối</string>
-   <string name="cloud_sync_folder">Thư mục đồng bộ hóa trên đám mây</string>
    <string name="clouds">Mây</string>
    <string name="librera_cloud">Librera cloud</string>
    <string name="hide_search_bar">Ẩn thanh tìm kiếm</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Thêm hồ sơ</string>
    <string name="main">Chủ yếu</string>
    <string name="do_you_want_to_switch_profile_">Chuyển sang hồ sơ khác?</string>
-   <string name="sync_error">Lỗi đồng bộ hóa</string>
-   <string name="sign_in">Đăng nhập</string>
-   <string name="sign_out">Đăng xuất</string>
-   <string name="wifi_sync_only">Chỉ đồng bộ wifi</string>
-   <string name="sync_google_drive">Đồng bộ hóa (ổ đĩa google)</string>
-   <string name="webdav_password_hint">Nextcloud: để trống mật khẩu để đăng nhập qua trình duyệt.</string>
    <string name="single_tap_to_select_text">Nhấn một lần để chọn văn bản</string>
-   <string name="sync_book">Đồng bộ một cuốn sách</string>
-   <string name="remove_from_cloud">Xóa khỏi đám mây</string>
-   <string name="remove_from_cloud_confirm">Sách vẫn còn trên thiết bị này. Sách sẽ bị xóa khỏi đám mây và khỏi các thiết bị đã đồng bộ khác của bạn.</string>
    <string name="sync">Đồng bộ hóa</string>
    <string name="synchronized_folder">Thư mục đồng bộ</string>
-   <string name="today">Hôm nay</string>
    <string name="downloads">Các bản tải xuống</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Thư mục không trống. xóa bằng cách nào?</string>
    <string name="synchronized_books">Sách đồng bộ</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Hiển thị vùng tap trên màn hình</string>
    <string name="show_the_last_page_with_the_red_line">Đánh dấu trang cuối bằng sọc</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Hiển thị đường phân chia trên các trang tương phản hơn</string>
-   <string name="clear_log">Xóa nhật ký</string>
    <string name="floating_bookmark">Dấu trang nổi</string>
    <string name="animate_sync_progress">Hiển thị tiến trình đồng bộ hóa</string>
-   <string name="pull_to_start_sync">Kéo để bắt đầu đồng bộ hóa</string>
    <string name="show_book_title">Hiển thị tên sách trong thanh trạng thái</string>
    <string name="delete_reading_progress">Xóa tiến trình đọc</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Bỏ qua các thư mục với tập tin .nomedia</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Khả năng tiếp cận</string>
    <string name="web_search_google">Tìm kiếm trên web (Google, ...)</string>
    <string name="synced_books">Sách được đồng bộ hóa</string>
-   <string name="sync_status_synced">Đã đồng bộ</string>
-   <string name="sync_status_syncing">Đang đồng bộ…</string>
-   <string name="sync_status_never">Chưa đồng bộ</string>
    <string name="user_styles">Phong cách người dùng</string>
    <string name="engine">Động cơ</string>
    <string name="restart_manually">Thay đổi này yêu cầu khởi động lại ứng dụng theo cách thủ công</string>

@@ -45,7 +45,6 @@ public class BookCSS {
     /// PATHS
 
     public static final String LIBRERA_CLOUD_DROPBOX = "Librera.Cloud-Dropbox";
-    public static final String LIBRERA_CLOUD_GOOGLEDRIVE = "Librera.Cloud-GoogleDrive";
     public static final String LIBRERA_CLOUD_ONEDRIVE = "Librera.Cloud-OneDrive";
     public static final String LINK_COLOR_UNIVERSAL = "#0066cc";
     public static final int TEXT_ALIGN_JUSTIFY = 0;
@@ -90,7 +89,6 @@ public class BookCSS {
     public String backupPath = new File(AppProfile.DOWNLOADS_DIR, "Librera/Backup").getPath();
 
     public String syncDropboxPath = new File(AppProfile.DOWNLOADS_DIR, "Librera/" + LIBRERA_CLOUD_DROPBOX).getPath();
-    public String syncGdrivePath = new File(AppProfile.DOWNLOADS_DIR, "Librera/" + LIBRERA_CLOUD_GOOGLEDRIVE).getPath();
     public String syncOneDrivePath = new File(AppProfile.DOWNLOADS_DIR, "Librera/" + LIBRERA_CLOUD_ONEDRIVE).getPath();
     public String dictPath;
     public String fontFolder;
@@ -198,8 +196,6 @@ public class BookCSS {
     public String radioJson;
     public String dirLastPath;
     public String pathSAF = "";
-    public boolean isSyncWifiOnly;
-    public boolean isSyncPullToRefresh = false; // the Sync tab has its own button
     public boolean isSyncAnimation = true;
     public int documentStyle = STYLES_DOC_AND_USER;
     public int marginTop;

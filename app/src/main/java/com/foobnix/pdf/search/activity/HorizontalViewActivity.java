@@ -55,8 +55,6 @@ import com.foobnix.android.utils.LOG;
 import com.foobnix.android.utils.TxtUtils;
 import com.foobnix.android.utils.Vibro;
 import com.foobnix.android.utils.Views;
-import com.foobnix.drive.GFile;
-import com.foobnix.drive.OpenBookSync;
 import com.foobnix.ext.CacheZipUtils;
 import com.foobnix.model.AppProfile;
 import com.foobnix.model.AppSP;
@@ -138,14 +136,9 @@ import org.greenrobot.eventbus.ThreadMode;
 
 import java.util.concurrent.TimeUnit;
 
-public class HorizontalViewActivity extends AdsFragmentActivity implements OpenBookSync.Host {
+public class HorizontalViewActivity extends AdsFragmentActivity {
 
-    /** The open book kept in step with the other devices it is read on. */
-    private final OpenBookSync openBookSync = new OpenBookSync(this, () -> this.dc);
 
-    @Override public OpenBookSync getOpenBookSync() {
-        return openBookSync;
-    }
 
 
     public boolean prev = true;
@@ -1725,7 +1718,6 @@ public class HorizontalViewActivity extends AdsFragmentActivity implements OpenB
         if (dc != null) {
             dc.goToPageByTTS();
         }
-        openBookSync.onResume();
 
         handler.removeCallbacks(closeRunnable);
         handlerTimer.removeCallbacks(updateTimePower);
@@ -1758,8 +1750,6 @@ public class HorizontalViewActivity extends AdsFragmentActivity implements OpenB
         }
         //handler.postDelayed(closeRunnable, AppState.APP_CLOSE_AUTOMATIC);
         handlerTimer.removeCallbacks(updateTimePower);
-        openBookSync.onPause();
-        GFile.runSyncService(this);
     }
 
     public synchronized void nextPage() {

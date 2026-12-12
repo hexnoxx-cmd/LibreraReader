@@ -57,13 +57,8 @@
    <string name="automatic_export_backup">Auto-export current session on exit (back up)</string>
    <string name="product">Product</string>
    <string name="version">Version</string>
-   <string name="licence_gnu_gpl_v3_0">License: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Libraries\' Licenses</string>
-   <string name="autor_ivan_ivanenko">Developer: Ivan Ivanenko</string>
-   <string name="support">Support</string>
    <string name="web">Home page</string>
    <string name="changelog">Changelog</string>
-   <string name="beta_version">Beta version</string>
    <string name="archive">Archive</string>
    <string name="rate_pdf_reader1">Please leave feedback about this app on Google Play. It\'s very important for us</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -235,7 +230,6 @@
    <string name="restore_defaults_full">Restore default settings?</string>
    <string name="send_file_to">Send file to</string>
    <string name="apply_a_new_screen_orientation_">Apply new screen orientation?</string>
-   <string name="send_mail">Send email</string>
    <string name="do_you_want_to_clear_everything_">Clear everything?</string>
    <string name="new_beta_version_available">New Beta version is available</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -289,7 +283,6 @@
    <string name="by_file_name">Filename</string>
    <string name="by_size">File Size</string>
    <string name="by_date">Date</string>
-   <string name="by_sync_date">Sync date</string>
    <string name="by_title">Title</string>
    <string name="by_author">Author</string>
    <string name="by_series">Series</string>
@@ -465,7 +458,6 @@
    <string name="link_color">Link Color</string>
    <string name="show_battery_percentage">Show battery percentage</string>
    <string name="show_current_time">Show clock</string>
-   <string name="telegram_channel">Telegram channel</string>
    <string name="zoom_in_out_using_the_volume_keys">Zoom in/out with volume buttons</string>
    <string name="tag">Tag</string>
    <string name="no_tag">No tags</string>
@@ -491,7 +483,6 @@
    <string name="crop_borders_symmetrically">Mirrored crop</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Extract authors\' names and book titles from meta-data (PDF)</string>
    <string name="meta_tags">Meta tags</string>
-   <string name="librera_pro"><b>Librera PRO</b>: An ad-free app that also removes the ads from this app</string>
    <string name="annotation">Annotation</string>
    <string name="book">Book</string>
    <string name="information">File Info</string>
@@ -502,7 +493,6 @@
    <string name="do_you_want_to_delete_this_file_1">Delete this file permanently? It can\'t be recovered.</string>
    <string name="logout">Log out</string>
    <string name="cloud_not_connected">Cloud is not connected</string>
-   <string name="cloud_sync_folder">Cloud sync folder</string>
    <string name="clouds">Clouds</string>
    <string name="librera_cloud">Librera Cloud</string>
    <string name="hide_search_bar">Hide search bar</string>
@@ -580,19 +570,9 @@
    <string name="add_profile">Add profile</string>
    <string name="main">Main</string>
    <string name="do_you_want_to_switch_profile_">Switch to this profile?</string>
-   <string name="sync_error">Syncing error</string>
-   <string name="sign_in">Sign In</string>
-   <string name="sign_out">Sign Out</string>
-   <string name="wifi_sync_only">Sync over Wi-Fi only</string>
-   <string name="sync_google_drive">Sync (Google Drive)</string>
-   <string name="webdav_password_hint">Nextcloud: leave the password empty to sign in through the browser.</string>
    <string name="single_tap_to_select_text">Single-tap selection</string>
-   <string name="sync_book">Sync</string>
-   <string name="remove_from_cloud">Remove from cloud</string>
-   <string name="remove_from_cloud_confirm">The book stays on this device. It is deleted from the cloud and from your other synced devices.</string>
    <string name="sync">Sync</string>
    <string name="synchronized_folder">Synced folder</string>
-   <string name="today">Today</string>
    <string name="downloads">Downloads</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Folder is not empty. Delete anyway?</string>
    <string name="synchronized_books">Synced Books</string>
@@ -618,10 +598,8 @@
    <string name="show_tap_zones_on_screen">Indicate tap zones (dotted line)</string>
    <string name="show_the_last_page_with_the_red_line">Mark last page with stripes</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Highlight page separators</string>
-   <string name="clear_log">Clear log</string>
    <string name="floating_bookmark">Floating</string>
    <string name="animate_sync_progress">Animate sync progress</string>
-   <string name="pull_to_start_sync">Manual sync (à la pull-to-refresh)</string>
    <string name="show_book_title">Always display book title on top</string>
    <string name="delete_reading_progress">Reset progress</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Ignore folders with .nomedia files</string>
@@ -703,9 +681,6 @@
    <string name="accessibility">Accessibility</string>
    <string name="web_search_google">Web Search (Google, ...)</string>
    <string name="synced_books">Synced books</string>
-   <string name="sync_status_synced">Synced</string>
-   <string name="sync_status_syncing">Syncing…</string>
-   <string name="sync_status_never">Not synced yet</string>
    <string name="user_styles">User styles</string>
    <string name="engine">Engine</string>
    <string name="restart_manually">This change requires a manual restart of the application</string>

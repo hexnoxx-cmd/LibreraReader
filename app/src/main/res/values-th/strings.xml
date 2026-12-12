@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">แบคอัพส่งออกการตั้งค่าแอปพลิเคชันและความคืบหน้าของการอ่านหนังสือและบุ๊กมาร์กอัตโนมัติ</string>
    <string name="product">สินค้า</string>
    <string name="version">รุ่น</string>
-   <string name="licence_gnu_gpl_v3_0">ใบอนุญาต: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">ใบอนุญาตสำหรับห้องสมุด</string>
-   <string name="autor_ivan_ivanenko">ผู้เขียน: Ivan Ivanenko</string>
-   <string name="support">สนับสนุน</string>
    <string name="web">เว็บ</string>
    <string name="changelog">บันทึกการเปลี่ยนแปลง</string>
-   <string name="beta_version">รุ่นเบต้า</string>
    <string name="archive">เอกสารเก่า</string>
    <string name="rate_pdf_reader1">โปรดแสดงความคิดเห็นเกี่ยวกับแอปนี้บน Google Play สิ่งนี้สำคัญมากสำหรับเรา</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">คุณต้องการคืนค่าเริ่มต้นหรือไม่?</string>
    <string name="send_file_to">ส่งไฟล์ไปที่</string>
    <string name="apply_a_new_screen_orientation_">ใช้การวางแนวหน้าจอใหม่หรือไม่?</string>
-   <string name="send_mail">ส่งอีเมล์</string>
    <string name="do_you_want_to_clear_everything_">คุณต้องการล้างทุกอย่างหรือไม่?</string>
    <string name="new_beta_version_available">มีเวอร์ชันเบต้าใหม่แล้ว</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">ชื่อไฟล์</string>
    <string name="by_size">ขนาด</string>
    <string name="by_date">วันที่</string>
-   <string name="by_sync_date">วันที่ซิงค์</string>
    <string name="by_title">ชื่อหนังสือ</string>
    <string name="by_author">ผู้เขียนหนังสือ</string>
    <string name="by_series">ชุด</string>
@@ -463,7 +456,6 @@
    <string name="link_color">สีลิงก์</string>
    <string name="show_battery_percentage">แสดงเปอร์เซ็นต์ของแบตเตอรี่</string>
    <string name="show_current_time">แสดงเวลาปัจจุบัน</string>
-   <string name="telegram_channel">ช่อง Telegram</string>
    <string name="zoom_in_out_using_the_volume_keys">ซูมเข้า / ออกโดยใช้ปุ่มปรับระดับเสียง</string>
    <string name="tag">แท็ก</string>
    <string name="no_tag">ไม่มีแท็ก</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">ครอบตัดขอบสมมาตร</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">แสดงชื่อผู้แต่งและชื่อหนังสือ PDF จากเมตาแท็ก</string>
    <string name="meta_tags">แท็ก meta</string>
-   <string name="librera_pro"><b>Librera PRO</b>: แอปที่ไม่มีโฆษณา และลบโฆษณาในแอปนี้ด้วย</string>
    <string name="annotation">คำอธิบายประกอบ</string>
    <string name="book">หนังสือ</string>
    <string name="information">ข้อมูล</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">ลบไฟล์นี้อย่างถาวร ไม่สามารถกู้คืนได้</string>
    <string name="logout">ออกจากระบบ</string>
    <string name="cloud_not_connected">Cloud ไม่ได้เชื่อมต่อ</string>
-   <string name="cloud_sync_folder">โฟลเดอร์ซิงค์ระบบคลาวด์</string>
    <string name="clouds">คลาวด์</string>
    <string name="librera_cloud">Librera cloud</string>
    <string name="hide_search_bar">ซ่อนแถบค้นหา</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">เพิ่มโปรไฟล์</string>
    <string name="main">หลัก</string>
    <string name="do_you_want_to_switch_profile_">เปลี่ยนไปใช้โปรไฟล์อื่นหรือไม่</string>
-   <string name="sync_error">ข้อผิดพลาดในการซิงค์</string>
-   <string name="sign_in">ลงชื่อเข้าใช้</string>
-   <string name="sign_out">ออกจากระบบ</string>
-   <string name="wifi_sync_only">Wifi sync เท่านั้น</string>
-   <string name="sync_google_drive">ซิงค์ (Google ไดรฟ์)</string>
-   <string name="webdav_password_hint">Nextcloud: เว้นรหัสผ่านว่างไว้เพื่อลงชื่อเข้าใช้ผ่านเบราว์เซอร์</string>
    <string name="single_tap_to_select_text">แตะครั้งเดียวเพื่อเลือกข้อความ</string>
-   <string name="sync_book">ซิงค์หนังสือ</string>
-   <string name="remove_from_cloud">ลบออกจากคลาวด์</string>
-   <string name="remove_from_cloud_confirm">หนังสือยังคงอยู่ในอุปกรณ์นี้ แต่จะถูกลบออกจากคลาวด์และจากอุปกรณ์อื่นที่ซิงค์ไว้ของคุณ</string>
    <string name="sync">ซิงค์</string>
    <string name="synchronized_folder">โฟลเดอร์ที่ซิงโครไนซ์</string>
-   <string name="today">ในวันนี้</string>
    <string name="downloads">การดาวน์โหลด</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">โฟลเดอร์ไม่ว่างเปล่า ลบต่อไปหรือไม่</string>
    <string name="synchronized_books">หนังสือที่ทำข้อมูลให้ตรงกัน</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">แสดง tap-zones บนหน้าจอ</string>
    <string name="show_the_last_page_with_the_red_line">ทำเครื่องหมายหน้าสุดท้ายด้วยแถบ</string>
    <string name="show_dividing_lines_on_pages_more_contrast">แสดงเส้นแบ่งบนหน้าเว็บที่มีความคมชัดมากขึ้น</string>
-   <string name="clear_log">บันทึกที่ชัดเจน</string>
    <string name="floating_bookmark">บุ๊คมาร์คลอย</string>
    <string name="animate_sync_progress">แสดงภาพเคลื่อนไหวความคืบหน้าในการซิงค์</string>
-   <string name="pull_to_start_sync">ดึงเพื่อเริ่มการซิงค์</string>
    <string name="show_book_title">แสดงชื่อหนังสือในแถบสถานะ</string>
    <string name="delete_reading_progress">ลบความคืบหน้าการอ่าน</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">ละเว้นโฟลเดอร์ที่มีไฟล์. สื่อ</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">การเข้าถึง</string>
    <string name="web_search_google">ค้นเว็บ (Google, ...)</string>
    <string name="synced_books">หนังสือที่ซิงค์</string>
-   <string name="sync_status_synced">ซิงค์แล้ว</string>
-   <string name="sync_status_syncing">กำลังซิงค์…</string>
-   <string name="sync_status_never">ยังไม่ได้ซิงค์</string>
    <string name="user_styles">สไตล์ของผู้ใช้</string>
    <string name="engine">เครื่องยนต์</string>
    <string name="restart_manually">การเปลี่ยนแปลงนี้ต้องรีสตาร์ทแอปพลิเคชันด้วยตนเอง</string>

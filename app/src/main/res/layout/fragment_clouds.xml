@@ -41,33 +41,6 @@
         </LinearLayout>
 
         <LinearLayout
-            android:id="@+id/gdrive"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginLeft="4dip"
-            android:layout_weight="1"
-            android:background="@drawable/bg_border_ltgray"
-            android:gravity="center_vertical"
-            android:padding="2dip" >
-
-            <ImageView
-                android:id="@+id/imageGDrive"
-                android:layout_width="@dimen/wh_button"
-                android:layout_height="@dimen/wh_button"
-                android:layout_weight="0"
-                android:padding="6dip"
-                android:src="@drawable/gdrive" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:gravity="center"
-                android:singleLine="true"
-                android:text="@string/google_drive"
-                android:textSize="16sp" />
-        </LinearLayout>
-
-        <LinearLayout
             android:id="@+id/oneDrive"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

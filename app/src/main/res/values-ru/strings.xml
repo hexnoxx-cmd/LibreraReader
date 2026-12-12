@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Автоматически экспортировать настройки, прогресс чтения книг и закладки при каждом выходе из приложения</string>
    <string name="product">Название</string>
    <string name="version">Версия</string>
-   <string name="licence_gnu_gpl_v3_0">Лицензия: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Лицензии для библиотек</string>
-   <string name="autor_ivan_ivanenko">Автор: Иван Иваненко</string>
-   <string name="support">Техническая поддержка:</string>
    <string name="web">Веб-ссылка:</string>
    <string name="changelog">Список изменений</string>
-   <string name="beta_version">Бета-версия:</string>
    <string name="archive">Архив версий:</string>
    <string name="rate_pdf_reader1">Пожалуйста, напишите отзыв об этом приложении в Google Play. Это очень важно для нас</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Хотите вернуть значения по умолчанию?</string>
    <string name="send_file_to">Поделиться файлом</string>
    <string name="apply_a_new_screen_orientation_">Переориентировать экран?</string>
-   <string name="send_mail">Отправить письмо</string>
    <string name="do_you_want_to_clear_everything_">Уверены, что хотите всё очистить?</string>
    <string name="new_beta_version_available">Доступна новая бета-версия</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Имя файла</string>
    <string name="by_size">Размер</string>
    <string name="by_date">Дата добавления</string>
-   <string name="by_sync_date">Дата синхронизации</string>
    <string name="by_title">Заголовок книги</string>
    <string name="by_author">Автор книги</string>
    <string name="by_series">Серия</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Цвет ссылок</string>
    <string name="show_battery_percentage">Отображать процент заряда аккумулятора</string>
    <string name="show_current_time">Показывать текущее время</string>
-   <string name="telegram_channel">Telegram-канал</string>
    <string name="zoom_in_out_using_the_volume_keys">Увеличивать/уменьшать масштаб страниц клавишами регулировки громкости</string>
    <string name="tag">Тег</string>
    <string name="no_tag">Без тегов</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Симметричная обрезка полей</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Отображать имена авторов и названия PDF-книг, используя информацию метаданных</string>
    <string name="meta_tags">Метаданные</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Приложение без рекламы, которое убирает рекламу и в этом приложении</string>
    <string name="annotation">Аннотация</string>
    <string name="book">Книга</string>
    <string name="information">Дата/формат/размер файла</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Удалить этот файл навсегда? Его невозможно будет восстановить.</string>
    <string name="logout">Выйти</string>
    <string name="cloud_not_connected">Облако не подключено</string>
-   <string name="cloud_sync_folder">Папка облачной синхронизации</string>
    <string name="clouds">Облака</string>
    <string name="librera_cloud">Облако Librera</string>
    <string name="hide_search_bar">Скрывать панель поиска</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Добавить профиль</string>
    <string name="main">Главный</string>
    <string name="do_you_want_to_switch_profile_">Переключиться на другой профиль?</string>
-   <string name="sync_error">Ошибка синхронизации</string>
-   <string name="sign_in">Вход в аккаунт</string>
-   <string name="sign_out">Выход</string>
-   <string name="wifi_sync_only">Синхронизировать только по Wi-Fi</string>
-   <string name="sync_google_drive">Синхронизация (Google Drive)</string>
-   <string name="webdav_password_hint">Nextcloud: оставьте пароль пустым, чтобы войти через браузер.</string>
    <string name="single_tap_to_select_text">Выделять текст коротким тапом вместо длинного</string>
-   <string name="sync_book">Синхронизировать книгу</string>
-   <string name="remove_from_cloud">Удалить из облака</string>
-   <string name="remove_from_cloud_confirm">Книга останется на этом устройстве. Она будет удалена из облака и с других ваших синхронизированных устройств.</string>
    <string name="sync">Синхронизация</string>
    <string name="synchronized_folder">Синхронизированная папка</string>
-   <string name="today">Сегодня,</string>
    <string name="downloads">Загрузки</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Папка не пуста. Всё равно удалить?</string>
    <string name="synchronized_books">Синхронизированные книги</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Показывать и использовать наэкранные тап-зоны</string>
    <string name="show_the_last_page_with_the_red_line">Отмечать последнюю страницу полосами</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Обозначать межстраничные разделительные линии более контрастно</string>
-   <string name="clear_log">Очистить журнал событий</string>
    <string name="floating_bookmark">"Плавающая" закладка</string>
    <string name="animate_sync_progress">Анимировать прогресс синхронизации</string>
-   <string name="pull_to_start_sync">Запускать синхронизицию свайпом сверху-вниз</string>
    <string name="show_book_title">Видеть название книги в строке состояния</string>
    <string name="delete_reading_progress">Удалить прогресс чтения</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Не сканировать папки, если в них находится файл ".nomedia"</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Доступность</string>
    <string name="web_search_google">Веб-поиск (Google, ...)</string>
    <string name="synced_books">Синхронизированные книги</string>
-   <string name="sync_status_synced">Синхронизировано</string>
-   <string name="sync_status_syncing">Синхронизация…</string>
-   <string name="sync_status_never">Ещё не синхронизировано</string>
    <string name="user_styles">Пользовательские</string>
    <string name="engine">Движок</string>
    <string name="restart_manually">Это изменение требует ручного перезапуска приложения</string>

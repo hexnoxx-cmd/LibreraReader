@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Export automat (copie de rezervă) a setărilor aplicațiilor, progresul citirii cărților și marcajelor.</string>
    <string name="product">Produs</string>
    <string name="version">Versiune</string>
-   <string name="licence_gnu_gpl_v3_0">Licență: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Licențe pentru biblioteci</string>
-   <string name="autor_ivan_ivanenko">Autor: Ivan Ivanenko</string>
-   <string name="support">Sprijiniți</string>
    <string name="web">Web</string>
    <string name="changelog">Jurnal de modificări</string>
-   <string name="beta_version">Versiune beta</string>
    <string name="archive">Arhiva</string>
    <string name="rate_pdf_reader1">Lăsați o recenzie despre această aplicație pe Google Play. Este foarte important pentru noi</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Doriți să restaurați valorile implicite?</string>
    <string name="send_file_to">Trimitere fișier la</string>
    <string name="apply_a_new_screen_orientation_">Aplicați o nouă orientare ecran?</string>
-   <string name="send_mail">Trimitere email</string>
    <string name="do_you_want_to_clear_everything_">Vrei să ștergi totul?</string>
    <string name="new_beta_version_available">Noua versiune beta disponibilă</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Nume de fișier</string>
    <string name="by_size">Mărimea</string>
    <string name="by_date">Data</string>
-   <string name="by_sync_date">Data sincronizării</string>
    <string name="by_title">Titlul cartii</string>
    <string name="by_author">Autor de carte</string>
    <string name="by_series">Serie</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Culoare legătură</string>
    <string name="show_battery_percentage">Afișați procentul bateriei</string>
    <string name="show_current_time">Afișați ora curentă</string>
-   <string name="telegram_channel">Canal de telegrame</string>
    <string name="zoom_in_out_using_the_volume_keys">Măriți / micșorați utilizând tastele de volum</string>
    <string name="tag">Etichetă</string>
    <string name="no_tag">Nici o etichetă</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Trasați marginile în mod simetric</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Afișarea autorului și a titlului cărții PDF din etichetele meta</string>
    <string name="meta_tags">Meta etichete</string>
-   <string name="librera_pro"><b>Librera PRO</b>: O aplicație fără reclame care elimină reclamele și din această aplicație</string>
    <string name="annotation">Adnotare</string>
    <string name="book">Carte</string>
    <string name="information">Informație</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Ștergeți definitiv acest fișier? Nu poate fi recuperat.</string>
    <string name="logout">Deconectare</string>
    <string name="cloud_not_connected">Cloud nu este conectat</string>
-   <string name="cloud_sync_folder">Dosar de sincronizare în cloud</string>
    <string name="clouds">Nori</string>
    <string name="librera_cloud">Librera nor</string>
    <string name="hide_search_bar">Ascundeți bara de căutare</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Adaugă profil</string>
    <string name="main">Principal</string>
    <string name="do_you_want_to_switch_profile_">Treci la alt profil?</string>
-   <string name="sync_error">Sincronizare eroare</string>
-   <string name="sign_in">Conectare</string>
-   <string name="sign_out">Sign out</string>
-   <string name="wifi_sync_only">Wifi sincronizare numai</string>
-   <string name="sync_google_drive">Sincronizare (unitate Google)</string>
-   <string name="webdav_password_hint">Nextcloud: lăsați parola goală pentru a vă conecta prin browser.</string>
    <string name="single_tap_to_select_text">Atingeți singur pentru a selecta textul</string>
-   <string name="sync_book">Sincronizați o carte</string>
-   <string name="remove_from_cloud">Elimină din cloud</string>
-   <string name="remove_from_cloud_confirm">Cartea rămâne pe acest dispozitiv. Va fi ștearsă din cloud și de pe celelalte dispozitive sincronizate.</string>
    <string name="sync">Sincronizați</string>
    <string name="synchronized_folder">Folderul sincronizat</string>
-   <string name="today">Astăzi</string>
    <string name="downloads">Descărcările</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Dosarul nu este gol. șterge oricum?</string>
    <string name="synchronized_books">Cărți sincronizate</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Afișați zonele de atingere pe ecran</string>
    <string name="show_the_last_page_with_the_red_line">Marchează ultima pagină cu dungi</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Afișarea liniilor de divizare pe pagini mai mult contrast</string>
-   <string name="clear_log">Curăță Jurnalul</string>
    <string name="floating_bookmark">Marcaj plutitor</string>
    <string name="animate_sync_progress">Arată sincronizare animație de progres</string>
-   <string name="pull_to_start_sync">Trageți pentru a începe sincronizarea</string>
    <string name="show_book_title">Arată titlul cărții în bara de stare</string>
    <string name="delete_reading_progress">Ștergeți progresul lecturii</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Ignorați folderele cu fișiere .nomedia</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Accesibilitate</string>
    <string name="web_search_google">Căutare pe web (Google,...)</string>
    <string name="synced_books">Cărți sincronizate</string>
-   <string name="sync_status_synced">Sincronizat</string>
-   <string name="sync_status_syncing">Se sincronizează…</string>
-   <string name="sync_status_never">Nesincronizat încă</string>
    <string name="user_styles">Stiluri de utilizare</string>
    <string name="engine">Motor</string>
    <string name="restart_manually">Această modificare necesită o repornire manuală a aplicației</string>

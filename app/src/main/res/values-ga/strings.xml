@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Seisiún reatha uathoibríoch-onnmhairithe (cúltaca) ar imeacht</string>
    <string name="product">Táirge</string>
    <string name="version">Leagan</string>
-   <string name="licence_gnu_gpl_v3_0">Ceadúnas: gnu gpl v3.0</string>
-   <string name="licenses_for_libraries">Ceadúnais leabharlanna</string>
-   <string name="autor_ivan_ivanenko">Forbróir: ivan ivanenko</string>
-   <string name="support">Tacaíocht</string>
    <string name="web">Leathanach baile</string>
    <string name="changelog">Loga athruithe</string>
-   <string name="beta_version">Leagan béite</string>
    <string name="archive">Cartlann</string>
    <string name="rate_pdf_reader1">Fág aiseolas faoin aip seo ar Google Play. Tá sé an-tábhachtach dúinn</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Socruithe réamhshocraithe a chur ar ais?</string>
    <string name="send_file_to">Seol comhad chuig</string>
    <string name="apply_a_new_screen_orientation_">Treoshuíomh scáileáin nua a chur i bhfeidhm?</string>
-   <string name="send_mail">Seol ríomhphost</string>
    <string name="do_you_want_to_clear_everything_">Gach rud a ghlanadh?</string>
    <string name="new_beta_version_available">Tá leagan nua béite ar fáil</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Ainm comhaid</string>
    <string name="by_size">Méid comhaid</string>
    <string name="by_date">Dáta</string>
-   <string name="by_sync_date">Dáta sioncronaithe</string>
    <string name="by_title">Teideal</string>
    <string name="by_author">Údar</string>
    <string name="by_series">Sraith</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Dath nasc</string>
    <string name="show_battery_percentage">Taispeáin céatadán na gceallraí</string>
    <string name="show_current_time">Clog a thaispeáint</string>
-   <string name="telegram_channel">Cainéal teileagraim</string>
    <string name="zoom_in_out_using_the_volume_keys">Zúmáil isteach / amach le heochracha toirte</string>
    <string name="tag">Clib</string>
    <string name="no_tag">Gan clibeanna</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Barr scáthánach</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Sleachta ainmneacha údair agus teidil leabhar ó mheiteashonraí (pdf)</string>
    <string name="meta_tags">Meiteachlibeanna</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Aip gan fógraí a bhaineann na fógraí den aip seo freisin</string>
    <string name="annotation">Anótáil</string>
    <string name="book">Leabhar</string>
    <string name="information">Eolas comhaid</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Scrios an comhad seo go buan? Ní féidir é a aisghabháil.</string>
    <string name="logout">Logáil Amach</string>
    <string name="cloud_not_connected">Níl scamall ceangailte</string>
-   <string name="cloud_sync_folder">Fillteán sync scamall</string>
    <string name="clouds">Scamaill</string>
    <string name="librera_cloud">Scamall librera</string>
    <string name="hide_search_bar">Barra cuardaigh a cheilt</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Cuir próifíl leis</string>
    <string name="main">Priomh</string>
    <string name="do_you_want_to_switch_profile_">Aistrigh go dtí an phróifíl seo?</string>
-   <string name="sync_error">Earráid syncing</string>
-   <string name="sign_in">Sínigh isteach</string>
-   <string name="sign_out">Logáil Amach</string>
-   <string name="wifi_sync_only">Sync thar wifi amháin</string>
-   <string name="sync_google_drive">Info (tiomáint google)</string>
-   <string name="webdav_password_hint">Nextcloud: fág an focal faire folamh chun síniú isteach tríd an mbrabhsálaí.</string>
    <string name="single_tap_to_select_text">Roghnú aon sconna</string>
-   <string name="sync_book">Sioncrónaigh</string>
-   <string name="remove_from_cloud">Bain den scamall</string>
-   <string name="remove_from_cloud_confirm">Fanann an leabhar ar an ngléas seo. Scriosfar é ón scamall agus ó do ghléasanna sioncronaithe eile.</string>
    <string name="sync">Sioncrónú</string>
    <string name="synchronized_folder">Fillteán synced</string>
-   <string name="today">Inniu</string>
    <string name="downloads">Íoslódálacha</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Níl an fillteán folamh. scriosadh ar aon nós?</string>
    <string name="synchronized_books">Leabhair synced</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Léirigh criosanna sconna (líne phonc)</string>
    <string name="show_the_last_page_with_the_red_line">Marcáil an leathanach deireanach le stríoca</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Aibhsigh deighilteoirí leathanaigh</string>
-   <string name="clear_log">Logáil shoiléir</string>
    <string name="floating_bookmark">Ar snámh</string>
    <string name="animate_sync_progress">Beochan dul chun cinn sync</string>
-   <string name="pull_to_start_sync">Sioncronú láimhe (à la pull-to-refresh)</string>
    <string name="show_book_title">Taispeáin teideal an leabhair ar an mbarr i gcónaí</string>
    <string name="delete_reading_progress">Dul chun cinn a athshocrú</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Neamhaird a dhéanamh ar fhillteáin le comhaid .nomedia</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Inrochtaineacht</string>
    <string name="web_search_google">Cuardach gréasáin (Google, ...)</string>
    <string name="synced_books">Leabhair synced</string>
-   <string name="sync_status_synced">Sioncronaithe</string>
-   <string name="sync_status_syncing">Á shioncronú…</string>
-   <string name="sync_status_never">Gan sioncronú fós</string>
    <string name="user_styles">Sainithe ag an úsáideoir</string>
    <string name="engine">Inneall</string>
    <string name="restart_manually">Teastaíonn atosú láimhe den fheidhmchlár leis an athrú seo</string>

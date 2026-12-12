@@ -99,7 +99,7 @@ public class TestActivity extends Activity implements View.OnTouchListener,
     @Override
     public void surfaceCreated(SurfaceHolder holder) {
         mThread = new DrawingThread(holder, BitmapFactory.decodeResource(
-                getResources(), R.drawable.gdrive));
+                getResources(), R.drawable.dropbox));
         mThread.start();
 
 

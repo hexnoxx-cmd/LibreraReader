@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Vie asetukset automaattisesti suljettaessa</string>
    <string name="product">Tuote</string>
    <string name="version">Versio</string>
-   <string name="licence_gnu_gpl_v3_0">Lisenssi: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Kirjastojen lisenssit</string>
-   <string name="autor_ivan_ivanenko">Kehittäjä: Ivan Ivanenko</string>
-   <string name="support">Tuki</string>
    <string name="web">Sivusto</string>
    <string name="changelog">Muutosloki</string>
-   <string name="beta_version">Beta-versio</string>
    <string name="archive">Arkisto</string>
    <string name="rate_pdf_reader1">Jätä palautetta tästä sovelluksesta Google Playssa. Se on meille erittäin tärkeää</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Palautetaanko oletusasetukset?</string>
    <string name="send_file_to">Lähetä tiedosto...</string>
    <string name="apply_a_new_screen_orientation_">Otetaanko uusi näytön kierto käyttöön?</string>
-   <string name="send_mail">Lähetä sähköpostia</string>
    <string name="do_you_want_to_clear_everything_">Haluatko tyhjentää kaiken?</string>
    <string name="new_beta_version_available">Uusi beta-versio saatavilla</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Tiedoston nimi</string>
    <string name="by_size">Tiedoston koko</string>
    <string name="by_date">Päivämäärä</string>
-   <string name="by_sync_date">Synkronointipäivä</string>
    <string name="by_title">Kirjan nimi</string>
    <string name="by_author">Tekijä</string>
    <string name="by_series">Sarja</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Linkin väri</string>
    <string name="show_battery_percentage">Näytä akku prosentteina</string>
    <string name="show_current_time">Näytä kello</string>
-   <string name="telegram_channel">Telegram-kanava</string>
    <string name="zoom_in_out_using_the_volume_keys">Suurenna / pienennä äänenvoimakkuusnäppäimillä</string>
    <string name="tag">Tunniste</string>
    <string name="no_tag">Ei tunnisteita</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Rajaa reunukset symmetrisesti</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Hae tekijöiden tiedot ja kirjan otsikot PDF-tiedoston metatiedoista</string>
    <string name="meta_tags">Metatunnisteet</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Mainokseton sovellus, joka poistaa mainokset myös tästä sovelluksesta</string>
    <string name="annotation">Huomautus</string>
    <string name="book">Kirja</string>
    <string name="information">Tiedoston tiedot</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Poistetaanko tämä tiedosto pysyvästi? Sitä ei voi palauttaa.</string>
    <string name="logout">Kirjaudu ulos</string>
    <string name="cloud_not_connected">Cloud ei ole käytössä</string>
-   <string name="cloud_sync_folder">Cloud synkronointikansio</string>
    <string name="clouds">Pilvipalvelut</string>
    <string name="librera_cloud">Librera Cloud</string>
    <string name="hide_search_bar">Piilota hakupalkki</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Lisää profiili</string>
    <string name="main">Ensisijainen</string>
    <string name="do_you_want_to_switch_profile_">Vaihdetaanko toiseen profiiliin?</string>
-   <string name="sync_error">Synkronointivirhe</string>
-   <string name="sign_in">Kirjaudu sisään</string>
-   <string name="sign_out">Kirjaudu ulos</string>
-   <string name="wifi_sync_only">Synkronoi vain Wifi-yhteydellä</string>
-   <string name="sync_google_drive">Synkronoi (Google Drive)</string>
-   <string name="webdav_password_hint">Nextcloud: jätä salasana tyhjäksi kirjautuaksesi selaimessa.</string>
    <string name="single_tap_to_select_text">Valitse teksti yhdellä napautuksella</string>
-   <string name="sync_book">Synkronoi</string>
-   <string name="remove_from_cloud">Poista pilvestä</string>
-   <string name="remove_from_cloud_confirm">Kirja jää tälle laitteelle. Se poistetaan pilvestä ja muilta synkronoiduilta laitteiltasi.</string>
    <string name="sync">Synkronoi</string>
    <string name="synchronized_folder">Synkronoitu kansio</string>
-   <string name="today">Tänään</string>
    <string name="downloads">Lataukset</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Poistetaanko kansio, vaikka se ei ole tyhjä?</string>
    <string name="synchronized_books">Synkronoidut kirjat</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Näytä kosketusalueet näytöllä katkoviivoin</string>
    <string name="show_the_last_page_with_the_red_line">Merkitse viimeinen sivu raidoilla</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Korosta sivujen jakolinjat</string>
-   <string name="clear_log">Tyhjennä loki</string>
    <string name="floating_bookmark">Kelluva</string>
    <string name="animate_sync_progress">Animoi synkronoinnin edistyminen</string>
-   <string name="pull_to_start_sync">Vedä aloittaaksesi synkronoinnin</string>
    <string name="show_book_title">Näytä kirjan nimi tilarivillä</string>
    <string name="delete_reading_progress">Nollaa edistyminen</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Ohita .nomedia-tiedostoja sisältävät kansiot</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Saavutettavuus</string>
    <string name="web_search_google">Verkkohaku (Google,...)</string>
    <string name="synced_books">Synkronoidut kirjat</string>
-   <string name="sync_status_synced">Synkronoitu</string>
-   <string name="sync_status_syncing">Synkronoidaan…</string>
-   <string name="sync_status_never">Ei vielä synkronoitu</string>
    <string name="user_styles">Käyttäjän tyylit</string>
    <string name="engine">Moottori</string>
    <string name="restart_manually">Tämä muutos vaatii sovelluksen manuaalisen uudelleenkäynnistyksen</string>

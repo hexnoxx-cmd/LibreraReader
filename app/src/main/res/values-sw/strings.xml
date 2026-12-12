@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Hifadhi ya moja kwa moja (salama) ya mipangilio ya programu, maendeleo ya vitabu vya kusoma na alama.</string>
    <string name="product">Bidhaa</string>
    <string name="version">Toleo</string>
-   <string name="licence_gnu_gpl_v3_0">Leseni: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Leseni kwa ajili ya maktaba</string>
-   <string name="autor_ivan_ivanenko">Mwandishi: Ivan Ivanenko</string>
-   <string name="support">Usaidizi</string>
    <string name="web">Mtandao</string>
    <string name="changelog">Kumbukumbu ya mabadiliko</string>
-   <string name="beta_version">Toleo la beta</string>
    <string name="archive">Kumbukumbu</string>
    <string name="rate_pdf_reader1">Tafadhali acha maoni kuhusu programu hii kwenye Google Play. Ni muhimu sana kwetu</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Unataka kurejesha maadili ya msingi?</string>
    <string name="send_file_to">Kutuma file kwa</string>
    <string name="apply_a_new_screen_orientation_">Weka mpya screen Mwelekeo?</string>
-   <string name="send_mail">Kutuma barua</string>
    <string name="do_you_want_to_clear_everything_">Je, unataka kufuta kila kitu?</string>
    <string name="new_beta_version_available">Toleo jipya la beta linapatikana</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Jina la faili</string>
    <string name="by_size">Ukubwa</string>
    <string name="by_date">Tarehe</string>
-   <string name="by_sync_date">Tarehe ya kusawazisha</string>
    <string name="by_title">Title kitabu</string>
    <string name="by_author">Mwandishi kitabu</string>
    <string name="by_series">Mfululizo</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Weka rangi</string>
    <string name="show_battery_percentage">Onyesha asilimia ya betri</string>
    <string name="show_current_time">Onyesha wakati wa sasa</string>
-   <string name="telegram_channel">Kituo cha Telegramu</string>
    <string name="zoom_in_out_using_the_volume_keys">Ondoa ndani / nje kwa kutumia funguo za kiasi</string>
    <string name="tag">Andika</string>
    <string name="no_tag">Hakuna lebo</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Mipaka ya mimea ya usawa</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Inaonyesha mwandishi na kichwa cha kitabu cha PDF kutoka kwa meta tags</string>
    <string name="meta_tags">Lebo za meta</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Programu isiyo na matangazo ambayo huondoa matangazo katika programu hii pia</string>
    <string name="annotation">Maelezo</string>
    <string name="book">Kitabu</string>
    <string name="information">Taarifa</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Ungependa kufuta faili hii kabisa? Haiwezi kurejeshwa.</string>
    <string name="logout">Ingia</string>
    <string name="cloud_not_connected">Wingu halijaunganishwa</string>
-   <string name="cloud_sync_folder">Faili ya usawazishaji wa wingu</string>
    <string name="clouds">Mawingu</string>
    <string name="librera_cloud">Librera wingu</string>
    <string name="hide_search_bar">Ficha bar ya utafutaji</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Ongeza wasifu</string>
    <string name="main">Kuu</string>
    <string name="do_you_want_to_switch_profile_">Kubadili maelezo mengine?</string>
-   <string name="sync_error">Hifadhi ya kusawazisha</string>
-   <string name="sign_in">Weka sahihi</string>
-   <string name="sign_out">Toka</string>
-   <string name="wifi_sync_only">Kusawazisha wifi tu</string>
-   <string name="sync_google_drive">Kusawazisha (Google drive)</string>
-   <string name="webdav_password_hint">Nextcloud: acha nenosiri wazi ili uingie kupitia kivinjari.</string>
    <string name="single_tap_to_select_text">Bomba moja ili kuchagua maandishi</string>
-   <string name="sync_book">Kusawazisha kitabu</string>
-   <string name="remove_from_cloud">Ondoa kutoka wingu</string>
-   <string name="remove_from_cloud_confirm">Kitabu kinabaki kwenye kifaa hiki. Kitafutwa kutoka wingu na kutoka vifaa vyako vingine vilivyosawazishwa.</string>
    <string name="sync">Kusawazisha</string>
    <string name="synchronized_folder">Folda iliyosawazishwa</string>
-   <string name="today">Leo</string>
    <string name="downloads">Vipakuliwa</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Folda si tupu. kufuta chochote?</string>
    <string name="synchronized_books">Vitabu vinavyolingana</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Onyesha kanda za bomba kwenye skrini</string>
    <string name="show_the_last_page_with_the_red_line">Weka alama ukurasa wa mwisho kwa mistari</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Onyesha mistari ya kugawa kwenye kurasa tofauti zaidi</string>
-   <string name="clear_log">Logi wazi</string>
    <string name="floating_bookmark">Alama ya kugeuka</string>
    <string name="animate_sync_progress">Onyesha uhuishaji wa maendeleo ya usawazishaji</string>
-   <string name="pull_to_start_sync">Kuvuta ili kuanza kusawazisha</string>
    <string name="show_book_title">Onyesha kichwa cha kitabu kwenye upau wa hali</string>
    <string name="delete_reading_progress">Futa maendeleo ya kusoma</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Puuza folda zilizo na faili za .nomedia</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Upatikanaji</string>
    <string name="web_search_google">Utafutaji wa wavuti (Google, ...)</string>
    <string name="synced_books">Vitabu vilivyosawazishwa</string>
-   <string name="sync_status_synced">Imesawazishwa</string>
-   <string name="sync_status_syncing">Inasawazisha…</string>
-   <string name="sync_status_never">Bado haijasawazishwa</string>
    <string name="user_styles">Mitindo user</string>
    <string name="engine">Injini</string>
    <string name="restart_manually">Mabadiliko haya yanahitaji kuanzishwa upya kwa programu mwenyewe</string>

@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Automatische export (back-up) van huidige sessie bij afsluiten.</string>
    <string name="product">Product</string>
    <string name="version">Versie</string>
-   <string name="licence_gnu_gpl_v3_0">Licentie: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Licenties voor opensource bibliotheken</string>
-   <string name="autor_ivan_ivanenko">Auteur: Ivan Ivanenko</string>
-   <string name="support">Ondersteuning</string>
    <string name="web">Website</string>
    <string name="changelog">Wijzigingslogboek</string>
-   <string name="beta_version">Beta versie</string>
    <string name="archive">Archief</string>
    <string name="rate_pdf_reader1">Laat een beoordeling van deze app achter op Google Play. Dat is heel belangrijk voor ons</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Wilt u de standaardwaarden herstellen?</string>
    <string name="send_file_to">Stuur bestand naar</string>
    <string name="apply_a_new_screen_orientation_">Breng een nieuwe oriëntatie van het scherm?</string>
-   <string name="send_mail">Verstuur e-mail</string>
    <string name="do_you_want_to_clear_everything_">Wil je alles opruimen?</string>
    <string name="new_beta_version_available">Nieuwe beta versie beschikbaar</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Bestandsnaam</string>
    <string name="by_size">Grootte</string>
    <string name="by_date">Datum</string>
-   <string name="by_sync_date">Synchronisatiedatum</string>
    <string name="by_title">Titel</string>
    <string name="by_author">Boekauteur</string>
    <string name="by_series">Serie</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Link kleur</string>
    <string name="show_battery_percentage">Toon batterijpercentage</string>
    <string name="show_current_time">Toon de huidige tijd</string>
-   <string name="telegram_channel">Telegram-kanaal</string>
    <string name="zoom_in_out_using_the_volume_keys">Zoom in / uit met de volumetoetsen</string>
    <string name="tag">Label</string>
    <string name="no_tag">Geen tag</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Snijd de randen symmetrisch bij</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">De auteur en de titel van het PDF-boek van de metatags weergeven</string>
    <string name="meta_tags">Meta-tags</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Een advertentievrije app die ook de advertenties uit deze app verwijdert</string>
    <string name="annotation">Aantekening</string>
    <string name="book">Boek</string>
    <string name="information">Informatie</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Dit bestand permanent verwijderen? Het kan niet meer worden hersteld.</string>
    <string name="logout">Uitloggen</string>
    <string name="cloud_not_connected">Cloud niet verbonden</string>
-   <string name="cloud_sync_folder">Cloud synchronisatie-map</string>
    <string name="clouds">Wolken</string>
    <string name="librera_cloud">Librera cloud</string>
    <string name="hide_search_bar">Zoekbalk verbergen</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Profiel toevoegen</string>
    <string name="main">Hoofd</string>
    <string name="do_you_want_to_switch_profile_">Overschakelen naar een ander profiel?</string>
-   <string name="sync_error">Synchronisatiefout</string>
-   <string name="sign_in">Aanmelden</string>
-   <string name="sign_out">Afmelden</string>
-   <string name="wifi_sync_only">Synchroniseer alleen met wifi</string>
-   <string name="sync_google_drive">Synchroniseer met google drive</string>
-   <string name="webdav_password_hint">Nextcloud: laat het wachtwoord leeg om in te loggen via de browser.</string>
    <string name="single_tap_to_select_text">Tik één keer om tekst te selecteren</string>
-   <string name="sync_book">Een boek synchroniseren</string>
-   <string name="remove_from_cloud">Uit de cloud verwijderen</string>
-   <string name="remove_from_cloud_confirm">Het boek blijft op dit apparaat. Het wordt verwijderd uit de cloud en van je andere gesynchroniseerde apparaten.</string>
    <string name="sync">Synchroniseren</string>
    <string name="synchronized_folder">Gesynchroniseerde map</string>
-   <string name="today">Vandaag</string>
    <string name="downloads">Downloads</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Map is niet leeg. toch verwijderen?</string>
    <string name="synchronized_books">Gesynchroniseerde boeken</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Toon tikzones op het scherm</string>
    <string name="show_the_last_page_with_the_red_line">Laatste pagina markeren met strepen</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Toon scheidslijnen op pagina\'s meer contrast</string>
-   <string name="clear_log">Logboek opschonen</string>
    <string name="floating_bookmark">Zwevende bladwijzer</string>
    <string name="animate_sync_progress">Toon synchronisatie voortgang animatie</string>
-   <string name="pull_to_start_sync">Trek om te beginnen met synchroniseren</string>
    <string name="show_book_title">Boektitel weergeven in de statusbalk</string>
    <string name="delete_reading_progress">Leesvoortgang verwijderen</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Negeer mappen met .nomedia-bestanden</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Toegankelijkheid</string>
    <string name="web_search_google">Zoeken op internet (Google, ...)</string>
    <string name="synced_books">Gesynchroniseerde boeken</string>
-   <string name="sync_status_synced">Gesynchroniseerd</string>
-   <string name="sync_status_syncing">Synchroniseren…</string>
-   <string name="sync_status_never">Nog niet gesynchroniseerd</string>
    <string name="user_styles">Gebruiker stijlen</string>
    <string name="engine">Motor</string>
    <string name="restart_manually">Deze wijziging vereist een handmatige herstart van de applicatie</string>

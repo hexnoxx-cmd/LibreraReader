@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">പുറത്തുകടക്കുമ്പോൾ സ്വയമേയുള്ള കയറ്റുമതി (ബാക്കപ്പ്) നിലവിലെ സെഷൻ</string>
    <string name="product">ഉൽപ്പന്നം</string>
    <string name="version">പതിപ്പ്</string>
-   <string name="licence_gnu_gpl_v3_0">ലൈസൻസ്: gnu gpl v3.0</string>
-   <string name="licenses_for_libraries">ലൈബ്രറികളുടെ ലൈസൻസുകൾ</string>
-   <string name="autor_ivan_ivanenko">ഡവലപ്പർ: ഇവാൻ ഇവാനെങ്കോ</string>
-   <string name="support">പിന്തുണ</string>
    <string name="web">ഹോം പേജ്</string>
    <string name="changelog">മാറ്റങ്ങളുടെ പട്ടിക</string>
-   <string name="beta_version">ബീറ്റ പതിപ്പ്</string>
    <string name="archive">ശേഖരം</string>
    <string name="rate_pdf_reader1">ദയവായി ഈ ആപ്പിനെക്കുറിച്ച് Google Play-യിൽ അഭിപ്രായം എഴുതുക. ഇത് ഞങ്ങൾക്ക് വളരെ പ്രധാനമാണ്</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">സ്ഥിരസ്ഥിതി ക്രമീകരണങ്ങൾ പുന restore സ്ഥാപിക്കണോ?</string>
    <string name="send_file_to">എന്നതിലേക്ക് ഫയൽ അയയ്‌ക്കുക</string>
    <string name="apply_a_new_screen_orientation_">പുതിയ സ്‌ക്രീൻ ഓറിയന്റേഷൻ പ്രയോഗിക്കണോ?</string>
-   <string name="send_mail">ഇമെയിൽ അയയ്ക്കുക</string>
    <string name="do_you_want_to_clear_everything_">എല്ലാം മായ്‌ക്കണോ?</string>
    <string name="new_beta_version_available">പുതിയ ബീറ്റ പതിപ്പ് ലഭ്യമാണ്</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">ഫയലിന്റെ പേര്</string>
    <string name="by_size">ഫയൽ വലുപ്പം</string>
    <string name="by_date">തീയതി</string>
-   <string name="by_sync_date">സമന്വയ തീയതി</string>
    <string name="by_title">ശീർഷകം</string>
    <string name="by_author">രചയിതാവ്</string>
    <string name="by_series">സീരീസ്</string>
@@ -463,7 +456,6 @@
    <string name="link_color">ലിങ്ക് നിറം</string>
    <string name="show_battery_percentage">ബാറ്ററി ശതമാനം കാണിക്കുക</string>
    <string name="show_current_time">ക്ലോക്ക് കാണിക്കുക</string>
-   <string name="telegram_channel">ടെലിഗ്രാം ചാനൽ</string>
    <string name="zoom_in_out_using_the_volume_keys">വോളിയം കീകൾ ഉപയോഗിച്ച് സൂം ഇൻ / out ട്ട് ചെയ്യുക</string>
    <string name="tag">ടാഗ്</string>
    <string name="no_tag">ടാഗുകളൊന്നുമില്ല</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">മിറർ ചെയ്ത വിള</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">മെറ്റാ ഡാറ്റയിൽ നിന്ന് (പി‌ഡി‌എഫ്) രചയിതാക്കളുടെ പേരുകളും പുസ്തക ശീർഷകങ്ങളും എക്‌സ്‌ട്രാക്റ്റുചെയ്യുക.</string>
    <string name="meta_tags">മെറ്റാ ടാഗുകൾ</string>
-   <string name="librera_pro"><b>Librera PRO</b>: ഈ ആപ്പിലെ പരസ്യങ്ങളും നീക്കം ചെയ്യുന്ന പരസ്യരഹിത ആപ്പ്</string>
    <string name="annotation">വ്യാഖ്യാനം</string>
    <string name="book">പുസ്തകം</string>
    <string name="information">ഫയൽ വിവരം</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">ഈ ഫയൽ ശാശ്വതമായി ഇല്ലാതാക്കണോ? ഇത് വീണ്ടെടുക്കാൻ കഴിയില്ല.</string>
    <string name="logout">ലോഗ് .ട്ട് ചെയ്യുക</string>
    <string name="cloud_not_connected">ക്ലൗഡ് കണക്റ്റുചെയ്‌തിട്ടില്ല</string>
-   <string name="cloud_sync_folder">ക്ലൗഡ് സമന്വയ ഫോൾഡർ</string>
    <string name="clouds">മേഘങ്ങൾ</string>
    <string name="librera_cloud">ലിബ്രെറ മേഘം</string>
    <string name="hide_search_bar">തിരയൽ ബാർ മറയ്‌ക്കുക</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">പ്രൊഫൈൽ ചേർക്കുക</string>
    <string name="main">പ്രധാനം</string>
    <string name="do_you_want_to_switch_profile_">ഈ പ്രൊഫൈലിലേക്ക് മാറണോ?</string>
-   <string name="sync_error">സമന്വയിപ്പിക്കുന്നതിൽ പിശക്</string>
-   <string name="sign_in">സൈൻ ഇൻ</string>
-   <string name="sign_out">സൈൻ ഔട്ട്</string>
-   <string name="wifi_sync_only">വൈഫൈയിലൂടെ മാത്രം സമന്വയിപ്പിക്കുക</string>
-   <string name="sync_google_drive">സമന്വയം (ഗൂഗിൾ ഡ്രൈവ്)</string>
-   <string name="webdav_password_hint">Nextcloud: ബ്രൗസർ വഴി സൈൻ ഇൻ ചെയ്യാൻ പാസ്‌വേഡ് ശൂന്യമായി വിടുക.</string>
    <string name="single_tap_to_select_text">സിംഗിൾ-ടാപ്പ് തിരഞ്ഞെടുക്കൽ</string>
-   <string name="sync_book">സമന്വയം</string>
-   <string name="remove_from_cloud">ക്ലൗഡിൽ നിന്ന് നീക്കം ചെയ്യുക</string>
-   <string name="remove_from_cloud_confirm">പുസ്തകം ഈ ഉപകരണത്തിൽ തുടരും. ക്ലൗഡിൽ നിന്നും സമന്വയിപ്പിച്ച നിങ്ങളുടെ മറ്റ് ഉപകരണങ്ങളിൽ നിന്നും ഇത് ഇല്ലാതാക്കും.</string>
    <string name="sync">സമന്വയം</string>
    <string name="synchronized_folder">സമന്വയിപ്പിച്ച ഫോൾഡർ</string>
-   <string name="today">ഇന്ന്</string>
    <string name="downloads">ഡൗൺലോഡുകൾ</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">ഫോൾഡർ ശൂന്യമല്ല. എന്തായാലും ഇല്ലാതാക്കണോ?</string>
    <string name="synchronized_books">സമന്വയിപ്പിച്ച പുസ്തകങ്ങൾ</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">ടാപ്പ് സോണുകൾ സൂചിപ്പിക്കുക (ഡോട്ട് ഇട്ട വരി)</string>
    <string name="show_the_last_page_with_the_red_line">അവസാന പേജ് വരകളാൽ അടയാളപ്പെടുത്തുക</string>
    <string name="show_dividing_lines_on_pages_more_contrast">പേജ് സെപ്പറേറ്ററുകൾ ഹൈലൈറ്റ് ചെയ്യുക</string>
-   <string name="clear_log">ലോഗ് മായ്‌ക്കുക</string>
    <string name="floating_bookmark">പൊങ്ങിക്കിടക്കുന്നു</string>
    <string name="animate_sync_progress">സമന്വയ പുരോഗതി ആനിമേറ്റുചെയ്യുക</string>
-   <string name="pull_to_start_sync">സ്വമേധയാലുള്ള സമന്വയം (pull la പുൾ-ടു-പുതുക്കൽ)</string>
    <string name="show_book_title">എല്ലായ്പ്പോഴും മുകളിൽ പുസ്തക ശീർഷകം പ്രദർശിപ്പിക്കുക</string>
    <string name="delete_reading_progress">പുരോഗതി പുന reset സജ്ജമാക്കുക</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">.nomedia ഫയലുകൾ ഉള്ള ഫോൾഡറുകൾ അവഗണിക്കുക</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">പ്രവേശനക്ഷമത</string>
    <string name="web_search_google">വെബ് തിരയൽ (ഗൂഗിൾ, ...)</string>
    <string name="synced_books">സമന്വയിപ്പിച്ച പുസ്തകങ്ങൾ</string>
-   <string name="sync_status_synced">സമന്വയിപ്പിച്ചു</string>
-   <string name="sync_status_syncing">സമന്വയിപ്പിക്കുന്നു…</string>
-   <string name="sync_status_never">ഇതുവരെ സമന്വയിപ്പിച്ചിട്ടില്ല</string>
    <string name="user_styles">ഉപയോക്താവ് നിർവചിച്ചിരിക്കുന്നത്</string>
    <string name="engine">എഞ്ചിൻ</string>
    <string name="restart_manually">ഈ മാറ്റത്തിന് ആപ്ലിക്കേഷൻ സ്വമേധയാ പുനരാരംഭിക്കേണ്ടതുണ്ട്</string>

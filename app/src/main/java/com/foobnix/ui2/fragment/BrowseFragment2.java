@@ -49,7 +49,6 @@ import com.foobnix.android.utils.StringDB;
 import com.foobnix.android.utils.TxtUtils;
 import com.foobnix.android.utils.Views;
 import com.foobnix.dao2.FileMeta;
-import com.foobnix.drive.GFile;
 import com.foobnix.model.AppData;
 import com.foobnix.model.AppProfile;
 import com.foobnix.model.AppSP;
@@ -476,19 +475,6 @@ import java.util.Map;
                         })
                         .setIcon(R.drawable.ic_lf_folder);
                 }
-                if (AppSP.get().isEnableSync) {
-                    menu.getMenu()
-                        .add("Librera" + "/" + "Sync")
-                        .setOnMenuItemClickListener(new OnMenuItemClickListener() {
-
-                            @Override public boolean onMenuItemClick(MenuItem item) {
-
-                                displayAnyPath(AppProfile.SYNC_FOLDER_BOOKS.getPath());
-                                return false;
-                            }
-                        })
-                        .setIcon(R.drawable.ic_lf_folder);
-                }
 
 //                menu.getMenu().add(R.string.sync).setOnMenuItemClickListener(new OnMenuItemClickListener() {
 //
@@ -618,26 +604,6 @@ import java.util.Map;
                             }
                         })
                         .setIcon(R.drawable.dropbox);
-
-                    menu.getMenu()
-                        .add(R.string.google_drive)
-                        .active(Clouds.get()
-                                      .isGoogleDrive())
-                        .setOnMenuItemClickListener(new OnMenuItemClickListener() {
-
-                            @Override public boolean onMenuItemClick(MenuItem item) {
-                                Clouds.get()
-                                      .loginToGoogleDrive(getActivity(), new Runnable() {
-
-                                          @Override public void run() {
-                                              displayAnyPath(Clouds.PREFIX_CLOUD_GDRIVE + "/");
-                                          }
-                                      });
-
-                                return true;
-                            }
-                        })
-                        .setIcon(R.drawable.gdrive);
 
                     menu.getMenu()
                         .add(R.string.one_drive)
@@ -1513,13 +1479,11 @@ import java.util.Map;
 
                                 @Override protected Boolean doInBackground(Object... objects) {
                                     try {
-                                        GFile.deleteRemoteFile(new File(path));
                                         a.runOnUiThread(() -> {
                                             final boolean result = ExtUtils.deleteRecursive(new File(path));
                                             AlertDialogs.showResultToasts(a, result);
                                             resetFragment();
                                         });
-                                        //GFile.runSyncService(a);
                                     } catch (Exception e) {
                                         LOG.e(e);
                                         return false;

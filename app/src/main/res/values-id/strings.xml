@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Ekspor otomatis (cadangan) pengaturan aplikasi, kemajuan membaca dan bookmark buku.</string>
    <string name="product">Produk</string>
    <string name="version">Versi</string>
-   <string name="licence_gnu_gpl_v3_0">Lisensi: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Lisensi untuk perpustakaan</string>
-   <string name="autor_ivan_ivanenko">Penulis: Ivan Ivanenko</string>
-   <string name="support">Mendukung</string>
    <string name="web">Web</string>
    <string name="changelog">Catatan perubahan</string>
-   <string name="beta_version">Versi beta</string>
    <string name="archive">Arsipkan</string>
    <string name="rate_pdf_reader1">Beri ulasan tentang aplikasi ini di Google Play. Ini sangat penting bagi kami</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Apakah Anda ingin mengembalikan nilai default?</string>
    <string name="send_file_to">Kirim file ke</string>
    <string name="apply_a_new_screen_orientation_">Terapkan orientasi layar baru?</string>
-   <string name="send_mail">Kirim surat</string>
    <string name="do_you_want_to_clear_everything_">Apakah Anda ingin menghapus semuanya?</string>
    <string name="new_beta_version_available">Versi beta baru tersedia</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Nama file</string>
    <string name="by_size">Ukuran</string>
    <string name="by_date">Tanggal</string>
-   <string name="by_sync_date">Tanggal sinkron</string>
    <string name="by_title">Judul buku</string>
    <string name="by_author">Penulis buku</string>
    <string name="by_series">Seri</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Warna link</string>
    <string name="show_battery_percentage">Tunjukkan persentase baterai</string>
    <string name="show_current_time">Tampilkan waktu sekarang</string>
-   <string name="telegram_channel">Saluran telegram</string>
    <string name="zoom_in_out_using_the_volume_keys">Zoom in / out dengan menggunakan tombol volume</string>
    <string name="tag">Menandai</string>
    <string name="no_tag">Tidak ada tag</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Perbatasan tanaman simetris</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Menampilkan penulis dan judul buku PDF dari meta tag</string>
    <string name="meta_tags">Meta tag</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Aplikasi bebas iklan yang juga menghapus iklan dari aplikasi ini</string>
    <string name="annotation">Anotasi</string>
    <string name="book">Buku</string>
    <string name="information">Informasi</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Hapus file ini secara permanen? File ini tidak dapat dipulihkan.</string>
    <string name="logout">Keluar</string>
    <string name="cloud_not_connected">Cloud tidak terhubung</string>
-   <string name="cloud_sync_folder">Folder sinkronisasi cloud</string>
    <string name="clouds">Awan</string>
    <string name="librera_cloud">Librera cloud</string>
    <string name="hide_search_bar">Sembunyikan bilah pencarian</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Tambah profil</string>
    <string name="main">Utama</string>
    <string name="do_you_want_to_switch_profile_">Beralih ke profil lain?</string>
-   <string name="sync_error">Kesalahan sinkronisasi</string>
-   <string name="sign_in">Masuk</string>
-   <string name="sign_out">Keluar</string>
-   <string name="wifi_sync_only">Sinkronisasi wifi saja</string>
-   <string name="sync_google_drive">Sinkronisasi (Google drive)</string>
-   <string name="webdav_password_hint">Nextcloud: kosongkan kata sandi untuk masuk melalui browser.</string>
    <string name="single_tap_to_select_text">Ketuk sekali untuk memilih teks</string>
-   <string name="sync_book">Sinkronisasi buku</string>
-   <string name="remove_from_cloud">Hapus dari cloud</string>
-   <string name="remove_from_cloud_confirm">Buku tetap ada di perangkat ini. Buku akan dihapus dari cloud dan dari perangkat Anda lainnya yang tersinkron.</string>
    <string name="sync">Sinkronkan</string>
    <string name="synchronized_folder">Folder yang disinkronkan</string>
-   <string name="today">Hari ini</string>
    <string name="downloads">Unduhan</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Folder tidak kosong. hapus saja?</string>
    <string name="synchronized_books">Buku yang disinkronkan</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Tampilkan zona ketuk di layar</string>
    <string name="show_the_last_page_with_the_red_line">Tandai halaman terakhir dengan garis</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Menunjukkan garis pemisah pada halaman yang lebih kontras</string>
-   <string name="clear_log">Menghapus log</string>
    <string name="floating_bookmark">Bookmark mengambang</string>
    <string name="animate_sync_progress">Tampilkan sinkronisasi kemajuan animasi</string>
-   <string name="pull_to_start_sync">Tarik untuk mulai menyinkronkan</string>
    <string name="show_book_title">Tampilkan judul buku di bilah status</string>
    <string name="delete_reading_progress">Hapus kemajuan membaca</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Abaikan folder dengan file .nomedia</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Aksesibilitas</string>
    <string name="web_search_google">Pencarian web (Google, ...)</string>
    <string name="synced_books">Buku yang disinkronkan</string>
-   <string name="sync_status_synced">Tersinkron</string>
-   <string name="sync_status_syncing">Menyinkronkan…</string>
-   <string name="sync_status_never">Belum disinkronkan</string>
    <string name="user_styles">Gaya pengguna</string>
    <string name="engine">Mesin</string>
    <string name="restart_manually">Perubahan ini memerlukan restart manual aplikasi</string>

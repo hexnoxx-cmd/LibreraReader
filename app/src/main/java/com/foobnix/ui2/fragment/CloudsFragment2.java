@@ -52,7 +52,6 @@ public class CloudsFragment2 extends UIFragment<FileMeta> {
     ImageView onListGrid;
     View panelRecent;
     private ImageView imageDropbox;
-    private ImageView imageGDrive;
     private ImageView imageOneDrive;
     private ImageView onRefresh;
     private ImageView isShowCloudsLine;
@@ -119,7 +118,6 @@ public class CloudsFragment2 extends UIFragment<FileMeta> {
         TintUtil.setBackgroundFillColor(panelRecent, TintUtil.color);
 
         imageDropbox = view.findViewById(R.id.imageDropbox);
-        imageGDrive = view.findViewById(R.id.imageGDrive);
         imageOneDrive = view.findViewById(R.id.imageOneDrive);
 
         View dropbox = view.findViewById(R.id.dropbox);
@@ -153,35 +151,6 @@ public class CloudsFragment2 extends UIFragment<FileMeta> {
             }
         });
 
-        final View gdrive = view.findViewById(R.id.gdrive);
-        gdrive.setOnClickListener(new OnClickListener() {
-
-            @Override
-            public void onClick(final View v) {
-                final boolean isDrive = Clouds.get().isGoogleDrive();
-                Clouds.get().loginToGoogleDrive(getActivity(), new Runnable() {
-
-                    @Override
-                    public void run() {
-                        if (getActivity() == null) {
-                            return;
-                        }
-                        if (isDrive) {
-                            Intent intent = new Intent(UIFragment.INTENT_TINT_CHANGE)//
-                                    .putExtra(MainTabs2.EXTRA_PAGE_NUMBER, UITab.getCurrentTabIndex(UITab.BrowseFragment));//
-                            LocalBroadcastManager.getInstance(getActivity()).sendBroadcast(intent);
-
-                            EventBus.getDefault().post(new OpenDirMessage(Clouds.PREFIX_CLOUD_GDRIVE + "/"));
-
-                        } else {
-                            MyProgressBar.setVisibility(View.VISIBLE);
-                            Toast.makeText(getActivity(), R.string.success, Toast.LENGTH_SHORT).show();
-                        }
-                        updateImages();
-                    }
-                });
-            }
-        });
 
         final View onedrive = view.findViewById(R.id.oneDrive);
         onedrive.setOnClickListener(new OnClickListener() {
@@ -213,7 +182,6 @@ public class CloudsFragment2 extends UIFragment<FileMeta> {
 
         if (AppState.get().appTheme == AppState.THEME_DARK_OLED) {
             dropbox.setBackgroundResource(R.drawable.bg_border_ltgray_oled);
-            gdrive.setBackgroundResource(R.drawable.bg_border_ltgray_oled);
             onedrive.setBackgroundResource(R.drawable.bg_border_ltgray_oled);
         }
 
@@ -227,11 +195,6 @@ public class CloudsFragment2 extends UIFragment<FileMeta> {
             TintUtil.setTintImageNoAlpha(imageDropbox, Color.LTGRAY);
         }
 
-        if (Clouds.get().isGoogleDrive()) {
-            TintUtil.setNoTintImage(imageGDrive);
-        } else {
-            TintUtil.setTintImageNoAlpha(imageGDrive, Color.LTGRAY);
-        }
 
         if (Clouds.get().isOneDrive()) {
             TintUtil.setNoTintImage(imageOneDrive);
@@ -297,11 +260,6 @@ public class CloudsFragment2 extends UIFragment<FileMeta> {
             res.addAll(getCloudFiles(BookCSS.get().syncDropboxPath, Clouds.PREFIX_CLOUD_DROPBOX + Clouds.LIBRERA_SYNC_ONLINE_FOLDER));
         }
 
-        if (Clouds.get().isGoogleDrive()) {
-            String title = getActivity().getString(R.string.google_drive) + " (" + Clouds.get().googleSpace + ")";
-            res.add(metaTitle(title));
-            res.addAll(getCloudFiles(BookCSS.get().syncGdrivePath, Clouds.PREFIX_CLOUD_GDRIVE + Clouds.LIBRERA_SYNC_ONLINE_FOLDER));
-        }
 
         if (Clouds.get().isOneDrive()) {
             String title = getActivity().getString(R.string.one_drive) + " (" + Clouds.get().oneDriveSpace + ")";

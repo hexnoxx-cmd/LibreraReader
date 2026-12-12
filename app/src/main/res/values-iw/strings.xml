@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">ייצוא אוטומטי (גיבוי) של הגדרות היישום, התקדמות ספרים קריאה סימניות.</string>
    <string name="product">מוצר</string>
    <string name="version">גִרְסָה</string>
-   <string name="licence_gnu_gpl_v3_0">רישיון: v3.0 ה- GNU GPL</string>
-   <string name="licenses_for_libraries">רשיונות לספריות</string>
-   <string name="autor_ivan_ivanenko">Autor: איוון Ivanenko</string>
-   <string name="support">תמיכה</string>
    <string name="web">אינטרנט</string>
    <string name="changelog">יומן שינויים</string>
-   <string name="beta_version">גירסת בטא</string>
    <string name="archive">ארכיון</string>
    <string name="rate_pdf_reader1">אנא השאירו משוב על האפליקציה הזו ב-Google Play. זה חשוב לנו מאוד</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">האם ברצונך לשחזר את ערכי ברירת המחדל?</string>
    <string name="send_file_to">שלח קובץ</string>
    <string name="apply_a_new_screen_orientation_">החלת כיוון מסך חדש?</string>
-   <string name="send_mail">שלח מייל</string>
    <string name="do_you_want_to_clear_everything_">אתה רוצה לנקות הכל?</string>
    <string name="new_beta_version_available">גרסת ביתא חדשה זמינה</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">שם קובץ</string>
    <string name="by_size">גודל</string>
    <string name="by_date">תאריך</string>
-   <string name="by_sync_date">תאריך סנכרון</string>
    <string name="by_title">כותרת הספר</string>
    <string name="by_author">מחבר הספר</string>
    <string name="by_series">סִדרָה</string>
@@ -463,7 +456,6 @@
    <string name="link_color">צבע קישור</string>
    <string name="show_battery_percentage">הצג את אחוז הסוללה</string>
    <string name="show_current_time">הצג את השעה הנוכחית</string>
-   <string name="telegram_channel">ערוץ טלגרם</string>
    <string name="zoom_in_out_using_the_volume_keys">התקרב / הקטן באמצעות מקשי עוצמת הקול</string>
    <string name="tag">תג</string>
    <string name="no_tag">אין תג</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">חתוך גבולות באופן סימטרי</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">הצגת המחבר והכותרת של ספר ה- PDF מתוך המטא-תגים</string>
    <string name="meta_tags">מטא תגים</string>
-   <string name="librera_pro"><b>Librera PRO</b>: אפליקציה ללא פרסומות שמסירה את הפרסומות גם מהאפליקציה הזו</string>
    <string name="annotation">ביאור</string>
    <string name="book">ספר</string>
    <string name="information">מידע</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">למחוק את הקובץ הזה לצמיתות? לא ניתן לשחזר אותו.</string>
    <string name="logout">להתנתק</string>
    <string name="cloud_not_connected">ענן לא מחובר</string>
-   <string name="cloud_sync_folder">תיקיית סינכרון ענן</string>
    <string name="clouds">עננים</string>
    <string name="librera_cloud">ענן Librera</string>
    <string name="hide_search_bar">הסתר את סרגל החיפוש</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">הוסף פרופיל</string>
    <string name="main">ראשי</string>
    <string name="do_you_want_to_switch_profile_">לעבור לפרופיל אחר?</string>
-   <string name="sync_error">שגיאת סינכרון</string>
-   <string name="sign_in">היכנס</string>
-   <string name="sign_out">התנתק</string>
-   <string name="wifi_sync_only">סינכרון וואי-פיי בלבד - -</string>
-   <string name="sync_google_drive">סנכרון (דרייב גוגל)</string>
-   <string name="webdav_password_hint">Nextcloud: השאירו את הסיסמה ריקה כדי להתחבר דרך הדפדפן.</string>
    <string name="single_tap_to_select_text">הקש אחת כדי לבחור טקסט</string>
-   <string name="sync_book">לסנכרן ספר</string>
-   <string name="remove_from_cloud">הסר מהענן</string>
-   <string name="remove_from_cloud_confirm">הספר נשאר במכשיר זה. הוא יימחק מהענן ומהמכשירים המסונכרנים האחרים שלך.</string>
    <string name="sync">סינכרון</string>
    <string name="synchronized_folder">תיקייה מסונכרנת - -</string>
-   <string name="today">היום</string>
    <string name="downloads">הורדות</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">התיקיה אינה ריקה. למחוק בכל זאת?</string>
    <string name="synchronized_books">ספרים מסונכרנים</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">הצג אזורי ברז על המסך</string>
    <string name="show_the_last_page_with_the_red_line">סמן את העמוד האחרון בפסים</string>
    <string name="show_dividing_lines_on_pages_more_contrast">הצג שורות המפרידות על דפים יותר ניגודיות</string>
-   <string name="clear_log">יומן ברור</string>
    <string name="floating_bookmark">סימניה צף</string>
    <string name="animate_sync_progress">הצג אנימציית התקדמות סינכרון</string>
-   <string name="pull_to_start_sync">משוך כדי להתחיל לסנכרן</string>
    <string name="show_book_title">הצג כותרת ספר בשורת המצב</string>
    <string name="delete_reading_progress">מחק את התקדמות הקריאה</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">התעלם מתיקיות עם קבצי .Nomedia</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">נגישות</string>
    <string name="web_search_google">חיפוש באינטרנט (גוגל,...)</string>
    <string name="synced_books">ספרים מסונכרנים</string>
-   <string name="sync_status_synced">סונכרן</string>
-   <string name="sync_status_syncing">מסנכרן…</string>
-   <string name="sync_status_never">טרם סונכרן</string>
    <string name="user_styles">סגנונות משתמש</string>
    <string name="engine">מנוע</string>
    <string name="restart_manually">שינוי זה מחייב הפעלה מחדש ידנית של האפליקציה</string>

@@ -6,7 +6,6 @@ import com.foobnix.pdf.info.AppsConfig;
 import com.foobnix.ui2.fragment.BookmarksFragment2;
 import com.foobnix.ui2.fragment.BrowseFragment2;
 import com.foobnix.ui2.fragment.FavoritesFragment2;
-import com.foobnix.ui2.fragment.GoogleDriveFragment2;
 import com.foobnix.ui2.fragment.OpdsFragment2;
 import com.foobnix.ui2.fragment.PrefFragment2;
 import com.foobnix.ui2.fragment.RecentFragment2;
@@ -24,9 +23,8 @@ public enum UITab {
     StarsFragment(3, FavoritesFragment2.PAIR.first, FavoritesFragment2.PAIR.second, FavoritesFragment2.class, true), //
     BookmarksFragment(4, BookmarksFragment2.PAIR.first, BookmarksFragment2.PAIR.second, BookmarksFragment2.class, true), //
     OpdsFragment(5, OpdsFragment2.PAIR.first, OpdsFragment2.PAIR.second, OpdsFragment2.class, true), //
-    PrefFragment(6, PrefFragment2.PAIR.first, PrefFragment2.PAIR.second, PrefFragment2.class, true), //
+    PrefFragment(6, PrefFragment2.PAIR.first, PrefFragment2.PAIR.second, PrefFragment2.class, true); //
     //CloudsFragment(7, CloudsFragment2.PAIR.first, CloudsFragment2.PAIR.second, CloudsFragment2.class, true), //
-    GoogleDrive2Fragment(7, GoogleDriveFragment2.PAIR.first, GoogleDriveFragment2.PAIR.second, GoogleDriveFragment2.class, true); //
 
     public int index;
     private int name;
@@ -77,6 +75,9 @@ public enum UITab {
                 int id = Integer.valueOf(tab[0]);
                 boolean isVisible = tab[1].equals("1");
                 UITab byIndex = getByIndex(id);
+                if (byIndex.index != id) {
+                    continue; // a removed tab, e.g. the old Sync one
+                }
                 byIndex.setVisible(isVisible);
                 list.add(byIndex);
             }
@@ -117,41 +118,9 @@ public enum UITab {
         }
     }
 
-    /**
-     * The Sync tab turned on, once, for a signed-in user: at the sign-in, and at a start for an
-     * account signed in before this. Hidden again in the tab settings, it stays hidden until the
-     * next sign-in.
-     *
-     * @return <code>true</code> when the tab was hidden and is shown now: the tabs are to be built again
-     */
-    public static boolean showSyncTabOnce() {
-        if (AppState.get().isSyncTabShownForSignIn) {
-            return false;
-        }
-        AppState.get().isSyncTabShownForSignIn = true;
-        synchronized (AppState.get().tabsOrder9) {
-            final String order = AppState.get().tabsOrder9;
-            final String shown = ("," + order + ",").replace("," + GoogleDrive2Fragment.index + "#0,",
-                                                              "," + GoogleDrive2Fragment.index + "#1,");
-            final String result = shown.substring(1, shown.length() - 1);
-            if (result.equals(order)) {
-                return false;
-            }
-            AppState.get().tabsOrder9 = result;
-            return true;
-        }
-    }
 
-    public static boolean isShowCloudsPreferences() {
-        synchronized (AppState.get().tabsOrder9) {
-            return AppState.get().tabsOrder9.contains(UITab.GoogleDrive2Fragment.index + "#1");
-        }
-    }
 
     public boolean isVisible() {
-//        if (this == UITab.GoogleDrive2Fragment) {
-//            return false;
-//        }
 //        if (AppsConfig.IS_FDROID && (this == UITab.OpdsFragment)) {
 //            return false;
 //        }

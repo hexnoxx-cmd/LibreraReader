@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Automatisk export (backup) av programinställningar, framsteg i bokläsning och bokmärken.</string>
    <string name="product">Produkt</string>
    <string name="version">Version</string>
-   <string name="licence_gnu_gpl_v3_0">Licens: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Licenser för bibliotek</string>
-   <string name="autor_ivan_ivanenko">Författare: Ivan Ivanenko</string>
-   <string name="support">Stöd</string>
    <string name="web">Webb</string>
    <string name="changelog">Ändringslogg</string>
-   <string name="beta_version">Betaversion</string>
    <string name="archive">Arkiv</string>
    <string name="rate_pdf_reader1">Lämna gärna en recension av den här appen på Google Play. Det är mycket viktigt för oss</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Vill du återställa standardvärdena?</string>
    <string name="send_file_to">Skicka fil till</string>
    <string name="apply_a_new_screen_orientation_">Applicera en ny skärm läggning?</string>
-   <string name="send_mail">Skicka brev</string>
    <string name="do_you_want_to_clear_everything_">Vill du rensa allt?</string>
    <string name="new_beta_version_available">Ny betaversion tillgänglig</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Filnamn</string>
    <string name="by_size">Storlek</string>
    <string name="by_date">Datum</string>
-   <string name="by_sync_date">Synkroniseringsdatum</string>
    <string name="by_title">Boktitel</string>
    <string name="by_author">Bok författare</string>
    <string name="by_series">Serier</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Länkfärg</string>
    <string name="show_battery_percentage">Visa batteriprocent</string>
    <string name="show_current_time">Visa aktuell tid</string>
-   <string name="telegram_channel">Telegramkanal</string>
    <string name="zoom_in_out_using_the_volume_keys">Zooma in / ut med volymknapparna</string>
    <string name="tag">Märka</string>
    <string name="no_tag">Ingen tagg</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Beskär gränserna symmetriskt</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Visar författaren och titeln på PDF-boken från metataggarna</string>
    <string name="meta_tags">Metataggar</string>
-   <string name="librera_pro"><b>Librera PRO</b>: En reklamfri app som också tar bort annonserna i den här appen</string>
    <string name="annotation">Anteckning</string>
    <string name="book">Bok</string>
    <string name="information">Information</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Ta bort den här filen permanent? Den kan inte återställas.</string>
    <string name="logout">Logga ut</string>
    <string name="cloud_not_connected">Cloud inte anslutet</string>
-   <string name="cloud_sync_folder">Cloud synkroniseringsmapp</string>
    <string name="clouds">Moln</string>
    <string name="librera_cloud">Librera moln</string>
    <string name="hide_search_bar">Dölj sökfältet</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Lägg till profil</string>
    <string name="main">Huvud</string>
    <string name="do_you_want_to_switch_profile_">Byta till en annan profil?</string>
-   <string name="sync_error">Synkroniseringsfel</string>
-   <string name="sign_in">Logga in</string>
-   <string name="sign_out">Logga ut</string>
-   <string name="wifi_sync_only">Bara wifi-synkronisering</string>
-   <string name="sync_google_drive">Synkronisera (Google-enhet)</string>
-   <string name="webdav_password_hint">Nextcloud: lämna lösenordet tomt för att logga in i webbläsaren.</string>
    <string name="single_tap_to_select_text">Tryck en gång för att välja text</string>
-   <string name="sync_book">Synkronisera en bok</string>
-   <string name="remove_from_cloud">Ta bort från molnet</string>
-   <string name="remove_from_cloud_confirm">Boken finns kvar på den här enheten. Den raderas från molnet och från dina andra synkroniserade enheter.</string>
    <string name="sync">Synkronisera</string>
    <string name="synchronized_folder">Synkroniserad mapp</string>
-   <string name="today">I dag</string>
    <string name="downloads">Nedladdningarna</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Mappen är inte tom. radera ändå?</string>
    <string name="synchronized_books">Synkroniserade böcker</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Visa kretszoner på skärmen</string>
    <string name="show_the_last_page_with_the_red_line">Markera sista sidan med ränder</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Visa delningslinjer på sidor mer kontrast</string>
-   <string name="clear_log">Rensa logg</string>
    <string name="floating_bookmark">Flytande bokmärke</string>
    <string name="animate_sync_progress">Visa synkroniseringsprocessanimation</string>
-   <string name="pull_to_start_sync">Dra för att börja synkronisera</string>
    <string name="show_book_title">Visa boktitel i statusfältet</string>
    <string name="delete_reading_progress">Radera läsningen</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Ignorera mappar med .nomedia-filer</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Tillgänglighet</string>
    <string name="web_search_google">Webbsökning (Google, ...)</string>
    <string name="synced_books">Synkroniserade böcker</string>
-   <string name="sync_status_synced">Synkroniserad</string>
-   <string name="sync_status_syncing">Synkroniserar…</string>
-   <string name="sync_status_never">Inte synkroniserad än</string>
    <string name="user_styles">Användar stilar</string>
    <string name="engine">Motor</string>
    <string name="restart_manually">Denna ändring kräver en manuell omstart av programmet</string>

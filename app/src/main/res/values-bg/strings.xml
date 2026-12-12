@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Автоматично експортиране (архивиране) текущата сесия при изход</string>
    <string name="product">Продукт</string>
    <string name="version">Версия</string>
-   <string name="licence_gnu_gpl_v3_0">Лиценз: gnu gpl v3.0</string>
-   <string name="licenses_for_libraries">Лицензи на библиотеки</string>
-   <string name="autor_ivan_ivanenko">Разработчик: ivan ivanenko</string>
-   <string name="support">Поддържа</string>
    <string name="web">Начална страница</string>
    <string name="changelog">Списък с промени</string>
-   <string name="beta_version">Бета версия</string>
    <string name="archive">Архив</string>
    <string name="rate_pdf_reader1">Моля, оставете отзив за това приложение в Google Play. Това е много важно за нас</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Възстанови настройките по подразбиране?</string>
    <string name="send_file_to">Изпрати файл до</string>
    <string name="apply_a_new_screen_orientation_">Приложите нова ориентация на екрана?</string>
-   <string name="send_mail">Изпратете имейл</string>
    <string name="do_you_want_to_clear_everything_">Изчисти всичко?</string>
    <string name="new_beta_version_available">Налице е нова бета версия</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Име на файл</string>
    <string name="by_size">Размер на файла</string>
    <string name="by_date">Дата</string>
-   <string name="by_sync_date">Дата на синхронизиране</string>
    <string name="by_title">Заглавие</string>
    <string name="by_author">Автор</string>
    <string name="by_series">Серия</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Цвят на връзката</string>
    <string name="show_battery_percentage">Покажете процента на батерията</string>
    <string name="show_current_time">Покажете часовник</string>
-   <string name="telegram_channel">Телеграм канал</string>
    <string name="zoom_in_out_using_the_volume_keys">Увеличаване / намаляване с клавиши за сила на звука</string>
    <string name="tag">Свободен край</string>
    <string name="no_tag">Няма маркери</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Симетрично отрязване</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Извличане на имена на автори и заглавия на книги от метаданни (pdf)</string>
    <string name="meta_tags">Мета тагове</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Приложение без реклами, което премахва рекламите и в това приложение</string>
    <string name="annotation">Анотация</string>
    <string name="book">Книга</string>
    <string name="information">Информация за файла</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Да изтрия ли този файл за постоянно? Той не може да бъде възстановен.</string>
    <string name="logout">Излез от профила си</string>
    <string name="cloud_not_connected">Облакът не е свързан</string>
-   <string name="cloud_sync_folder">Облачна папка за синхронизиране</string>
    <string name="clouds">Облаци</string>
    <string name="librera_cloud">Облак либрера</string>
    <string name="hide_search_bar">Скрий лентата за търсене</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Добави профил</string>
    <string name="main">Основен</string>
    <string name="do_you_want_to_switch_profile_">Да преминете към този профил?</string>
-   <string name="sync_error">Грешка при синхронизиране</string>
-   <string name="sign_in">Впиши се</string>
-   <string name="sign_out">Отписване</string>
-   <string name="wifi_sync_only">Синхронизиране само през wifi</string>
-   <string name="sync_google_drive">Синхронизиране (Google drive)</string>
-   <string name="webdav_password_hint">Nextcloud: оставете паролата празна, за да влезете през браузъра.</string>
    <string name="single_tap_to_select_text">Избор с едно докосване</string>
-   <string name="sync_book">Синхронизация</string>
-   <string name="remove_from_cloud">Премахване от облака</string>
-   <string name="remove_from_cloud_confirm">Книгата остава на това устройство. Тя ще бъде изтрита от облака и от другите ви синхронизирани устройства.</string>
    <string name="sync">Синхронизация</string>
    <string name="synchronized_folder">Синхронизирана папка</string>
-   <string name="today">Днес</string>
    <string name="downloads">Изтегляния</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Папката не е празна. да се изтрие ли все пак?</string>
    <string name="synchronized_books">Синхронизирани книги</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Посочете зони за докосване (пунктирана линия)</string>
    <string name="show_the_last_page_with_the_red_line">Отбелязване на последната страница с ивици</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Подчертайте разделителите на страниците</string>
-   <string name="clear_log">Чист дневник</string>
    <string name="floating_bookmark">Плаващ</string>
    <string name="animate_sync_progress">Анимиране на напредъка при синхронизиране</string>
-   <string name="pull_to_start_sync">Ръчна синхронизация (à la pull-to refresh)</string>
    <string name="show_book_title">Винаги показвайте заглавието на книгата отгоре</string>
    <string name="delete_reading_progress">Нулиране на напредъка</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Игнорирайте папки с .nomedia файлове</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Достъпност</string>
    <string name="web_search_google">Търсене в мрежата (Google, ...)</string>
    <string name="synced_books">Синхронизирани книги</string>
-   <string name="sync_status_synced">Синхронизирано</string>
-   <string name="sync_status_syncing">Синхронизиране…</string>
-   <string name="sync_status_never">Още не е синхронизирано</string>
    <string name="user_styles">Дефинирани от потребителя</string>
    <string name="engine">Двигател</string>
    <string name="restart_manually">Тази промяна изисква ръчно рестартиране на приложението</string>

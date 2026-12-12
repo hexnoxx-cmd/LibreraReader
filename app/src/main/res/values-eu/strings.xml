@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Esportazio automatikoa (babeskopia)</string>
    <string name="product">Produktua</string>
    <string name="version">Bertsioa</string>
-   <string name="licence_gnu_gpl_v3_0">Lizentzia: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Biblioteketarako lizentziak</string>
-   <string name="autor_ivan_ivanenko">Autorea: Ivan Ivanenko</string>
-   <string name="support">Laguntza</string>
    <string name="web">Webgunea</string>
    <string name="changelog">Aldaketen erregistroa</string>
-   <string name="beta_version">Beta bertsioa</string>
    <string name="archive">Fitxategia</string>
    <string name="rate_pdf_reader1">Utzi aplikazio honi buruzko iritzia Google Play-n. Oso garrantzitsua da guretzat</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Nahi duzu balio lehenetsiak leheneratu?</string>
    <string name="send_file_to">Bidali fitxategia</string>
    <string name="apply_a_new_screen_orientation_">Aplikatu pantailaren orientazio berria?</string>
-   <string name="send_mail">Bidali posta</string>
    <string name="do_you_want_to_clear_everything_">Nahi duzu guztia ezabatu?</string>
    <string name="new_beta_version_available">Beta bertsio berria eskuragarri</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Fitxategiaren izena</string>
    <string name="by_size">Tamaina</string>
    <string name="by_date">Data</string>
-   <string name="by_sync_date">Sinkronizazio data</string>
    <string name="by_title">Izenburua</string>
    <string name="by_author">Egilea</string>
    <string name="by_series">Saila</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Estekaren kolorea</string>
    <string name="show_battery_percentage">Erakutsi bateria-ehunekoa</string>
    <string name="show_current_time">Erakutsi ordua</string>
-   <string name="telegram_channel">Telegram kanalea</string>
    <string name="zoom_in_out_using_the_volume_keys">Hurbildu/urrundu bolumen teklen bidez</string>
    <string name="tag">Etiketa</string>
    <string name="no_tag">Etiketarik gabe</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Moztu ertzak simetrikoki</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Erakutsi egilea eta liburuaren izenburua meta-etiketetatik</string>
    <string name="meta_tags">Metaetiketak</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Iragarkirik gabeko aplikazio bat, aplikazio honetako iragarkiak ere kentzen dituena</string>
    <string name="annotation">Oharra</string>
    <string name="book">Liburua</string>
    <string name="information">Informazioa</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Fitxategi hau betiko ezabatu? Ezin da berreskuratu.</string>
    <string name="logout">Itxi saioa</string>
    <string name="cloud_not_connected">Hodeia ez dago konektatuta</string>
-   <string name="cloud_sync_folder">Hodeia sinkronizatzeko karpeta</string>
    <string name="clouds">Hodeiak</string>
    <string name="librera_cloud">Libreraren hodeia</string>
    <string name="hide_search_bar">Ezkutatu bilaketa barra</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Gehitu profila</string>
    <string name="main">Nagusia</string>
    <string name="do_you_want_to_switch_profile_">Beste profil batera aldatu?</string>
-   <string name="sync_error">Sinkronizazio akatsa</string>
-   <string name="sign_in">Hasi saioa</string>
-   <string name="sign_out">Itxi saioa</string>
-   <string name="wifi_sync_only">Sinkronizatu bakarrik Wifirekin</string>
-   <string name="sync_google_drive">Sinkronizatu (Google Drive)</string>
-   <string name="webdav_password_hint">Nextcloud: utzi pasahitza hutsik nabigatzailean saioa hasteko.</string>
    <string name="single_tap_to_select_text">Ukitu bat testua hautatzeko</string>
-   <string name="sync_book">Sinkronizatu liburu bat</string>
-   <string name="remove_from_cloud">Kendu hodeitik</string>
-   <string name="remove_from_cloud_confirm">Liburua gailu honetan geratzen da. Hodeitik eta sinkronizatutako beste gailuetatik ezabatuko da.</string>
    <string name="sync">Sinkronizatu</string>
    <string name="synchronized_folder">Karpeta sinkronizatu da</string>
-   <string name="today">Gaur</string>
    <string name="downloads">Deskargak</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Karpeta ez dago hutsik. Hala ere ezabatu?</string>
    <string name="synchronized_books">Liburu sinkronizatuak</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Erakutsi ukipen-zonak pantailan</string>
    <string name="show_the_last_page_with_the_red_line">Markatu azken orria marrekin</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Nabarmendu lerro zatitzaileak.</string>
-   <string name="clear_log">Ezabatu erregistroa</string>
    <string name="floating_bookmark">Laster-marka flotatzailea</string>
    <string name="animate_sync_progress">Animatu sinkronizazioaren aurrerapena</string>
-   <string name="pull_to_start_sync">Eskuzko sinkronizazioa (PTR)</string>
    <string name="show_book_title">Erakutsi liburuaren izenburua egoera-barran</string>
    <string name="delete_reading_progress">Berrabiarazi aurrerapena</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Ez ikusi .nomedia duten karpetak</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Irisgarritasuna</string>
    <string name="web_search_google">Web-bilaketa (Google, ...)</string>
    <string name="synced_books">Sinkronizatutako liburuak</string>
-   <string name="sync_status_synced">Sinkronizatuta</string>
-   <string name="sync_status_syncing">Sinkronizatzen…</string>
-   <string name="sync_status_never">Oraindik ez da sinkronizatu</string>
    <string name="user_styles">Erabiltzaile-estiloak</string>
    <string name="engine">Motorea</string>
    <string name="restart_manually">Aldaketa honek aplikazioa eskuz berrabiaraztea eskatzen du</string>

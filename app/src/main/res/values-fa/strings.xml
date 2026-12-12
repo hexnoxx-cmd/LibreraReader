@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">صادرات خودکار (تهیه پشتیبان) از تنظیمات برنامه، پیشرفت خواندن کتابها و نشانکها.</string>
    <string name="product">تولید - محصول</string>
    <string name="version">نسخه</string>
-   <string name="licence_gnu_gpl_v3_0">مجوز: GNU GPL V3.0</string>
-   <string name="licenses_for_libraries">مجوز برای کتابخانه ها</string>
-   <string name="autor_ivan_ivanenko">نویسنده: ایوان Ivanenko</string>
-   <string name="support">حمایت کردن</string>
    <string name="web">وب</string>
    <string name="changelog">فهرست تغییرات</string>
-   <string name="beta_version">نسخه بتا</string>
    <string name="archive">بایگانی</string>
    <string name="rate_pdf_reader1">لطفاً نظر خود را درباره این برنامه در Google Play بنویسید. این برای ما بسیار مهم است</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">میخواهید مقادیر پیشفرض را بازگردانید؟</string>
    <string name="send_file_to">ارسال فایل به</string>
    <string name="apply_a_new_screen_orientation_">درخواست یک جهت گیری روی صفحه نمایش جدید؟</string>
-   <string name="send_mail">ارسال ایمیل</string>
    <string name="do_you_want_to_clear_everything_">آیا می خواهید همه چیز را پاک کنید؟</string>
    <string name="new_beta_version_available">نسخه بتا جدید موجود است</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">نام فایل</string>
    <string name="by_size">اندازه</string>
    <string name="by_date">تاریخ</string>
-   <string name="by_sync_date">تاریخ همگام‌سازی</string>
    <string name="by_title">عنوان کتاب</string>
    <string name="by_author">نویسنده کتاب</string>
    <string name="by_series">سلسله</string>
@@ -463,7 +456,6 @@
    <string name="link_color">رنگ لینک</string>
    <string name="show_battery_percentage">نمایش درصد باتری</string>
    <string name="show_current_time">نمایش زمان فعلی</string>
-   <string name="telegram_channel">کانال Telegram</string>
    <string name="zoom_in_out_using_the_volume_keys">با استفاده از کلیدهای حجمی، زوم / خارج کنید</string>
    <string name="tag">برچسب</string>
    <string name="no_tag">بدون برچسب</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">میانه های محصول به طور متقارن</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">نمایش نویسنده و عنوان کتاب PDF از برچسب های متا</string>
    <string name="meta_tags">برچسب های متا</string>
-   <string name="librera_pro"><b>Librera PRO</b>: برنامه‌ای بدون تبلیغات که تبلیغات این برنامه را هم حذف می‌کند</string>
    <string name="annotation">حاشیه نویسی</string>
    <string name="book">کتاب</string>
    <string name="information">اطلاعات</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">این فایل را برای همیشه حذف کنم؟ قابل بازیابی نیست.</string>
    <string name="logout">خروج</string>
    <string name="cloud_not_connected">ابر متصل نیست</string>
-   <string name="cloud_sync_folder">پوشه همگام سازی ابر</string>
    <string name="clouds">ابرها</string>
    <string name="librera_cloud">ابری Librera</string>
    <string name="hide_search_bar">پنهان کردن نوار جستجو</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">افزودن نمایه</string>
    <string name="main">اصلی</string>
    <string name="do_you_want_to_switch_profile_">تغییر به نمایه دیگری</string>
-   <string name="sync_error">خطای همگام سازی</string>
-   <string name="sign_in">ورود</string>
-   <string name="sign_out">خروج</string>
-   <string name="wifi_sync_only">فقط همگام سازی فای</string>
-   <string name="sync_google_drive">همگام سازی (درایو گوگل)</string>
-   <string name="webdav_password_hint">Nextcloud: برای ورود از طریق مرورگر، گذرواژه را خالی بگذارید.</string>
    <string name="single_tap_to_select_text">تک متن را انتخاب کنید تا متن انتخاب شود</string>
-   <string name="sync_book">همگام سازی یک کتاب</string>
-   <string name="remove_from_cloud">حذف از فضای ابری</string>
-   <string name="remove_from_cloud_confirm">کتاب روی این دستگاه می‌ماند. از فضای ابری و از دیگر دستگاه‌های همگام‌شده‌ی شما حذف می‌شود.</string>
    <string name="sync">همگام سازی</string>
    <string name="synchronized_folder">پوشه همگام سازی شده</string>
-   <string name="today">امروز</string>
    <string name="downloads">دانلود ها</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">پوشه خالی نیست به هر حال حذف شود</string>
    <string name="synchronized_books">کتاب هماهنگ شده</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">مناطق شیری روی صفحه نمایش نشان می دهد</string>
    <string name="show_the_last_page_with_the_red_line">علامت‌گذاری صفحه آخر با نوار</string>
    <string name="show_dividing_lines_on_pages_more_contrast">نشان می دهد خطوط تقسیم در صفحات بیشتر کنتراست</string>
-   <string name="clear_log">روشن ورود</string>
    <string name="floating_bookmark">نشانه شناور</string>
    <string name="animate_sync_progress">نمایش انیمیشن پیشرفت همگام سازی</string>
-   <string name="pull_to_start_sync">برای شروع همگام سازی ، بکشید</string>
    <string name="show_book_title">عنوان کتاب را در نوار وضعیت نشان دهید</string>
    <string name="delete_reading_progress">پیشرفت خواندن را حذف کنید</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">پوشه ها را با پرونده های .nomedia نادیده بگیرید</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">دسترسی</string>
    <string name="web_search_google">جستجوی وب (گوگل، ...)</string>
    <string name="synced_books">کتاب های همگام شده</string>
-   <string name="sync_status_synced">همگام‌سازی شد</string>
-   <string name="sync_status_syncing">در حال همگام‌سازی…</string>
-   <string name="sync_status_never">هنوز همگام‌سازی نشده</string>
    <string name="user_styles">سبک های کاربر</string>
    <string name="engine">موتور</string>
    <string name="restart_manually">این تغییر نیاز به راه اندازی مجدد دستی برنامه دارد</string>

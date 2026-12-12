@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">Automatický exportovať (zálohovať) aktuálnu reláciu</string>
    <string name="product">Produkt</string>
    <string name="version">Verzia</string>
-   <string name="licence_gnu_gpl_v3_0">Licencia: GNU GPL v3.0</string>
-   <string name="licenses_for_libraries">Licencie knižníc</string>
-   <string name="autor_ivan_ivanenko">Autor: Ivan Ivanenko</string>
-   <string name="support">Podpora</string>
    <string name="web">Domovská stránka</string>
    <string name="changelog">Zoznam zmien</string>
-   <string name="beta_version">Beta verzie</string>
    <string name="archive">Archív</string>
    <string name="rate_pdf_reader1">Zanechajte prosím recenziu tejto aplikácie na Google Play. Je to pre nás veľmi dôležité</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">Obnoviť predvolené hodnoty?</string>
    <string name="send_file_to">Odoslať súbor</string>
    <string name="apply_a_new_screen_orientation_">Použiť novú orientáciu obrazovky?</string>
-   <string name="send_mail">Odoslať e-mail</string>
    <string name="do_you_want_to_clear_everything_">Vyčistiť všetko?</string>
    <string name="new_beta_version_available">Nová beta verzia je k dispozícii</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">Názov súboru</string>
    <string name="by_size">Veľkosť súboru</string>
    <string name="by_date">Dátum</string>
-   <string name="by_sync_date">Dátum synchronizácie</string>
    <string name="by_title">Názov</string>
    <string name="by_author">Autor</string>
    <string name="by_series">Séria</string>
@@ -463,7 +456,6 @@
    <string name="link_color">Farba odkazu</string>
    <string name="show_battery_percentage">Zobraziť stav batérie v %</string>
    <string name="show_current_time">Zobraziť hodiny</string>
-   <string name="telegram_channel">Telegramový kanál</string>
    <string name="zoom_in_out_using_the_volume_keys">Priblížiť/oddialiť pomocou tlačidiel na ovládanie hlasitosti</string>
    <string name="tag">Značka</string>
    <string name="no_tag">Žiadne značky</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">Zrkadlové orezanie</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">Získať mená autorov a názvy kníh z metaúdajov PDF</string>
    <string name="meta_tags">Metaznačky</string>
-   <string name="librera_pro"><b>Librera PRO</b>: Aplikácia bez reklám, ktorá odstráni reklamy aj z tejto aplikácie</string>
    <string name="annotation">Anotácia</string>
    <string name="book">Kniha</string>
    <string name="information">Informácie o súbore</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">Natrvalo odstrániť tento súbor? Nedá sa obnoviť.</string>
    <string name="logout">Odhlásiť sa</string>
    <string name="cloud_not_connected">Cloud nie je pripojený</string>
-   <string name="cloud_sync_folder">Priečinok na synchronizáciu s cloudom</string>
    <string name="clouds">Cloudy</string>
    <string name="librera_cloud">Librera Cloud</string>
    <string name="hide_search_bar">Skryť panel vyhľadávania</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">Pridať profil</string>
    <string name="main">Hlavné</string>
    <string name="do_you_want_to_switch_profile_">Prepnúť na tento profil?</string>
-   <string name="sync_error">Chyba synchronizácie</string>
-   <string name="sign_in">Prihlásiť sa</string>
-   <string name="sign_out">Odhlásiť sa</string>
-   <string name="wifi_sync_only">Synchronizovať iba cez Wi-Fi</string>
-   <string name="sync_google_drive">Synchronizácia (Disk Google)</string>
-   <string name="webdav_password_hint">Nextcloud: nechajte heslo prázdne a prihláste sa v prehliadači.</string>
    <string name="single_tap_to_select_text">Výber jedným klepnutím</string>
-   <string name="sync_book">Synchronizovať</string>
-   <string name="remove_from_cloud">Odstrániť z cloudu</string>
-   <string name="remove_from_cloud_confirm">Kniha zostane v tomto zariadení. Bude odstránená z cloudu a z vašich ďalších synchronizovaných zariadení.</string>
    <string name="sync">Synchronizovať</string>
    <string name="synchronized_folder">Synchronizovaný priečinok</string>
-   <string name="today">Dnes</string>
    <string name="downloads">Stiahnuté</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">Priečinok nie je prázdny. Odstrániť napriek tomu?</string>
    <string name="synchronized_books">Synchronizované knihy</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">Zobrazovať zóny klepnutia (bodkovaná čiara)</string>
    <string name="show_the_last_page_with_the_red_line">Označiť poslednú stranu pruhmi</string>
    <string name="show_dividing_lines_on_pages_more_contrast">Zobraziť oddeľovače strán</string>
-   <string name="clear_log">Vymazať log</string>
    <string name="floating_bookmark">Plávajúca</string>
    <string name="animate_sync_progress">Animovať priebeh synchronizácie</string>
-   <string name="pull_to_start_sync">Manuálna synchronizácia (potiahnutím obnoviť)</string>
    <string name="show_book_title">Názov knihy zobraziť vždy navrchu</string>
    <string name="delete_reading_progress">Resetovať priebeh čítania</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">Ignorovať priečinky so súbormi .nomedia</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">Prístupnosť</string>
    <string name="web_search_google">Vyhľadávanie na webe (Google, …)</string>
    <string name="synced_books">Synchronizované knihy</string>
-   <string name="sync_status_synced">Synchronizované</string>
-   <string name="sync_status_syncing">Synchronizácia…</string>
-   <string name="sync_status_never">Zatiaľ nesynchronizované</string>
    <string name="user_styles">Používateľské štýly</string>
    <string name="engine">Prekladač</string>
    <string name="restart_manually">Táto zmena si vyžaduje manuálny reštart aplikácie</string>

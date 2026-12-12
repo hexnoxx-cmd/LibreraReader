@@ -38,7 +38,6 @@ import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.GridLayoutManager.SpanSizeLookup;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
-import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
 
 import com.bumptech.glide.Glide;
 import com.foobnix.LibreraApp;
@@ -95,7 +94,6 @@ public abstract class UIFragment<T> extends Fragment {
     private final List<View> floatingNotices = new ArrayList<View>();
     Handler handler;
     View adFrame;
-    SwipeRefreshLayout swipeRefreshLayout;
     int listHash = 0;
     BroadcastReceiver broadcastReceiver = new BroadcastReceiver() {
 
@@ -138,26 +136,17 @@ public abstract class UIFragment<T> extends Fragment {
         floatChromeOverPage(view);
 
         if (recyclerView instanceof FastScrollRecyclerView) {
-            swipeRefreshLayout = getActivity().findViewById(R.id.swipeRefreshLayout);
 
             ((FastScrollRecyclerView) recyclerView).setFastScrollStateChangeListener(new FastScrollStateChangeListener() {
 
                 @Override
                 public void onFastScrollStop() {
                     IMG.resumeRequests(getContext());
-                    if (MainTabs2.isPullToRefreshEnable(getActivity(), swipeRefreshLayout)) {
-                        if (swipeRefreshLayout != null) {
-                            swipeRefreshLayout.setEnabled(true);
-                        }
-                    }
                 }
 
                 @Override
                 public void onFastScrollStart() {
                     IMG.pauseRequests(getContext());
-                    if (swipeRefreshLayout != null) {
-                        swipeRefreshLayout.setEnabled(false);
-                    }
 
                 }
             });

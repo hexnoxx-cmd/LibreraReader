@@ -55,13 +55,8 @@
    <string name="automatic_export_backup">تصدير تلقائي (النسخ الاحتياطي) من إعدادات التطبيق، وتقدم الكتب القراءة والإشارات.</string>
    <string name="product">البرنامج</string>
    <string name="version">الإصدار</string>
-   <string name="licence_gnu_gpl_v3_0">GNU GPL vالرخصة: 3.0</string>
-   <string name="licenses_for_libraries">تراخيص للمكتبات</string>
-   <string name="autor_ivan_ivanenko">Ivan Ivanenko :المؤلف</string>
-   <string name="support">الدعم</string>
    <string name="web">شبكة</string>
    <string name="changelog">سجل التغييرات</string>
-   <string name="beta_version">النسخة التجريبية</string>
    <string name="archive">أرشيف</string>
    <string name="rate_pdf_reader1">يرجى ترك تعليق عن هذا التطبيق على Google Play. هذا مهم جدًا لنا</string>
    <string name="___PREFERENCES___SECTION___"></string>
@@ -233,7 +228,6 @@
    <string name="restore_defaults_full">هل تريد استعادة القيم الافتراضية؟</string>
    <string name="send_file_to">إرسال الملف الى</string>
    <string name="apply_a_new_screen_orientation_">تطبيق اتجاه الشاشة الجديد؟</string>
-   <string name="send_mail">إرسال البريد</string>
    <string name="do_you_want_to_clear_everything_">هل تريد مسح كل شيء؟</string>
    <string name="new_beta_version_available">النسخة التجريبية الجديدة المتاحة</string>
    <string name="___NOTIFICATION___SECTION___"></string>
@@ -287,7 +281,6 @@
    <string name="by_file_name">اسم الملف</string>
    <string name="by_size">بحجم</string>
    <string name="by_date">تاريخ</string>
-   <string name="by_sync_date">تاريخ المزامنة</string>
    <string name="by_title">عنوان كتاب</string>
    <string name="by_author">مؤلف كتاب</string>
    <string name="by_series">سلسلة</string>
@@ -463,7 +456,6 @@
    <string name="link_color">لون الرابط</string>
    <string name="show_battery_percentage">عرض نسبة البطارية</string>
    <string name="show_current_time">إظهار الوقت الحالي</string>
-   <string name="telegram_channel">قناة برقية</string>
    <string name="zoom_in_out_using_the_volume_keys">التكبير / التصغير باستخدام مفاتيح الصوت</string>
    <string name="tag">بطاقة</string>
    <string name="no_tag">لا علامه</string>
@@ -489,7 +481,6 @@
    <string name="crop_borders_symmetrically">حدود المحاصيل متناظرة</string>
    <string name="displaying_the_author_and_title_of_the_pdf_book_from_the_meta_tags">عرض المؤلف وعنوان كتاب PDF من العلامات الوصفية</string>
    <string name="meta_tags">العلامات الفوقية</string>
-   <string name="librera_pro"><b>Librera PRO</b>: تطبيق بدون إعلانات يزيل أيضًا الإعلانات من هذا التطبيق</string>
    <string name="annotation">حاشية</string>
    <string name="book">كتاب</string>
    <string name="information">معلومات</string>
@@ -500,7 +491,6 @@
    <string name="do_you_want_to_delete_this_file_1">هل تريد حذف هذا الملف نهائياً؟ لا يمكن استعادته.</string>
    <string name="logout">الخروج</string>
    <string name="cloud_not_connected">السحابة غير متصلة</string>
-   <string name="cloud_sync_folder">مجلد مزامنة السحابة</string>
    <string name="clouds">سحاب</string>
    <string name="librera_cloud">Librera سحابة</string>
    <string name="hide_search_bar">إخفاء شريط البحث</string>
@@ -578,19 +568,9 @@
    <string name="add_profile">إضافة ملف شخصي</string>
    <string name="main">الأساسية</string>
    <string name="do_you_want_to_switch_profile_">التبديل إلى ملف تعريف آخر؟</string>
-   <string name="sync_error">خطأ في المزامنة</string>
-   <string name="sign_in">تسجيل الدخول</string>
-   <string name="sign_out">خروج</string>
-   <string name="wifi_sync_only">Wifi مزامنة فقط</string>
-   <string name="sync_google_drive">مزامنة (محرك جوجل)</string>
-   <string name="webdav_password_hint">Nextcloud: اترك كلمة المرور فارغة لتسجيل الدخول عبر المتصفح.</string>
    <string name="single_tap_to_select_text">بنقرة واحدة لتحديد النص</string>
-   <string name="sync_book">مزامنة كتاب</string>
-   <string name="remove_from_cloud">إزالة من السحابة</string>
-   <string name="remove_from_cloud_confirm">يبقى الكتاب على هذا الجهاز. سيُحذف من السحابة ومن أجهزتك الأخرى المتزامنة.</string>
    <string name="sync">مزامنة</string>
    <string name="synchronized_folder">مجلد متزامن</string>
-   <string name="today">اليوم</string>
    <string name="downloads">التنزيلات</string>
    <string name="delete_the_directory_all_the_files_in_the_directory_">المجلد ليس فارغا. حذف على أي حال؟</string>
    <string name="synchronized_books">الكتب المتزامنة</string>
@@ -616,10 +596,8 @@
    <string name="show_tap_zones_on_screen">عرض مناطق النقر على الشاشة</string>
    <string name="show_the_last_page_with_the_red_line">تمييز الصفحة الأخيرة بخطوط</string>
    <string name="show_dividing_lines_on_pages_more_contrast">عرض خطوط تقسيم على الصفحات أكثر تباينًا</string>
-   <string name="clear_log">سجل نظيف</string>
    <string name="floating_bookmark">المرجعية العائمة</string>
    <string name="animate_sync_progress">تظهر الرسوم المتحركة التقدم المزامنة</string>
-   <string name="pull_to_start_sync">سحب لبدء المزامنة</string>
    <string name="show_book_title">إظهار عنوان الكتاب في شريط الحالة</string>
    <string name="delete_reading_progress">حذف تقدم القراءة</string>
    <string name="ignore_folder_scan_if_nomedia_file_exists">تجاهل المجلدات مع ملفات .nomedia</string>
@@ -701,9 +679,6 @@
    <string name="accessibility">إمكانية الوصول</string>
    <string name="web_search_google">بحث الويب (Google ، ...)</string>
    <string name="synced_books">الكتب المتزامنة</string>
-   <string name="sync_status_synced">تمت المزامنة</string>
-   <string name="sync_status_syncing">جارٍ المزامنة…</string>
-   <string name="sync_status_never">لم تتم المزامنة بعد</string>
    <string name="user_styles">أساليب العضو</string>
    <string name="engine">محرك</string>
    <string name="restart_manually">يتطلب هذا التغيير إعادة التشغيل اليدوي للتطبيق</string>

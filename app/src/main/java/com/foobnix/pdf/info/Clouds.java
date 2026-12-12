@@ -10,7 +10,6 @@ import android.widget.Toast;
 import com.cloudrail.si.CloudRail;
 import com.cloudrail.si.interfaces.CloudStorage;
 import com.cloudrail.si.services.Dropbox;
-import com.cloudrail.si.services.GoogleDrive;
 import com.cloudrail.si.services.OneDrive;
 import com.cloudrail.si.types.CloudMetaData;
 import com.cloudrail.si.types.SpaceAllocation;
@@ -44,7 +43,6 @@ public class Clouds {
     public static final String LIBRERA_SYNC_ONLINE_FOLDER = "/Librera.Cloud";
     public static final String PREFIX_CLOUD = "cloud-";
     public static final String PREFIX_CLOUD_DROPBOX = PREFIX_CLOUD + "dropbox:";
-    public static final String PREFIX_CLOUD_GDRIVE = PREFIX_CLOUD + "gdrive:";
     public static final String PREFIX_CLOUD_ONEDRIVE = PREFIX_CLOUD + "onedrive:";
 
     private static final Clouds instance = new Clouds();
@@ -52,19 +50,15 @@ public class Clouds {
     transient SharedPreferences sp;
 
     transient volatile public CloudStorage dropbox;
-    transient volatile public CloudStorage googleDrive;
     transient volatile public CloudStorage oneDrive;
 
     public volatile String dropboxToken;
-    public volatile String googleDriveToken;
     public volatile String oneDriveToken;
 
     public volatile String dropboxInfo;
-    public volatile String googleDriveInfo;
     public volatile String oneDriveInfo;
 
     public volatile String dropboxSpace;
-    public volatile String googleSpace;
     public volatile String oneDriveSpace;
     private Context context;
 
@@ -130,8 +124,6 @@ public class Clouds {
         File cacheFile2 = null;
         if (path.startsWith(PREFIX_CLOUD_DROPBOX)) {
             cacheFile2 = new File(BookCSS.get().syncDropboxPath, displayName);
-        } else if (path.startsWith(PREFIX_CLOUD_GDRIVE)) {
-            cacheFile2 = new File(BookCSS.get().syncGdrivePath, displayName);
         } else if (path.startsWith(PREFIX_CLOUD_ONEDRIVE)) {
             cacheFile2 = new File(BookCSS.get().syncOneDrivePath, displayName);
         } else {
@@ -150,7 +142,7 @@ public class Clouds {
     }
 
     public static String getPath(String pathWithPrefix) {
-        return pathWithPrefix.replace(PREFIX_CLOUD_DROPBOX, "").replace(PREFIX_CLOUD_GDRIVE, "").replace(PREFIX_CLOUD_ONEDRIVE, "");
+        return pathWithPrefix.replace(PREFIX_CLOUD_DROPBOX, "").replace(PREFIX_CLOUD_ONEDRIVE, "");
     }
 
     public void logout(String path) {
@@ -167,11 +159,6 @@ public class Clouds {
             dropboxInfo = null;
             dropboxToken = null;
         }
-        if (path.startsWith(PREFIX_CLOUD_GDRIVE)) {
-            googleDriveInfo = null;
-            googleDriveToken = null;
-        }
-
         if (path.startsWith(PREFIX_CLOUD_ONEDRIVE)) {
             oneDriveInfo = null;
             oneDriveToken = null;
@@ -184,10 +171,6 @@ public class Clouds {
         if (path.startsWith(PREFIX_CLOUD_DROPBOX)) {
             return dropbox;
         }
-        if (path.startsWith(PREFIX_CLOUD_GDRIVE)) {
-            return googleDrive;
-        }
-
         if (path.startsWith(PREFIX_CLOUD_ONEDRIVE)) {
             return oneDrive;
         }
@@ -197,9 +180,6 @@ public class Clouds {
     public String getUserLogin(String path) {
         if (path.startsWith(PREFIX_CLOUD_DROPBOX)) {
             return dropboxInfo;
-        }
-        if (path.startsWith(PREFIX_CLOUD_GDRIVE)) {
-            return googleDriveInfo;
         }
         if (path.startsWith(PREFIX_CLOUD_ONEDRIVE)) {
             return oneDriveInfo;
@@ -211,9 +191,6 @@ public class Clouds {
         if (path.startsWith(PREFIX_CLOUD_DROPBOX)) {
             return PREFIX_CLOUD_DROPBOX;
         }
-        if (path.startsWith(PREFIX_CLOUD_GDRIVE)) {
-            return PREFIX_CLOUD_GDRIVE;
-        }
         if (path.startsWith(PREFIX_CLOUD_ONEDRIVE)) {
             return PREFIX_CLOUD_ONEDRIVE;
         }
@@ -223,9 +200,6 @@ public class Clouds {
     public static String getPrefixName(String path) {
         if (path.startsWith(PREFIX_CLOUD_DROPBOX)) {
             return "Dropbox";
-        }
-        if (path.startsWith(PREFIX_CLOUD_GDRIVE)) {
-            return "GDrive";
         }
         if (path.startsWith(PREFIX_CLOUD_ONEDRIVE)) {
             return "OneDrive";
@@ -240,10 +214,6 @@ public class Clouds {
                 return;
             }
 
-            if (!UITab.isShowCloudsPreferences()) {
-                LOG.d("Clouds-is not active");
-                return;
-            }
 
             LOG.d("Clouds-is active");
 
@@ -256,8 +226,6 @@ public class Clouds {
             dropbox = new Dropbox(c, "wp5uvfelqbdnwkg", "e7hfer9dh5r18tz", "https://auth.cloudrail.com/Librera", "");
             ((Dropbox) dropbox).useAdvancedAuthentication();
 
-            googleDrive = new GoogleDrive(c, Apps.getMetaData(c, "librera.GOOGLE_DRIVE_KEY"), "", Apps.getPackageName(c) + ":/auth", "");
-            ((GoogleDrive) googleDrive).useAdvancedAuthentication();
 
             // https://apps.dev.microsoft.com/#/application
             oneDrive = new OneDrive(c, "e5017cc6-0a84-4007-92ae-cfb9509d40db", "imhVPQO635[{xqdrPUN26[%", "https://auth.cloudrail.com/Librera", "");
@@ -271,12 +239,6 @@ public class Clouds {
                 LOG.e(e);
             }
 
-            try {
-                if (googleDriveToken != null)
-                    googleDrive.loadAsString(googleDriveToken);
-            } catch (Exception e) {
-                LOG.e(e);
-            }
 
             try {
                 if (oneDriveToken != null)
@@ -299,7 +261,6 @@ public class Clouds {
 
         syncronizeGet(dropbox, BookCSS.get().syncDropboxPath);
 
-        syncronizeGet(googleDrive, BookCSS.get().syncGdrivePath);
         syncronizeGet(oneDrive, BookCSS.get().syncOneDrivePath);
 
     }
@@ -318,10 +279,6 @@ public class Clouds {
             return;
         }
 
-        if (storage instanceof GoogleDrive && !isGoogleDrive()) {
-            LOG.d("GoogleDrive is not connected");
-            return;
-        }
 
         if (storage instanceof OneDrive && !isOneDrive()) {
             LOG.d("OneDrive is not connected");
@@ -422,8 +379,6 @@ public class Clouds {
                     String syncPath = "";
                     if (cloud instanceof Dropbox) {
                         syncPath = BookCSS.get().syncDropboxPath;
-                    } else if (cloud instanceof GoogleDrive) {
-                        syncPath = BookCSS.get().syncGdrivePath;
                     } else if (cloud instanceof OneDrive) {
                         syncPath = BookCSS.get().syncOneDrivePath;
                     } else {
@@ -492,10 +447,6 @@ public class Clouds {
             if (Clouds.get().isDropbox()) {
                 SpaceAllocation allocation = Clouds.get().dropbox.getAllocation();
                 Clouds.get().dropboxSpace = ExtUtils.readableFileSize(allocation.getUsed()) + "/" + ExtUtils.readableFileSize(allocation.getTotal());
-            }
-            if (Clouds.get().isGoogleDrive()) {
-                SpaceAllocation allocation = Clouds.get().googleDrive.getAllocation();
-                Clouds.get().googleSpace = ExtUtils.readableFileSize(allocation.getUsed()) + "/" + ExtUtils.readableFileSize(allocation.getTotal());
             }
             if (Clouds.get().isOneDrive()) {
                 SpaceAllocation allocation = Clouds.get().oneDrive.getAllocation();
@@ -594,46 +545,6 @@ public class Clouds {
         }.start();
     }
 
-    public void loginToGoogleDrive(final Activity a, final Runnable success) {
-        new Thread("@T loginToGoogleDrive") {
-            @Override
-            public void run() {
-                try {
-                    if (!Clouds.get().isGoogleDrive()) {
-                        Clouds.get().googleDrive.loadAsString(TOKEN_EMPTY);
-                        Clouds.get().googleDrive.login();
-
-                        Clouds.get().googleDriveToken = Clouds.get().googleDrive.saveAsString();
-                        Clouds.get().googleDriveInfo = Clouds.get().googleDrive.getUserLogin();
-                        Clouds.get().save();
-                        createLibreraCloudFolder(Clouds.get().googleDrive);
-                        Clouds.runSync(a);
-                    }
-
-                    a.runOnUiThread(new Runnable() {
-
-                        @Override
-                        public void run() {
-                            if (success != null) {
-                                success.run();
-                            }
-                        }
-                    });
-                } catch (Exception e) {
-                    LOG.d(e);
-                    a.runOnUiThread(new Runnable() {
-
-                        @Override
-                        public void run() {
-                            Toast.makeText(a, R.string.msg_unexpected_error, Toast.LENGTH_SHORT).show();
-                        }
-                    });
-                }
-            }
-
-            ;
-        }.start();
-    }
 
     public static boolean isLibreraSyncFile(File path) {
         return isLibreraSyncFile(path.getPath());
@@ -680,8 +591,6 @@ public class Clouds {
             img.setVisibility(View.VISIBLE);
             if (path.contains(BookCSS.LIBRERA_CLOUD_DROPBOX) || path.startsWith(Clouds.PREFIX_CLOUD_DROPBOX)) {
                 img.setImageResource(R.drawable.dropbox);
-            } else if (path.contains(BookCSS.LIBRERA_CLOUD_GOOGLEDRIVE) || path.startsWith(Clouds.PREFIX_CLOUD_GDRIVE)) {
-                img.setImageResource(R.drawable.gdrive);
             } else if (path.contains(BookCSS.LIBRERA_CLOUD_ONEDRIVE) || path.startsWith(Clouds.PREFIX_CLOUD_ONEDRIVE)) {
                 img.setImageResource(R.drawable.onedrive);
             } else {
@@ -699,9 +608,6 @@ public class Clouds {
         return dropbox != null && dropboxToken != null;
     }
 
-    public boolean isGoogleDrive() {
-        return googleDrive != null && googleDriveToken != null;
-    }
 
     public boolean isOneDrive() {
         return oneDrive != null && oneDriveToken != null;
