@@ -1,0 +1,64 @@
+name: Build APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Accept Android SDK licenses
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+
+      - name: Install build tools
+        run: sudo apt-get update && sudo apt-get install -y build-essential pkg-config git
+
+      - name: Create Gradle properties (dummy keys, throwaway signing key)
+        run: |
+          mkdir -p ~/.gradle
+          keytool -genkeypair -v -keystore "$HOME/ci.keystore" -storepass android -keypass android \
+            -alias ci -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=CI"
+          NDK="${ANDROID_NDK_LATEST_HOME:-$ANDROID_NDK_HOME}"
+          echo "NDK: $NDK"
+          cat > ~/.gradle/gradle.properties <<PROPS
+          RELEASE_STORE_FILE=$HOME/ci.keystore
+          RELEASE_STORE_PASSWORD=android
+          RELEASE_KEY_ALIAS=ci
+          RELEASE_KEY_PASSWORD=android
+          librera_ndk_dir=$NDK
+          librera_appGdriveKey=
+          librera_admobAppId=
+          librera_admobBannerId=
+          librera_admobFullId=
+          librera_admobRewardId=
+          ebooka_appGdriveKey=
+          ebooka_admobAppId=
+          ebooka_admobBannerId=
+          ebooka_admobFullId=
+          ebooka_admobRewardId=
+          pro_appGdriveKey=
+          PROPS
+          sed -i 's/^ *//' ~/.gradle/gradle.properties
+          cat ~/.gradle/gradle.properties
+
+      - name: Build native libraries (MuPDF, DjVu, etc.)
+        run: |
+          chmod +x Builder/link_to_mupdf_1.28.6.sh
+          ./Builder/link_to_mupdf_1.28.6.sh
+          ls -la app/src/main/jniLibs app/src/noMupdf/jniLibs
+
+      - name: Build APK
+        run: ./gradlew --no-daemon assembleFdroidDebug -Pmupdf=1.28.6
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: librera-apk
+          path: app/build/outputs/apk/**/*.apk
