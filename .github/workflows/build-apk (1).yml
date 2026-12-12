@@ -10,6 +10,70 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Load my signing key
+        env:
+          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+        run: |
+          if [ -z "$SIGNING_KEY" ]; then
+            echo "::error::Add the SIGNING_KEY secret first (Settings > Secrets and variables > Actions)"
+            exit 1
+          fi
+          echo "$SIGNING_KEY" | tr -d '[:space:]' | base64 -d > "$HOME/ci.keystore"
+          keytool -list -keystore "$HOME/ci.keystore" -storepass android -alias librera
+
+      - name: Apply my changes
+        run: |
+          cat > "$RUNNER_TEMP/patch.py" <<'PY'
+          import re
+
+          def edit(path, old, new, count=1):
+              s = open(path, encoding="utf-8").read()
+              found = s.count(old)
+              if found != count:
+                  raise SystemExit(f"{path}: expected {count} of {old!r}, found {found}")
+              open(path, "w", encoding="utf-8").write(s.replace(old, new))
+
+          main = "app/src/main/"
+          java = main + "java/com/foobnix/"
+
+          # Home screen: Library only, no bar
+          tabs = java + "ui2/MainTabs2.java"
+          edit(tabs, "tabFragments = new ArrayList<UIFragment>();",
+               'tabFragments = new ArrayList<UIFragment>();\n'
+               '        AppState.get().tabsOrder9 = "0#1,1#0,2#0,3#0,4#0,5#0,6#0,7#0";')
+          edit(tabs, "indicator.setVisibility(View.VISIBLE);\n        indicator.init();",
+               "indicator.setVisibility(View.GONE);\n        indicator.init();")
+          edit(java + "pdf/SlidingTabLayout.java", "public static int floatingSpace() {",
+               "public static int floatingSpace() {\n        if (true) return 0; // no bar, no gap")
+
+          # Preferences: remove the Tabs section
+          prefs = main + "res/layout/fragment_preferences.xml"
+          gone = 'android:visibility="gone"'
+          for view in ("section7", "isshowPrefAsMenu", "dragLinearLayout"):
+              name = f'android:id="@+id/{view}"'
+              edit(prefs, name, f"{name}\n                {gone}")
+          s = open(prefs, encoding="utf-8").read()
+          s, n = re.subn(r'(<LinearLayout)(?=[^<>]*>\s*<TextView\s+android:id="@\+id/tabsDefaul")',
+                         r"\1 " + gone, s)
+          if n != 1:
+              raise SystemExit("Tabs buttons not found")
+          open(prefs, "w", encoding="utf-8").write(s)
+
+          # arm64-v8a only, no Google Services
+          gradle = "app/build.gradle"
+          edit(gradle, "    alias(libs.plugins.googleServices)\n", "")
+          edit(gradle, 'include "x86", "x86_64", "armeabi-v7a", "arm64-v8a"', 'include "arm64-v8a"')
+          edit(gradle, "universalApk = true", "universalApk = false")
+
+          script = "Builder/link_to_mupdf_1.28.6.sh"
+          edit(script, "for ABI in armeabi-v7a arm64-v8a x86 x86_64; do", "for ABI in arm64-v8a; do", 2)
+          lines = open(script, encoding="utf-8").readlines()
+          other = re.compile(r"APP_ABI=(armeabi-v7a|x86)|libs/(armeabi-v7a|x86)")
+          open(script, "w", encoding="utf-8").writelines(l for l in lines if not other.search(l))
+          PY
+          python3 "$RUNNER_TEMP/patch.py"
+          git diff --stat
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -21,18 +85,15 @@ jobs:
       - name: Install build tools
         run: sudo apt-get update && sudo apt-get install -y build-essential pkg-config git
 
-      - name: Create Gradle properties (dummy keys, throwaway signing key)
+      - name: Create Gradle properties
         run: |
           mkdir -p ~/.gradle
-          keytool -genkeypair -v -keystore "$HOME/ci.keystore" -storepass android -keypass android \
-            -alias ci -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=CI"
           NDK="${ANDROID_NDK_LATEST_HOME:-$ANDROID_NDK_HOME}"
           echo "NDK: $NDK"
-          PROP="$HOME/.gradle/gradle.properties"
           {
             echo "RELEASE_STORE_FILE=$HOME/ci.keystore"
             echo "RELEASE_STORE_PASSWORD=android"
-            echo "RELEASE_KEY_ALIAS=ci"
+            echo "RELEASE_KEY_ALIAS=librera"
             echo "RELEASE_KEY_PASSWORD=android"
             echo "librera_ndk_dir=$NDK"
             for p in librera ebooka pdf_classic pdf_v2 epub_reader tts_reader; do
@@ -41,8 +102,7 @@ jobs:
               done
             done
             echo "pro_appGdriveKey="
-          } > "$PROP"
-          cat "$PROP"
+          } > "$HOME/.gradle/gradle.properties"
 
       - name: Restore native build cache
         id: native-cache
@@ -55,7 +115,7 @@ jobs:
         run: |
           chmod +x Builder/link_to_mupdf_1.28.6.sh
           ./Builder/link_to_mupdf_1.28.6.sh
-          ls -la app/src/main/jniLibs app/src/noMupdf/jniLibs
+          test -f app/src/main/jniLibs/arm64-v8a/libmupdf.so
 
       - name: Save native build cache
         if: steps.native-cache.outputs.cache-hit != 'true'
@@ -65,7 +125,7 @@ jobs:
           key: native-${{ hashFiles('Builder/jni/**', 'Builder/link_to_mupdf_1.28.6.sh') }}
 
       - name: Build APK
-        run: sed -i '/googleServices/d' app/build.gradle && ./gradlew --no-daemon assembleFdroidDebug -Pmupdf=1.28.6
+        run: ./gradlew --no-daemon assembleFdroidRelease -Pmupdf=1.28.6
 
       - uses: actions/upload-artifact@v4
         with:
